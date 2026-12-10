@@ -1,0 +1,40 @@
+# SIM-30 Profile Template
+# Edit the Name and the 1-5 scores below, then run the script.
+
+Name: Batman
+
+# Social (10)
+Extraversion: 5
+Assertiveness: 2
+Leadership: 2
+Competition: 3
+Antagonism: 3
+Bluntness: 4
+Playfulness: 5
+Honesty: 4
+Trust: 4
+Arrogance: 4
+
+# Internal (14)
+Emotion: 5
+Neuroticism: 4
+Impulsiveness: 4
+Adventure: 4
+Resentment: 3
+Entitlement: 4
+Determination: 1
+Discipline: 2
+Freedom: 3
+Self-reliance: 1
+Self-Efficacy: 2
+Sensitivity: 4
+Self-transcendence: 3
+Optimism: 4
+
+# Mind (6)
+Intuition: 1
+Perceiving: 4
+Creativity: 3
+Openness: 3
+Self-awareness: 2
+Bias: 4

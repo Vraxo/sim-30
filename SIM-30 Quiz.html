@@ -1,0 +1,724 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The SIM-30 Profile Generator</title>
+    <style>
+        /* Monokai Pro Premium Dark Theme */
+        :root {
+            --bg-color: #2d2a2e;
+            --card-bg: #1e1c1e;
+            --button-bg: #403e41;
+            --text-white: #fcfcfa;
+            --text-grey: #727072;
+            --border-grey: #5b595c;
+            
+            --red: #ff6188;
+            --orange: #fc9867;
+            --yellow: #ffd866;
+            --green: #a9dc76;
+            --cyan: #78dce8;
+            --purple: #ab9df2;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Inter', system-ui, -apple-system, sans-serif;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-white);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 800px;
+            background: var(--card-bg);
+            border-radius: 12px;
+            border: 1px solid var(--border-grey);
+            padding: 30px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        h1 {
+            font-size: 24px;
+            margin-bottom: 10px;
+            text-align: center;
+            color: var(--purple);
+            letter-spacing: 1px;
+        }
+
+        .subtitle {
+            font-size: 14px;
+            color: var(--text-grey);
+            margin-bottom: 30px;
+            text-align: center;
+        }
+
+        /* Setup Screen Style */
+        .setup-screen, .quiz-screen, .result-screen {
+            width: 100%;
+            display: none;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .active {
+            display: flex;
+        }
+
+        .input-group {
+            width: 100%;
+            max-width: 400px;
+            margin-bottom: 20px;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .input-group label {
+            font-size: 14px;
+            color: var(--text-grey);
+            margin-bottom: 8px;
+            font-weight: bold;
+        }
+
+        .input-group input {
+            background: var(--button-bg);
+            border: 1px solid var(--border-grey);
+            color: var(--text-white);
+            padding: 12px;
+            border-radius: 6px;
+            font-size: 16px;
+            outline: none;
+            text-align: center;
+        }
+
+        /* Quiz Layout */
+        .progress-bar-container {
+            width: 100%;
+            background: var(--button-bg);
+            height: 6px;
+            border-radius: 3px;
+            margin-bottom: 25px;
+            overflow: hidden;
+        }
+
+        .progress-bar {
+            height: 100%;
+            background: var(--purple);
+            width: 0%;
+            transition: width 0.3s ease;
+        }
+
+        .q-meta {
+            font-size: 12px;
+            color: var(--purple);
+            text-transform: uppercase;
+            font-weight: bold;
+            margin-bottom: 5px;
+        }
+
+        .q-title {
+            font-size: 20px;
+            font-weight: bold;
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        .option-list {
+            width: 100%;
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+            margin-bottom: 20px;
+        }
+
+        .option-btn {
+            background: var(--button-bg);
+            border: 1px solid var(--border-grey);
+            color: var(--text-white);
+            padding: 14px;
+            border-radius: 8px;
+            font-size: 15px;
+            cursor: pointer;
+            text-align: left;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            transition: all 0.2s ease;
+        }
+
+        .option-btn:hover {
+            border-color: var(--purple);
+            background: rgba(171, 157, 242, 0.1);
+        }
+
+        .level-badge {
+            font-size: 11px;
+            font-weight: bold;
+            padding: 3px 8px;
+            border-radius: 4px;
+            color: var(--card-bg);
+        }
+
+        /* Result View */
+        .chart-container {
+            background: var(--bg-color);
+            border-radius: 8px;
+            padding: 10px;
+            width: 100%;
+            max-width: 550px;
+            aspect-ratio: 1/1;
+            margin-bottom: 25px;
+            border: 1px solid var(--border-grey);
+        }
+
+        /* Standardized vertical stack buttons */
+        .btn-stack {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            width: 100%;
+            max-width: 400px;
+        }
+
+        .btn {
+            background: var(--purple);
+            color: var(--card-bg);
+            border: none;
+            padding: 12px 24px;
+            border-radius: 6px;
+            font-size: 15px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: opacity 0.2s;
+            width: 100%;
+            text-align: center;
+        }
+
+        .btn:hover {
+            opacity: 0.9;
+        }
+
+        .btn-grey {
+            background: var(--button-bg);
+            color: var(--text-white);
+            border: 1px solid var(--border-grey);
+        }
+
+        /* Dynamic badge background mapping */
+        .l1 { background: var(--red); }
+        .l2 { background: var(--orange); }
+        .l3 { background: var(--yellow); }
+        .l4 { background: var(--green); }
+        .l5 { background: var(--cyan); }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>THE SIM-30 PROFILE GENERATOR</h1>
+        <div class="subtitle">Social-Internal-Mind 30-Spectrum Framework</div>
+
+        <!-- 1. SETUP / WELCOME SCREEN -->
+        <div class="setup-screen active" id="setupScreen">
+            <div class="input-group">
+                <label for="profileName">ENTER CHARACTER / PROFILE NAME</label>
+                <input type="text" id="profileName" placeholder="e.g. Batman" value="Batman">
+            </div>
+            <button class="btn" onclick="startQuiz()">START ASSESSMENT</button>
+        </div>
+
+        <!-- 2. QUIZ SCREEN -->
+        <div class="quiz-screen" id="quizScreen">
+            <div class="progress-bar-container">
+                <div class="progress-bar" id="progressBar"></div>
+            </div>
+            <div class="q-meta" id="qMeta">CATEGORY: SOCIAL (1 / 30)</div>
+            <div class="q-title" id="qTitle">Where do they stand on Extraversion?</div>
+            <div class="option-list" id="optionList">
+                <!-- Option buttons will be injected dynamically -->
+            </div>
+        </div>
+
+        <!-- 3. RESULT SCREEN -->
+        <div class="result-screen" id="resultScreen">
+            <div class="chart-container" id="chartContainer">
+                <!-- SVG Chart will be injected dynamically -->
+            </div>
+            <div class="btn-stack">
+                <button class="btn" onclick="downloadPNG()">DOWNLOAD PNG PROFILE (6000x6000px)</button>
+                <button class="btn btn-grey" onclick="downloadSVG()">DOWNLOAD SVG (VECTOR)</button>
+                <button class="btn btn-grey" onclick="downloadTXT()">DOWNLOAD PROFILE DATA (.TXT)</button>
+                <button class="btn btn-grey" onclick="restartQuiz()">RETAKE ASSESSMENT</button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // ==============================================================================
+        // SIM-30 QUESTIONNAIRE DATA & SPECTRUMS
+        // ==============================================================================
+        const questions = [
+            // SOCIAL (10)
+            { id: "Extraversion", category: "Social", title: "Where do they fall on the social spectrum?", options: {1: "Gregarious", 2: "Sociable", 3: "Amiable", 4: "Reserved", 5: "Reclusive"} },
+            { id: "Assertiveness", category: "Social", title: "How do they assert themselves?", options: {1: "Forceful", 2: "Confident", 3: "Poised", 4: "Accommodating", 5: "Yielding"} },
+            { id: "Leadership", category: "Social", title: "What is their leadership style?", options: {1: "Commanding", 2: "Guiding", 3: "Collaborative", 4: "Supportive", 5: "Submissive"} },
+            { id: "Competition", category: "Social", title: "How driven are they by competition?", options: {1: "Cutthroat", 2: "Ambitious", 3: "Cooperative", 4: "Supportive", 5: "Altruistic"} },
+            { id: "Antagonism", category: "Social", title: "What is their default interpersonal stance?", options: {1: "Combative", 2: "Antagonistic", 3: "Diplomatic", 4: "Compassion", 5: "Cooperation"} },
+            { id: "Bluntness", category: "Social", title: "How direct is their communication?", options: {1: "Brutal", 2: "Direct", 3: "Honest", 4: "Considerate", 5: "Polite"} },
+            { id: "Playfulness", category: "Social", title: "How do they express lightheartedness?", options: {1: "Light-hearted", 2: "Fun-loving", 3: "Engaged", 4: "Responsible", 5: "Stern"} },
+            { id: "Honesty", category: "Social", title: "How transparent are they with others?", options: {1: "Transparent", 2: "Candid", 3: "Straightforward", 4: "Reserved", 5: "Evasive"} },
+            { id: "Trust", category: "Social", title: "How trusting are they of people?", options: {1: "Credulous", 2: "Trusting", 3: "Discerning", 4: "Skeptical", 5: "Suspicious"} },
+            { id: "Arrogance", category: "Social", title: "Where is their level of self-pride?", options: {1: "Ego", 2: "Pride", 3: "Confident", 4: "Modesty", 5: "Self-Doubt"} },
+
+            // INTERNAL (14)
+            { id: "Emotion", category: "Internal", title: "Do they process internally via feeling or logic?", options: {1: "Passionate", 2: "Empathetic", 3: "Reasoned", 4: "Analytical", 5: "Detached"} },
+            { id: "Neuroticism", category: "Internal", title: "How stable is their inner emotional baseline?", options: {1: "Emotional", 2: "Anxious", 3: "Composed", 4: "Calm", 5: "Stable"} },
+            { id: "Impulsiveness", category: "Internal", title: "How patient or reactive are they?", options: {1: "Impulsive", 2: "Quick", 3: "Tolerant", 4: "Measured", 5: "Calm"} },
+            { id: "Adventure", category: "Internal", title: "What is their attitude toward risk?", options: {1: "Daring", 2: "Bold", 3: "Prudent", 4: "Careful", 5: "Timid"} },
+            { id: "Resentment", category: "Internal", title: "Do they harbor negative events or let them go?", options: {1: "Vengeful", 2: "Resentful", 3: "Merciful", 4: "Understanding", 5: "Forgiving"} },
+            { id: "Entitlement", category: "Internal", title: "How demanding of external rewards are they?", options: {1: "Entitled", 2: "Demanding", 3: "Content", 4: "Humble", 5: "Appreciative"} },
+            { id: "Determination", category: "Internal", title: "How easily do they persist through obstacles?", options: {1: "Relentless", 2: "Motivated", 3: "Steadfast", 4: "Indifferent", 5: "Lacking Drive"} },
+            { id: "Discipline", category: "Internal", title: "What is their level of inner consistency?", options: {1: "Diligent", 2: "Consistent", 3: "Steady", 4: "Relaxed", 5: "Lax"} },
+            { id: "Freedom", category: "Internal", title: "How bounded are they by accountability?", options: {1: "Liberated", 2: "Free-Spirited", 3: "Disciplined", 4: "Accountable", 5: "Restrained"} },
+            { id: "Self-reliance", category: "Internal", title: "How self-sufficient are they?", options: {1: "Independent", 2: "Self-Sufficient", 3: "Autonomous", 4: "Support-Seeking", 5: "Dependent"} },
+            { id: "Self-Efficacy", category: "Internal", title: "How confident are they in their own capabilities?", options: {1: "Self-Assured", 2: "Capable", 3: "Confident", 4: "Hesitant", 5: "Self-Doubt"} },
+            { id: "Sensitivity", category: "Internal", title: "How attuned are they to physical/emotional inputs?", options: {1: "Empathetic", 2: "Sensitive", 3: "Attuned", 4: "Indifferent", 5: "Callous"} },
+            { id: "Self-transcendence", category: "Internal", title: "Where is their motivation on the selfless spectrum?", options: {1: "Selfless", 2: "Giving", 3: "Reciprocal", 4: "Self-Centered", 5: "Selfish"} },
+            { id: "Optimism", category: "Internal", title: "What is their outlook on future outcomes?", options: {1: "Idealism", 2: "Hopeful", 3: "Realistic", 4: "Cynicism", 5: "Defeatism"} },
+
+            // MIND (6)
+            { id: "Intuition", category: "Mind", title: "How does their mind grasp information?", options: {1: "Abstract", 2: "Theoretical", 3: "Observant", 4: "Practical", 5: "Concrete"} },
+            { id: "Perceiving", category: "Mind", title: "What is their cognitive structural style?", options: {1: "Spontaneous", 2: "Flexible", 3: "Adaptable", 4: "Planned", 5: "Organized"} },
+            { id: "Creativity", category: "Mind", title: "What is their mental approach to solving problems?", options: {1: "Innovative", 2: "Artistic", 3: "Resourceful", 4: "Practical", 5: "Conventional"} },
+            { id: "Openness", category: "Mind", title: "How willing are they to explore novel concepts?", options: {1: "Adventurous", 2: "Open", 3: "Curious", 4: "Traditional", 5: "Closed"} },
+            { id: "Self-awareness", category: "Mind", title: "How deeply reflective of their own faults are they?", options: {1: "Transparent", 2: "Honest", 3: "Reflective", 4: "Confused", 5: "Deceptive"} },
+            { id: "Bias", category: "Mind", title: "How do they approach objective judgment?", options: {1: "Prejudiced", 2: "Partial", 3: "Equitable", 4: "Just", 5: "Impartial"} }
+        ];
+
+        let currentIdx = 0;
+        let profileName = "Batman";
+        const scores = {};
+
+        // Color theme mappings
+        const score_colors = {
+            1: "#ff6188",  // Red
+            2: "#fc9867",  // Orange
+            3: "#ffd866",  // Yellow
+            4: "#a9dc76",  // Green
+            5: "#78dce8"   // Cyan
+        };
+
+        // ==============================================================================
+        // FLOW CONTROLLERS
+        // ==============================================================================
+        function startQuiz() {
+            const nameInput = document.getElementById("profileName").value.trim();
+            if (nameInput) profileName = nameInput;
+            
+            document.getElementById("setupScreen").classList.remove("active");
+            document.getElementById("quizScreen").classList.add("active");
+            
+            currentIdx = 0;
+            renderQuestion();
+        }
+
+        function restartQuiz() {
+            document.getElementById("resultScreen").classList.remove("active");
+            document.getElementById("setupScreen").classList.add("active");
+        }
+
+        // ==============================================================================
+        // QUESTIONNAIRE RENDERING
+        // ==============================================================================
+        function renderQuestion() {
+            const q = questions[currentIdx];
+            
+            // Progress Bar
+            const progress = (currentIdx / questions.length) * 100;
+            document.getElementById("progressBar").style.width = `${progress}%`;
+            
+            // Question Headers
+            document.getElementById("qMeta").innerText = `CATEGORY: ${q.category.toUpperCase()} (${currentIdx + 1} / ${questions.length})`;
+            document.getElementById("qTitle").innerText = q.title;
+            
+            // Options Generator
+            const list = document.getElementById("optionList");
+            list.innerHTML = "";
+            
+            for (let score = 1; score <= 5; score++) {
+                const label = q.options[score];
+                const btn = document.createElement("button");
+                btn.className = "option-btn";
+                btn.onclick = () => selectOption(q.id, score);
+                
+                btn.innerHTML = `
+                    <span>${label}</span>
+                    <span class="level-badge l${score}">LVL ${score}</span>
+                `;
+                list.appendChild(btn);
+            }
+        }
+
+        function selectOption(traitId, score) {
+            scores[traitId] = score;
+            currentIdx++;
+            
+            if (currentIdx < questions.length) {
+                renderQuestion();
+            } else {
+                finishQuiz();
+            }
+        }
+
+        function finishQuiz() {
+            document.getElementById("quizScreen").classList.remove("active");
+            document.getElementById("resultScreen").classList.add("active");
+            generateSIM30SVG();
+        }
+
+        // ==============================================================================
+        // SVG VECTOR ENGINE
+        // ==============================================================================
+        function generateSIM30SVG() {
+            const categories = ["Social", "Internal", "Mind"];
+            const df = [];
+            
+            // Map the collected answers to our array
+            questions.forEach(q => {
+                df.push({
+                    id: q.id,
+                    category: q.category,
+                    score: scores[q.id]
+                });
+            });
+
+            // Calculate SIM-30 Macro A-R-B Signature
+            const averages = {};
+            categories.forEach(cat => {
+                const catTraits = df.filter(d => d.category === cat);
+                const sum = catTraits.reduce((acc, curr) => acc + curr.score, 0);
+                averages[cat] = sum / catTraits.length;
+            });
+
+            function getSigLetter(avg) {
+                if (avg < 3.0) return "A";
+                else if (avg > 3.0) return "R";
+                else return "B";
+            }
+            const signature = [getSigLetter(averages["Social"]), getSigLetter(averages["Internal"]), getSigLetter(averages["Mind"])];
+
+            // Math Setup for Polar Projection coordinates
+            const GAP_SIZE = 2;
+            const totalSlots = 30 + (categories.length * GAP_SIZE);
+            const barWidthAngle = (2 * Math.PI) / totalSlots;
+            
+            // Rotate Starting point by 120deg CCW (places Social at 8 o'clock)
+            const THETA_OFFSET_DEG = 120;
+            const startAngle = (210 * Math.PI) / 180; // 210 degrees maps exactly to 8 o'clock standard
+
+            let currentPos = 0;
+            const categoryLimits = {};
+            const finalPoints = [];
+            const gapAngles = [];
+
+            // Group processing for spaces
+            categories.forEach(cat => {
+                const catStart = currentPos;
+                const catTraits = df.filter(d => d.category === cat);
+                
+                catTraits.forEach(trait => {
+                    finalPoints.push({
+                        pos: currentPos,
+                        score: trait.score,
+                        id: trait.id,
+                        color: score_colors[trait.score]
+                    });
+                    currentPos++;
+                });
+                
+                categoryLimits[cat] = [catStart, currentPos - 1];
+                gapAngles.push((currentPos + GAP_SIZE / 2) * barWidthAngle);
+                currentPos = currentPos + GAP_SIZE;
+            });
+
+            // Re-render calculations with accurate gap index offsets
+            const trueGapAngles = Object.keys(categoryLimits).map(cat => {
+                const endIdx = categoryLimits[cat][1];
+                return (endIdx + 1 + GAP_SIZE / 2) * barWidthAngle;
+            });
+
+            // Render SVG Coordinates
+            const width = 600;
+            const height = 600;
+            const cx = width / 2;
+            const cy = height / 2;
+            const INNER_RADIUS = 95;
+            const MAX_HEIGHT_SCALE = 95; 
+
+            // Explicitly added width and height attributes to make canvas conversion robust
+            let svgContent = `<svg xmlns="http://www.w3.org/2000/svg" width="${width}" height="${height}" viewBox="0 0 ${width} ${height}" style="background-color:#2d2a2e; width:100%; height:100%;">`;
+            
+            // Background grid lines (1-5 scale)
+            for (let g = 1; g <= 5; g++) {
+                const r = INNER_RADIUS + (g * (MAX_HEIGHT_SCALE / 5));
+                svgContent += `<circle cx="${cx}" cy="${cy}" r="${r}" fill="none" stroke="#727072" stroke-dasharray="3,4" stroke-width="0.7" opacity="0.25" />`;
+            }
+
+            // Draw Gap Dividers
+            trueGapAngles.forEach(gapAngle => {
+                const angle = startAngle + gapAngle;
+                const x1 = cx + INNER_RADIUS * Math.cos(angle);
+                const y1 = cy + INNER_RADIUS * Math.sin(angle);
+                const x2 = cx + (INNER_RADIUS + MAX_HEIGHT_SCALE) * Math.cos(angle);
+                const y2 = cy + (INNER_RADIUS + MAX_HEIGHT_SCALE) * Math.sin(angle);
+                svgContent += `<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="#403e41" stroke-dasharray="2,2" stroke-width="1.2" />`;
+            });
+
+            // Draw Dynamic Energy Bars
+            finalPoints.forEach(pt => {
+                const angle = startAngle + (pt.pos * barWidthAngle);
+                
+                // Height mapped to: Active = Tallest, Restrained = Shortest
+                const barHeightVal = 6 - pt.score;
+                const barHeightPx = barHeightVal * (MAX_HEIGHT_SCALE / 5);
+
+                const x1 = cx + INNER_RADIUS * Math.cos(angle);
+                const y1 = cy + INNER_RADIUS * Math.sin(angle);
+                const x2 = cx + (INNER_RADIUS + barHeightPx) * Math.cos(angle);
+                const y2 = cy + (INNER_RADIUS + barHeightPx) * Math.sin(angle);
+
+                // Draw solid bar lines
+                svgContent += `<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="${pt.color}" stroke-width="6.5" stroke-linecap="butt" opacity="0.95" />`;
+
+                // Rotate Outer Labels Perfectly
+                const angleCustomDeg = pt.pos * barWidthAngle * (180 / Math.PI);
+                let angleScreenDeg = (90 + THETA_OFFSET_DEG) - angleCustomDeg;
+                angleScreenDeg = (angleScreenDeg + 180) % 360 - 180;
+                
+                let textRotation = angleScreenDeg;
+                let textAnchor = "start";
+                let textOffset = INNER_RADIUS + barHeightPx + 8;
+
+                if (deg = angleCustomDeg, deg > 90 && deg < 270) {
+                    textRotation = angleScreenDeg + 180;
+                    textAnchor = "end";
+                }
+
+                // Clean calculation of absolute text alignment
+                let standard_deg = (angle * 180 / Math.PI) % 360;
+                standard_deg = (standard_deg + 360) % 360;
+                textRotation = standard_deg;
+                textAnchor = "start";
+                if (standard_deg > 90 && standard_deg < 270) {
+                    textRotation = standard_deg + 180;
+                    textAnchor = "end";
+                }
+
+                const labelX = cx + textOffset * Math.cos(angle);
+                const labelY = cy + textOffset * Math.sin(angle);
+
+                svgContent += `<text x="${labelX}" y="${labelY}" fill="#fcfcfa" font-family="'Inter', sans-serif" font-size="8.5" font-weight="600" text-anchor="${textAnchor}" alignment-baseline="middle" transform="rotate(${textRotation}, ${labelX}, ${labelY})">${pt.id}</text>`;
+            });
+
+            // Draw Category Arcs & Text
+            Object.keys(categoryLimits).forEach((cat, idx) => {
+                const limits = categoryLimits[cat];
+                const catStartAngle = startAngle + (limits[0] * barWidthAngle);
+                const catEndAngle = startAngle + (limits[1] * barWidthAngle);
+                const catMidAngle = (catStartAngle + catEndAngle) / 2;
+
+                const arcRadius = INNER_RADIUS - 8;
+                const x1 = cx + arcRadius * Math.cos(catStartAngle);
+                const y1 = cy + arcRadius * Math.sin(catStartAngle);
+                const x2 = cx + arcRadius * Math.cos(catEndAngle);
+                const y2 = cy + arcRadius * Math.sin(catEndAngle);
+
+                // Draw Arcs
+                svgContent += `<path d="M ${x1} ${y1} A ${arcRadius} ${arcRadius} 0 0 1 ${x2} ${y2}" fill="none" stroke="#727072" stroke-width="1.5" opacity="0.4" />`;
+
+                // Category Text tangent rotation math
+                let deg = (catMidAngle * 180 / Math.PI) % 360;
+                deg = (deg + 360) % 360;
+                
+                let catRotation = deg + 90;
+                catRotation = (catRotation + 180) % 360 - 180; // Normalize to [-180, 180]
+
+                if (catRotation > 90) {
+                    catRotation -= 180;
+                } else if (catRotation < -90) {
+                    catRotation += 180;
+                }
+
+                const textRadius = INNER_RADIUS - 24;
+                const tx = cx + textRadius * Math.cos(catMidAngle);
+                const ty = cy + textRadius * Math.sin(catMidAngle);
+
+                svgContent += `<text x="${tx}" y="${ty}" fill="#ab9df2" font-family="'Inter', sans-serif" font-size="10.5" font-weight="bold" text-anchor="middle" alignment-baseline="middle" transform="rotate(${catRotation}, ${tx}, ${ty})">${cat.toUpperCase()}</text>`;
+            });
+
+            // Draw Center Hub Inner Plates
+            svgContent += `<circle cx="${cx}" cy="${cy}" r="50" fill="#1e1c1e" stroke="#5b595c" stroke-width="1.2" />`;
+
+            // Print Center Hub Profile Name
+            svgContent += `<text x="${cx}" y="${cy - 8}" fill="#fcfcfa" font-family="'Inter', sans-serif" font-size="11.5" font-weight="bold" text-anchor="middle" alignment-baseline="middle">${profileName.toUpperCase()}</text>`;
+
+            // Render Center Dynamic Multi-Colored Letter Signature
+            const letters = signature;
+            const letterColors = {"A": "#ff6188", "R": "#78dce8", "B": "#ffd866"};
+            
+            const base_y = cy + 11;
+            svgContent += `<text x="${cx - 19}" y="${base_y}" fill="${letterColors[letters[0]]}" font-family="'Inter', sans-serif" font-size="10" font-weight="900" text-anchor="middle" alignment-baseline="middle">${letters[0]}</text>`;
+            svgContent += `<text x="${cx - 9.5}" y="${base_y}" fill="#5b595c" font-family="'Inter', sans-serif" font-size="10" font-weight="bold" text-anchor="middle" alignment-baseline="middle">-</text>`;
+            svgContent += `<text x="${cx}" y="${base_y}" fill="${letterColors[letters[1]]}" font-family="'Inter', sans-serif" font-size="10" font-weight="900" text-anchor="middle" alignment-baseline="middle">${letters[1]}</text>`;
+            svgContent += `<text x="${cx + 9.5}" y="${base_y}" fill="#5b595c" font-family="'Inter', sans-serif" font-size="10" font-weight="bold" text-anchor="middle" alignment-baseline="middle">-</text>`;
+            svgContent += `<text x="${cx + 19}" y="${base_y}" fill="${letterColors[letters[2]]}" font-family="'Inter', sans-serif" font-size="10" font-weight="900" text-anchor="middle" alignment-baseline="middle">${letters[2]}</text>`;
+
+            // Dynamic Scale Numbers
+            const scaleCorridorAngle = startAngle + gapAngles[gapAngles.length - 1];
+            for (let g = 1; g <= 5; g++) {
+                const r = INNER_RADIUS + (g * (MAX_HEIGHT_SCALE / 5));
+                const labelX = cx + r * Math.cos(scaleCorridorAngle);
+                const labelY = cy + r * Math.sin(scaleCorridorAngle);
+                svgContent += `<text x="${labelX}" y="${labelY}" fill="#727072" font-family="'Inter', sans-serif" font-size="8" font-weight="bold" text-anchor="middle" alignment-baseline="middle">${6 - g}</text>`;
+            }
+
+            svgContent += `</svg>`;
+            document.getElementById("chartContainer").innerHTML = svgContent;
+        }
+
+        // ==============================================================================
+        // UTILITIES: EXPORT SVG FILE
+        // ==============================================================================
+        function getSVGSource() {
+            const svgEl = document.getElementById("chartContainer").querySelector("svg");
+            const serializer = new XMLSerializer();
+            let source = serializer.serializeToString(svgEl);
+            
+            if (!source.match(/^<svg[^>]+xmlns="http\:\/\/www\.w3\.org\/2000\/svg"/)) {
+                source = source.replace(/^<svg/, '<svg xmlns="http://www.w3.org/2000/svg"');
+            }
+            if (!source.match(/^<svg[^>]+xmlns\:xlink="http\:\/\/www\.w3\.org\/1999\/xlink"/)) {
+                source = source.replace(/^<svg/, '<svg xmlns:xlink="http://www.w3.org/1999/xlink"');
+            }
+            return '<?xml version="1.0" encoding="utf-8"?>\n' + source;
+        }
+
+        function downloadSVG() {
+            const source = getSVGSource();
+            const url = "data:image/svg+xml;charset=utf-8," + encodeURIComponent(source);
+            
+            const downloadLink = document.createElement("a");
+            downloadLink.href = url;
+            downloadLink.download = `sim30_${profileName.toLowerCase().replace(/\s+/g, '_')}.svg`;
+            document.body.appendChild(downloadLink);
+            downloadLink.click();
+            document.body.removeChild(downloadLink);
+        }
+
+        // ==============================================================================
+        // UTILITIES: EXPORT PNG FILE
+        // ==============================================================================
+        function downloadPNG() {
+            try {
+                const source = getSVGSource();
+                
+                // PNG EXPORT RESOLUTION UPGRADE: Dynamic vector scaling to 6000x6000px [1, 3]
+                const highResSource = source
+                    .replace(/width="600"/, 'width="6000"')
+                    .replace(/height="600"/, 'height="6000"');
+                
+                const blob = new Blob([highResSource], { type: "image/svg+xml;charset=utf-8" });
+                const url = URL.createObjectURL(blob);
+                
+                const img = new Image();
+                img.onload = function() {
+                    // Initialize offscreen canvas at exact coordinate density
+                    const canvas = document.createElement("canvas");
+                    canvas.width = 6000;  // Matches high-res scaled width [1]
+                    canvas.height = 6000; // Matches high-res scaled height [1]
+                    const ctx = canvas.getContext("2d");
+                    
+                    // Render image onto canvas [3]
+                    ctx.drawImage(img, 0, 0);
+                    
+                    // Revoke memory allocations
+                    URL.revokeObjectURL(url);
+                    
+                    // Trigger dynamic client-side download [1]
+                    try {
+                        const pngUrl = canvas.toDataURL("image/png");
+                        const downloadLink = document.createElement("a");
+                        downloadLink.href = pngUrl;
+                        downloadLink.download = `sim30_${profileName.toLowerCase().replace(/\s+/g, '_')}.png`;
+                        document.body.appendChild(downloadLink);
+                        downloadLink.click();
+                        document.body.removeChild(downloadLink);
+                    } catch (e) {
+                        console.error("PNG Encoding error: ", e);
+                        alert("Export restriction: Please use the Download SVG option instead.");
+                    }
+                };
+
+                img.onerror = function(err) {
+                    console.error("SVG Parse error: ", err);
+                    alert("Failed to render graphic parameters.");
+                };
+
+                img.src = url;
+            } catch (err) {
+                console.error("Export script failed: ", err);
+                alert("Unable to parse vector fields.");
+            }
+        }
+
+        // ==============================================================================
+        // UTILITIES: EXPORT TXT FILE (Perfect fit for Python CLI script)
+        // ==============================================================================
+        function downloadTXT() {
+            let txtContent = `# SIM-30 Profile Export\n`;
+            txtContent += `# Generated dynamically in the browser\n\n`;
+            txtContent += `Name: ${profileName}\n\n`;
+
+            const categories = ["Social", "Internal", "Mind"];
+            categories.forEach(cat => {
+                const catTraits = questions.filter(q => q.category === cat);
+                txtContent += `# ${cat.toUpperCase()} (${catTraits.length})\n`;
+                catTraits.forEach(trait => {
+                    // Pull the answered score from the memory dictionary
+                    txtContent += `${trait.id}: ${scores[trait.id]}\n`;
+                });
+                txtContent += `\n`;
+            });
+
+            // Build pure text Blob representation [1]
+            const blob = new Blob([txtContent], { type: "text/plain;charset=utf-8" });
+            const url = URL.createObjectURL(blob);
+
+            const downloadLink = document.createElement("a");
+            downloadLink.href = url;
+            downloadLink.download = `${profileName.toLowerCase().replace(/\s+/g, '_')}.txt`;
+            document.body.appendChild(downloadLink);
+            downloadLink.click();
+            document.body.removeChild(downloadLink);
+            
+            // Revoke memory allocations
+            URL.revokeObjectURL(url);
+        }
+    </script>
+</body>
+</html>

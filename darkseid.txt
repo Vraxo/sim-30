@@ -1,0 +1,40 @@
+# SIM-30 Profile for Darkseid
+# The literal god of tyranny, order, and cosmic evil.
+
+Name: Darkseid
+
+# Social (10)
+Extraversion: 5       # Reclusive; broods silently on his throne in Apokolips.
+Assertiveness: 1      # Forceful; commands with absolute, crushing authority.
+Leadership: 1         # Commanding; demands total and unconditional submission.
+Competition: 1        # Cutthroat; seeks the literal erasure of free will via Anti-Life.
+Antagonism: 1         # Combative; relentless foe to all who oppose his order.
+Bluntness: 1          # Brutal; communicates with cold, direct ultimatums.
+Playfulness: 5        # Stern; completely devoid of humor or warmth.
+Honesty: 4            # Reserved; heavily schemes and manipulates behind the scenes.
+Trust: 5              # Suspicious; trusts absolutely no one, expecting betrayal.
+Arrogance: 1          # Ego; views himself as the existential center of the universe ("Darkseid Is").
+
+# Internal (14)
+Emotion: 5            # Detached; entirely driven by cold calculation rather than hot passion.
+Neuroticism: 5        # Stable; completely unshakable, calm, and composed.
+Impulsiveness: 5      # Patience; waits eons for his cosmic plans to yield fruit.
+Adventure: 4          # Careful; prudent strategist who relies on armies and planning.
+Resentment: 1         # Vengeful; will torture souls for eternity over a single slight.
+Entitlement: 1        # Entitled; believes the entire universe is rightfully his.
+Determination: 1      # Relentless; his quest for the Anti-Life Equation is eternal.
+Discipline: 1         # Diligent; maintains a planet of flawless, absolute clockwork order.
+Freedom: 5            # Restrained; the literal embodiment of anti-freedom and total control.
+Self-reliance: 1      # Independent; relies ultimately on his own supreme will.
+Self-Efficacy: 1      # Self-Assured; possesses absolute confidence in his godhood.
+Sensitivity: 5        # Callous; completely indifferent to the suffering of others.
+Self-transcendence: 5 # Selfish; everything must ultimately serve his own ego.
+Optimism: 5           # Pessimism; views the universe as a dark, grim engine of despair.
+
+# Mind (6)
+Intuition: 1          # Abstract; focuses entirely on high metaphysical and cosmic concepts.
+Perceiving: 5         # Organized; Apokolips is designed with brutal, clockwork precision.
+Creativity: 3         # Resourceful; engineers terrifying weapons, but demands absolute conformity.
+Openness: 5           # Closed; despises change and wants a stagnant, perfectly controlled universe.
+Self-awareness: 2     # Honest; possesses cold, un-deluded self-knowledge of his own evil.
+Bias: 1               # Prejudiced; completely biased toward his own existential supremacy.
