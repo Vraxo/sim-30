@@ -1,53 +1,13 @@
-import os
 import sys
+from pathlib import Path
+
 import numpy as np
 import pandas as pd
 import matplotlib.pyplot as plt
 
-# ==============================================================================
-# DEFAULT TEMPLATE (Created automatically if no file is found)
-# ==============================================================================
-DEFAULT_TEMPLATE = """# SIM-30 Profile Template
-# Edit the Name and the 1-5 scores below, then run the script.
-
-Name: Batman
-
-# Social (10)
-Extraversion: 5
-Assertiveness: 2
-Leadership: 2
-Competition: 3
-Antagonism: 3
-Bluntness: 4
-Playfulness: 5
-Honesty: 4
-Trust: 4
-Arrogance: 4
-
-# Internal (14)
-Emotion: 5
-Neuroticism: 4
-Impulsiveness: 4
-Adventure: 4
-Resentment: 3
-Entitlement: 4
-Determination: 1
-Discipline: 2
-Freedom: 3
-Self-reliance: 1
-Self-Efficacy: 2
-Sensitivity: 4
-Self-transcendence: 3
-Optimism: 4
-
-# Mind (6)
-Intuition: 1
-Perceiving: 4
-Creativity: 3
-Openness: 3
-Self-awareness: 2
-Bias: 4
-"""
+REPOSITORY_ROOT = Path(__file__).resolve().parents[1]
+PROFILE_DIRECTORY = REPOSITORY_ROOT / "docs" / "profiles"
+OUTPUT_DIRECTORY = REPOSITORY_ROOT / "assets" / "generated"
 
 # ==============================================================================
 # SIM-30 GLOBAL DEFINITIONS
@@ -270,9 +230,10 @@ def generate_chart(target_file, show_plot=False):
         ax.text(reference_gap_angle, INNER_RADIUS + g, str(6 - g), color="#727072", fontsize=8, fontweight="bold", ha="center", va="center", zorder=2)
 
     # Save
-    output_image_name = f"sim30_{profile_name.lower().replace(' ', '_')}.png"
+    OUTPUT_DIRECTORY.mkdir(parents=True, exist_ok=True)
+    output_image_name = OUTPUT_DIRECTORY / f"sim30_{profile_name.lower().replace(' ', '_')}.png"
     plt.savefig(output_image_name, dpi=300, facecolor=fig.get_facecolor(), edgecolor='none')
-    print(f"    [+] Saved: '{output_image_name}'")
+    print(f"    [+] Saved: '{output_image_name.relative_to(REPOSITORY_ROOT)}'")
     
     if show_plot:
         plt.show()
@@ -283,38 +244,34 @@ def generate_chart(target_file, show_plot=False):
 # MAIN BATCH PROCESSING EXECUTIVE
 # ==============================================================================
 if __name__ == "__main__":
-    # Ensure profile.txt exists as a template
-    if not os.path.exists("profile.txt"):
-        print("[*] 'profile.txt' not found. Generating default template...")
-        with open("profile.txt", "w", encoding="utf-8") as f:
-            f.write(DEFAULT_TEMPLATE)
-        print("[+] 'profile.txt' created successfully as a template.")
-
-    # Determine files to process
-    files_to_process = []
-
     if len(sys.argv) > 1:
-        # If user explicitly passed specific files in command line
-        files_to_process = [f for f in sys.argv[1:] if os.path.exists(f)]
+        # Explicit file paths are interpreted from the caller's working directory.
+        files_to_process = [Path(argument).expanduser().resolve() for argument in sys.argv[1:]]
+        missing_files = [path for path in files_to_process if not path.is_file()]
+        if missing_files:
+            for path in missing_files:
+                print(f"[!] Profile not found: {path}")
+            sys.exit(1)
     else:
-        # Scan folder for any custom .txt files, ignoring the profile.txt template
-        all_files = [f for f in os.listdir(".") if f.endswith(".txt")]
-        files_to_process = [f for f in all_files if f.lower() != "profile.txt"]
+        # Process saved examples/custom profiles, but skip the blank template.
+        files_to_process = sorted(
+            path for path in PROFILE_DIRECTORY.glob("*.txt")
+            if path.name.lower() != "template.txt"
+        )
 
     if not files_to_process:
-        print("[*] No custom profile .txt files found to process.")
-        print("    Please create a copy of 'profile.txt' (e.g., 'joker.txt'), edit the scores, and run again.")
+        print("[*] No profiles found.")
+        print(f"    Copy '{PROFILE_DIRECTORY / 'template.txt'}' to a new .txt file, edit its scores, then run this script again.")
         sys.exit(0)
 
-    print(f"[*] Found {len(files_to_process)} profile(s) to process: {', '.join(files_to_process)}")
+    print(f"[*] Found {len(files_to_process)} profile(s): {', '.join(path.name for path in files_to_process)}")
+    print(f"[*] Charts will be saved to: {OUTPUT_DIRECTORY.relative_to(REPOSITORY_ROOT)}")
     print("=" * 60)
 
-    # Process all detected files
-    # Only show the plot window dynamically if we are processing a single specific file
-    is_single_file_run = (len(files_to_process) == 1)
-    
+    # Show an interactive plot only when processing one explicitly supplied profile.
+    show_plot = len(files_to_process) == 1 and len(sys.argv) > 1
     for file_path in files_to_process:
-        generate_chart(file_path, show_plot=is_single_file_run)
-        
+        generate_chart(file_path, show_plot=show_plot)
+
     print("=" * 60)
     print("[+] All profiles processed successfully.")
