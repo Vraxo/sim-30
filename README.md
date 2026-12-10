@@ -1,10 +1,10 @@
-# SIM-30
+# 🌐 SIM-30
 
 **The Social–Internal–Mind 30-Spectrum Framework**
 
 This repository is the official, canonical home of SIM-30: its framework, spectrum definitions, assessment, example profiles, and supporting tools. The browser assessment is one way to explore the model; it is not the model itself.
 
-## The framework
+## 🧠 The framework
 
 SIM-30 describes a profile across **30 spectrums** in three categories:
 
@@ -20,14 +20,14 @@ Each spectrum uses five descriptive levels along an activation-to-restraint axis
 
 SIM-30 is an interpretive profile framework, not a clinical or diagnostic assessment.
 
-## Explore a profile
+## 🧭 Explore a profile
 
 The repository includes a bilingual English / فارسی browser assessment. It covers all 30 spectrums, supports right-to-left Persian layout, and can export a profile chart as PNG or SVG and the scores as text. The selected language is remembered in the browser.
 
 - Open `index.html` locally in a browser, or
 - Enable GitHub Pages for this repository to host the assessment online. In **Settings → Pages**, select **Deploy from a branch**, then choose `main` and `/ (root)`.
 
-## Repository contents
+## 📂 Repository contents
 
 ```text
 index.html                     Browser assessment entry point
@@ -42,7 +42,7 @@ tools/sim30_plot.py            Optional Python chart renderer
 tools/requirements.txt         Renderer dependencies
 ```
 
-## Generate charts from profile files (optional)
+## 🛠️ Generate charts from profile files (optional)
 
 Install the renderer dependencies and generate charts for the example profiles:
 
