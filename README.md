@@ -16,7 +16,7 @@ SIM-30 describes a profile across **30 spectrums** in three categories:
 
 Each spectrum uses five descriptive levels along an activation-to-restraint axis: Level 1 represents the active, expressive pole; Level 5 represents the restrained pole; and Level 3 is the midpoint. The model summarizes category averages as a three-letter **SIM Signature**: A (active), B (balanced), or R (restrained), in Social–Internal–Mind order.
 
-**Read the [complete SIM-30 framework and spectrum reference](<docs/Personality Spectrums.md>)** for the full tables, pole descriptions, and guidance for interpreting profiles.
+**Read the [complete SIM-30 framework and spectrum reference](docs/Personality%20Spectrums.md)** for the full tables, pole descriptions, and guidance for interpreting profiles.
 
 SIM-30 is an interpretive profile framework, not a clinical or diagnostic assessment.
 
