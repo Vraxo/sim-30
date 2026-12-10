@@ -1,41 +1,57 @@
-# SIM-30 Profile Generator
+# SIM-30
 
-A bilingual (English / فارسی), browser-based questionnaire for mapping a character across 30 personality spectrums. The assessment runs entirely in the browser and can export a profile chart as PNG or SVG, plus score data as text.
+**The Social–Internal–Mind 30-Spectrum Framework**
 
-## Use the website
+This repository is the official, canonical home of SIM-30: its framework, spectrum definitions, assessment, example profiles, and supporting tools. The browser assessment is one way to explore the model; it is not the model itself.
 
-Open [`index.html`](index.html) in a browser, or publish this repository with **GitHub Pages**:
+## The framework
 
-1. In the repository, open **Settings → Pages**.
-2. Choose **Deploy from a branch**, select the `main` branch and `/ (root)`, then save.
-3. Visit the Pages URL GitHub displays. `index.html` is the site entry point.
+SIM-30 describes a profile across **30 spectrums** in three categories:
 
-Use the **EN / فا** control in the top-right to switch language. The choice is remembered in that browser. The assessment can be switched at any point without losing answers.
+| Category | Spectrums | Focus |
+| --- | ---: | --- |
+| Social | 10 | Interpersonal dynamics and how a person relates to others |
+| Internal | 14 | Emotional energy, impulses, drives, and inner equilibrium |
+| Mind | 6 | Cognitive and information-processing styles |
 
-## Project layout
+Each spectrum uses five descriptive levels along an activation-to-restraint axis: Level 1 represents the active, expressive pole; Level 5 represents the restrained pole; and Level 3 is the midpoint. The model summarizes category averages as a three-letter **SIM Signature**: A (active), B (balanced), or R (restrained), in Social–Internal–Mind order.
+
+**Read the [complete SIM-30 framework and spectrum reference](docs/Personality%20Spectrums.md)** for the full tables, pole descriptions, and guidance for interpreting profiles.
+
+SIM-30 is an interpretive profile framework, not a clinical or diagnostic assessment.
+
+## Explore a profile
+
+The repository includes a bilingual English / فارسی browser assessment. It covers all 30 spectrums, supports right-to-left Persian layout, and can export a profile chart as PNG or SVG and the scores as text. The selected language is remembered in the browser.
+
+- Open `index.html` locally in a browser, or
+- Enable GitHub Pages for this repository to host the assessment online. In **Settings → Pages**, select **Deploy from a branch**, then choose `main` and `/ (root)`.
+
+## Repository contents
 
 ```text
-index.html                  GitHub Pages entry point
-css/styles.css              Responsive styling, including RTL layout
-js/app.js                   Quiz flow, translations, chart rendering, exports
-js/questions.js             English and Persian versions of all 30 questions
-assets/images/              Existing profile artwork
-assets/generated/           Local output from the Python chart tool (ignored)
-docs/Personality Spectrums.md  Framework notes and spectrum reference
-docs/profiles/              Sample profiles and editable template
-tools/sim30_plot.py         Optional Python chart renderer
+index.html                     Browser assessment entry point
+css/styles.css                 Responsive styles and RTL layout
+js/app.js                      Assessment flow, chart rendering, and exports
+js/questions.js                English and Persian question content
+assets/images/                 Existing profile artwork
+assets/generated/              Local Python chart output (Git-ignored)
+docs/Personality Spectrums.md  Full framework and spectrum reference
+docs/profiles/                 Example profiles and editable template
+tools/sim30_plot.py            Optional Python chart renderer
+tools/requirements.txt         Renderer dependencies
 ```
 
-## Optional Python chart renderer
+## Generate charts from profile files (optional)
 
-Install the dependencies and generate charts for the sample profiles:
+Install the renderer dependencies and generate charts for the example profiles:
 
 ```bash
 python -m pip install -r tools/requirements.txt
 python tools/sim30_plot.py
 ```
 
-Charts are saved under `assets/generated/` (not tracked by Git). To render a custom profile, copy `docs/profiles/template.txt`, update the name and 1–5 scores, and pass the file path:
+Charts are saved under `assets/generated/` and are not tracked by Git. To create a custom profile, copy `docs/profiles/template.txt`, update the name and 1–5 scores, then pass the file path:
 
 ```bash
 python tools/sim30_plot.py path/to/my-profile.txt
