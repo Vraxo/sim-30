@@ -1,0 +1,6 @@
+# Generated profile charts from tools/sim30_plot.py
+/assets/generated/
+
+# Python bytecode
+__pycache__/
+*.py[cod]

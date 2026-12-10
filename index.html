@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101114">
+  <meta name="description" content="Explore a character's personality across 30 spectrums with the SIM-30 profile generator.">
+  <title>SIM-30 — Profile Generator</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/questions.js" defer></script>
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+  <main class="app-shell">
+    <header class="topbar">
+      <a class="brand" href="./" aria-label="SIM-30 home"><span class="brand-mark">S</span><span>SIM<span class="brand-dash">—</span>30</span></a>
+      <div class="language-switch" role="group" aria-label="Language">
+        <button class="language-button is-selected" type="button" data-language="en" aria-pressed="true">EN</button>
+        <button class="language-button" type="button" data-language="fa" aria-pressed="false">فا</button>
+      </div>
+    </header>
+
+    <section class="intro" aria-labelledby="pageTitle">
+      <p class="eyebrow" data-i18n="eyebrow">SOCIAL · INTERNAL · MIND</p>
+      <h1 id="pageTitle" data-i18n="title">A personality, in more than one dimension.</h1>
+      <p class="intro-copy" data-i18n="subtitle">Map a character across 30 spectrums. Choose the traits that fit best, then explore the shape of their profile.</p>
+    </section>
+
+    <section class="quiz-card" aria-live="polite">
+      <div class="screen setup-screen active" id="setupScreen">
+        <div class="section-heading">
+          <span class="step-index">01</span>
+          <div><p class="eyebrow" data-i18n="startEyebrow">START WITH A NAME</p><h2 data-i18n="welcome">Who are we profiling?</h2></div>
+        </div>
+        <label class="field-label" for="profileName" data-i18n="nameLabel">Character or profile name</label>
+        <input id="profileName" class="name-input" type="text" value="Batman" maxlength="48" autocomplete="off" data-i18n-placeholder="namePlaceholder" placeholder="For example, Batman">
+        <div class="start-row"><p class="helper-copy" data-i18n="timeHint">30 quick prompts · about 3 minutes</p><button class="button button-primary" id="startButton" type="button"><span data-i18n="start">Begin assessment</span><span aria-hidden="true">↗</span></button></div>
+      </div>
+
+      <div class="screen quiz-screen" id="quizScreen" hidden>
+        <div class="quiz-topline"><p class="eyebrow" id="qMeta">SOCIAL · 01 / 30</p><p class="progress-copy" id="progressCopy">01 / 30</p></div>
+        <div class="progress-track" role="progressbar" aria-label="Assessment progress" aria-valuemin="0" aria-valuemax="30" aria-valuenow="0"><span class="progress-fill" id="progressBar"></span></div>
+        <h2 class="question-title" id="qTitle"></h2>
+        <p class="question-hint" data-i18n="chooseHint">Choose the description that feels closest.</p>
+        <div class="option-list" id="optionList"></div>
+        <button class="text-button back-button" id="backButton" type="button">← <span data-i18n="back">Back</span></button>
+      </div>
+
+      <div class="screen result-screen" id="resultScreen" hidden>
+        <div class="result-heading"><div><p class="eyebrow" data-i18n="resultEyebrow">PROFILE COMPLETE</p><h2><span data-i18n="profileFor">Profile for</span> <span id="resultName"></span></h2></div><span class="signature-chip" id="signatureChip">A—B—R</span></div>
+        <p class="result-summary" id="resultSummary"></p>
+        <div class="chart-frame" id="chartContainer" aria-label="SIM-30 profile chart"></div>
+        <div class="legend-row"><span><i class="legend-dot active-dot"></i><span data-i18n="activeLegend">Active / expressive</span></span><span><i class="legend-dot balanced-dot"></i><span data-i18n="balancedLegend">Balanced</span></span><span><i class="legend-dot restrained-dot"></i><span data-i18n="restrainedLegend">Restrained / grounded</span></span></div>
+        <div class="result-actions">
+          <button class="button button-primary" id="pngButton" type="button" data-i18n="downloadPng">Download PNG</button>
+          <button class="button button-secondary" id="svgButton" type="button" data-i18n="downloadSvg">Download SVG</button>
+          <button class="button button-secondary" id="txtButton" type="button" data-i18n="downloadTxt">Download data</button>
+          <button class="button button-quiet" id="restartButton" type="button" data-i18n="retake">Start over</button>
+        </div>
+      </div>
+    </section>
+
+    <footer class="site-footer"><span data-i18n="footer">A reflective tool, not a clinical assessment.</span><span>SIM-30 <span class="footer-dot">●</span> 30 spectrums</span></footer>
+  </main>
+</body>
+</html>
