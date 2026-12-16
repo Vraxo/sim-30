@@ -180,3 +180,10 @@
   .atlas-detail-identity { gap: 11px; }
   .atlas-detail-image { width: 68px; height: 68px; }
 }
+
+.atlas-detail-avatar { position: relative; display: block; width: 88px; height: 88px; flex: 0 0 auto; overflow: hidden; border: 1px solid #625c78; border-radius: 12px; }
+.atlas-detail-image { display: block; width: 100%; height: 100%; object-fit: cover; }
+.atlas-detail-initials { display: grid; width: 100%; height: 100%; place-items: center; color: #d3c7ff; background: linear-gradient(145deg, rgba(185,165,255,.24), rgba(185,165,255,.05)); font: 800 17px 'Manrope', sans-serif; }
+@media (max-width: 560px) {
+  .atlas-detail-avatar { width: 68px; height: 68px; }
+}
