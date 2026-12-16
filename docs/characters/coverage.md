@@ -1,8 +1,8 @@
 # SIM-30 Profile Completeness
 
-**Complete profiles: 44 / 44 characters.**
+**Complete profiles: 45 / 45 characters.**
 
-**Profile points: 1320 / 1320.**
+**Profile points: 1350 / 1350.**
 
 Every character has one score for each of the 30 canonical SIM-30 dimensions:
 
@@ -17,4 +17,4 @@ Scores are integer values from 1 to 5 and use the exact option order defined in 
 
 The scores are initial curated interpretations, informed by established character portrayals and supported by external descriptive ratings where relevant. They are not direct conversions of the OpenPsychometrics 1–100 ratings, nor official or clinical personality assessments.
 
-The earlier 30 × 5 representative ledger has been retired as the measure of progress. Historical representative assignments remain in `assignments/` but are not used by the profile browser.
+The earlier 30 × 5 representative ledger has been retired as the measure of progress. Historical representative assignments remain in this documentation directory under `assignments/`; they are not used by the profile browser.

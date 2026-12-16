@@ -1,14 +1,16 @@
 # SIM-30 Character Profiles
 
-The Character Atlas now stores a **complete 30-dimensional SIM-30 profile for every character**.
+The Character Atlas uses one canonical character database under `data/characters/`. The files in this documentation directory are explanatory documentation and historical curation records; they are **not a second copy of the live database**.
 
-## Profile data
+## Canonical profile data
 
-- `data/characters/profiles.json` contains one profile for each character ID.
-- Every profile contains exactly 30 integer scores, keyed by the canonical SIM-30 dimension IDs.
-- Every score is on the existing 1–5 scale. The dimension order and level labels are defined in `profile-model.json`.
-- `index.json` points to the character identity records, the profile database, and the shared profile model.
-- The Atlas uses these complete profiles for character details, dimension filters, and score distributions.
+- [Character index](../../data/characters/index.json) lists all character identity records and the profile/model files.
+- [Character identity records](../../data/characters/characters/) contain names, source materials, appearance details, and portrait references.
+- [Complete profiles](../../data/characters/profiles.json) contains one 30-dimensional profile for every character ID.
+- [Profile model](../../data/characters/profile-model.json) defines the canonical dimensions and their five levels.
+- [Source register](../../data/characters/sources.json) records external sources used by the curated data.
+
+The Atlas loads the index at runtime and follows its paths. Edit the canonical files under `data/characters/`; do not create parallel copies under `docs/characters/`.
 
 ## Scoring
 
@@ -18,12 +20,10 @@ These are editorial character profiles, not official, clinical, or independently
 
 The source data for supplementary descriptive ratings is the [OpenPsychometrics Statistical Which Character dataset](https://openpsychometrics.org/tests/characters/data/), with methodology documented [here](https://openpsychometrics.org/tests/characters/documentation/).
 
-## Character identity and portraits
+## Portrait rights
 
-Identity, work, appearances, source pages, and optional portraits remain in the individual files under `data/characters/characters/`. The documentation copies under `docs/characters/characters/` mirror those identity records.
-
-Third-party portrait copyright and reuse permissions remain unverified unless a record documents reliable permission. A working image URL is not evidence of reuse permission.
+Third-party portrait copyright and reuse permissions remain unverified unless a record documents reliable permission. A working image URL or a local copy is not evidence of reuse permission.
 
 ## Legacy representative assignments
 
-The files under `assignments/` preserve the earlier representative-level curation and its source evidence. They are retained for historical reference only; they no longer determine character profiles, Atlas filters, or profile completeness.
+The files under [assignments/](assignments/) preserve the earlier representative-level curation and its source evidence. They are retained for historical reference only; they no longer determine character profiles, Atlas filters, or profile completeness.
