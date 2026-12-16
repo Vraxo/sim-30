@@ -1,6 +1,5 @@
 import { QUESTIONS } from "../assessment/questions.js";
-import { COPY as CHART_COPY, CATEGORY_ORDER, SCORE_COLORS } from "../assessment/copy.js";
-import { createChart } from "../assessment/chart.js";
+import { CATEGORY_ORDER } from "../assessment/copy.js";
 
 (() => {
   "use strict";
