@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "character": {
+    "id": "kaylee-frye",
+    "name": "Kaylee Frye",
+    "name_fa": "کیلی فرای",
+    "work": "Firefly",
+    "format": "science-fiction television series character",
+    "portrayed_by": "Jewel Staite",
+    "source_page": "https://www.openpsychometrics.org/tests/characters/stats/FS/4/",
+    "source_materials": [
+      {
+        "title": "Firefly",
+        "type": "television_series",
+        "creator": "Joss Whedon",
+        "year": 2002,
+        "role": "origin"
+      }
+    ],
+    "image": "https://m.media-amazon.com/images/M/MV5BMTMzMDk3OTE5OV5BMl5BanBnXkFtZTYwODc4NjI3._V1_FMjpg_UX1000_.jpg",
+    "image_credit": {
+      "type": "third-party-web-image",
+      "creator": "IMDb",
+      "source": "https://www.imdb.com/title/tt0303461/mediaviewer/rm3687815424/",
+      "license": "To be reviewed by the project maintainer.",
+      "notes": "Promotional image of Jewel Staite as Kaylee Frye. Externally hosted; the project does not claim ownership or reuse permission."
+    }
+  }
+}
