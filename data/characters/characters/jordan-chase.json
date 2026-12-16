@@ -1,0 +1,117 @@
+{
+  "schema_version": 1,
+  "character": {
+    "id": "jordan-chase",
+    "name": "Jordan Chase",
+    "name_fa": "جردن چیس",
+    "work": "Dexter",
+    "format": "television series character",
+    "portrayed_by": "Jonny Lee Miller",
+    "source_page": "https://www.tvmaze.com/shows/161/dexter/characters",
+    "source_materials": [
+      {
+        "title": "Dexter",
+        "type": "television_series",
+        "creator": "James Manos Jr.",
+        "year": 2006,
+        "role": "portrayal"
+      }
+    ],
+    "image": "https://static.tvmaze.com/uploads/images/medium_portrait/0/2238.jpg",
+    "sim30_profile": {
+      "model_version": 2,
+      "scores": {
+        "Extraversion": {
+          "value": 1
+        },
+        "Assertiveness": {
+          "value": 1
+        },
+        "Leadership": {
+          "value": 1
+        },
+        "Competition": {
+          "value": 1
+        },
+        "Antagonism": {
+          "value": 1
+        },
+        "Bluntness": {
+          "value": 1
+        },
+        "Playfulness": {
+          "value": 2
+        },
+        "Honesty": {
+          "value": 5
+        },
+        "Trust": {
+          "value": 5
+        },
+        "Arrogance": {
+          "value": 1
+        },
+        "Emotion": {
+          "value": 5
+        },
+        "Neuroticism": {
+          "value": 4
+        },
+        "Impulsiveness": {
+          "value": 4
+        },
+        "Adventure": {
+          "value": 3
+        },
+        "Resentment": {
+          "value": 1
+        },
+        "Entitlement": {
+          "value": 1
+        },
+        "Determination": {
+          "value": 1
+        },
+        "Discipline": {
+          "value": 1
+        },
+        "Freedom": {
+          "value": 1
+        },
+        "Self-reliance": {
+          "value": 1
+        },
+        "Self-Efficacy": {
+          "value": 1
+        },
+        "Sensitivity": {
+          "value": 5
+        },
+        "Self-transcendence": {
+          "value": 5
+        },
+        "Optimism": {
+          "value": 1
+        },
+        "Intuition": {
+          "value": 2
+        },
+        "Perceiving": {
+          "value": 5
+        },
+        "Creativity": {
+          "value": 3
+        },
+        "Openness": {
+          "value": 1
+        },
+        "Self-awareness": {
+          "value": 5
+        },
+        "Bias": {
+          "value": 1
+        }
+      }
+    }
+  }
+}

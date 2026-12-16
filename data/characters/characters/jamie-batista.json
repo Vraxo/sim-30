@@ -1,0 +1,117 @@
+{
+  "schema_version": 1,
+  "character": {
+    "id": "jamie-batista",
+    "name": "Jamie Batista",
+    "name_fa": "جیمی باتیستا",
+    "work": "Dexter",
+    "format": "television series character",
+    "portrayed_by": "Aimee Garcia",
+    "source_page": "https://www.tvmaze.com/shows/161/dexter/characters",
+    "source_materials": [
+      {
+        "title": "Dexter",
+        "type": "television_series",
+        "creator": "James Manos Jr.",
+        "year": 2006,
+        "role": "portrayal"
+      }
+    ],
+    "image": "https://static.tvmaze.com/uploads/images/medium_portrait/145/363722.jpg",
+    "sim30_profile": {
+      "model_version": 2,
+      "scores": {
+        "Extraversion": {
+          "value": 2
+        },
+        "Assertiveness": {
+          "value": 3
+        },
+        "Leadership": {
+          "value": 4
+        },
+        "Competition": {
+          "value": 5
+        },
+        "Antagonism": {
+          "value": 4
+        },
+        "Bluntness": {
+          "value": 4
+        },
+        "Playfulness": {
+          "value": 2
+        },
+        "Honesty": {
+          "value": 3
+        },
+        "Trust": {
+          "value": 2
+        },
+        "Arrogance": {
+          "value": 4
+        },
+        "Emotion": {
+          "value": 2
+        },
+        "Neuroticism": {
+          "value": 3
+        },
+        "Impulsiveness": {
+          "value": 4
+        },
+        "Adventure": {
+          "value": 3
+        },
+        "Resentment": {
+          "value": 4
+        },
+        "Entitlement": {
+          "value": 4
+        },
+        "Determination": {
+          "value": 2
+        },
+        "Discipline": {
+          "value": 2
+        },
+        "Freedom": {
+          "value": 4
+        },
+        "Self-reliance": {
+          "value": 3
+        },
+        "Self-Efficacy": {
+          "value": 2
+        },
+        "Sensitivity": {
+          "value": 1
+        },
+        "Self-transcendence": {
+          "value": 2
+        },
+        "Optimism": {
+          "value": 2
+        },
+        "Intuition": {
+          "value": 3
+        },
+        "Perceiving": {
+          "value": 4
+        },
+        "Creativity": {
+          "value": 3
+        },
+        "Openness": {
+          "value": 3
+        },
+        "Self-awareness": {
+          "value": 3
+        },
+        "Bias": {
+          "value": 3
+        }
+      }
+    }
+  }
+}

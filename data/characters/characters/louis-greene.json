@@ -1,0 +1,117 @@
+{
+  "schema_version": 1,
+  "character": {
+    "id": "louis-greene",
+    "name": "Louis Greene",
+    "name_fa": "لوئیس گرین",
+    "work": "Dexter",
+    "format": "television series character",
+    "portrayed_by": "Josh Cooke",
+    "source_page": "https://www.tvmaze.com/shows/161/dexter/characters",
+    "source_materials": [
+      {
+        "title": "Dexter",
+        "type": "television_series",
+        "creator": "James Manos Jr.",
+        "year": 2006,
+        "role": "portrayal"
+      }
+    ],
+    "image": "https://static.tvmaze.com/uploads/images/medium_portrait/0/2236.jpg",
+    "sim30_profile": {
+      "model_version": 2,
+      "scores": {
+        "Extraversion": {
+          "value": 3
+        },
+        "Assertiveness": {
+          "value": 2
+        },
+        "Leadership": {
+          "value": 4
+        },
+        "Competition": {
+          "value": 2
+        },
+        "Antagonism": {
+          "value": 2
+        },
+        "Bluntness": {
+          "value": 2
+        },
+        "Playfulness": {
+          "value": 2
+        },
+        "Honesty": {
+          "value": 5
+        },
+        "Trust": {
+          "value": 4
+        },
+        "Arrogance": {
+          "value": 2
+        },
+        "Emotion": {
+          "value": 3
+        },
+        "Neuroticism": {
+          "value": 2
+        },
+        "Impulsiveness": {
+          "value": 1
+        },
+        "Adventure": {
+          "value": 2
+        },
+        "Resentment": {
+          "value": 2
+        },
+        "Entitlement": {
+          "value": 2
+        },
+        "Determination": {
+          "value": 1
+        },
+        "Discipline": {
+          "value": 2
+        },
+        "Freedom": {
+          "value": 2
+        },
+        "Self-reliance": {
+          "value": 3
+        },
+        "Self-Efficacy": {
+          "value": 2
+        },
+        "Sensitivity": {
+          "value": 4
+        },
+        "Self-transcendence": {
+          "value": 4
+        },
+        "Optimism": {
+          "value": 4
+        },
+        "Intuition": {
+          "value": 3
+        },
+        "Perceiving": {
+          "value": 2
+        },
+        "Creativity": {
+          "value": 3
+        },
+        "Openness": {
+          "value": 2
+        },
+        "Self-awareness": {
+          "value": 5
+        },
+        "Bias": {
+          "value": 2
+        }
+      }
+    }
+  }
+}

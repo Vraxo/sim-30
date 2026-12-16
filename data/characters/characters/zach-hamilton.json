@@ -1,0 +1,117 @@
+{
+  "schema_version": 1,
+  "character": {
+    "id": "zach-hamilton",
+    "name": "Zach Hamilton",
+    "name_fa": "زک همیلتون",
+    "work": "Dexter",
+    "format": "television series character",
+    "portrayed_by": "Sam Underwood",
+    "source_page": "https://www.tvmaze.com/shows/161/dexter/characters",
+    "source_materials": [
+      {
+        "title": "Dexter",
+        "type": "television_series",
+        "creator": "James Manos Jr.",
+        "year": 2006,
+        "role": "portrayal"
+      }
+    ],
+    "image": "https://www.paramountpressexpress.com/paramount-plus/shows/dexter/photos/",
+    "sim30_profile": {
+      "model_version": 2,
+      "scores": {
+        "Extraversion": {
+          "value": 3
+        },
+        "Assertiveness": {
+          "value": 2
+        },
+        "Leadership": {
+          "value": 3
+        },
+        "Competition": {
+          "value": 2
+        },
+        "Antagonism": {
+          "value": 3
+        },
+        "Bluntness": {
+          "value": 3
+        },
+        "Playfulness": {
+          "value": 2
+        },
+        "Honesty": {
+          "value": 3
+        },
+        "Trust": {
+          "value": 2
+        },
+        "Arrogance": {
+          "value": 3
+        },
+        "Emotion": {
+          "value": 2
+        },
+        "Neuroticism": {
+          "value": 3
+        },
+        "Impulsiveness": {
+          "value": 1
+        },
+        "Adventure": {
+          "value": 1
+        },
+        "Resentment": {
+          "value": 2
+        },
+        "Entitlement": {
+          "value": 3
+        },
+        "Determination": {
+          "value": 1
+        },
+        "Discipline": {
+          "value": 2
+        },
+        "Freedom": {
+          "value": 2
+        },
+        "Self-reliance": {
+          "value": 2
+        },
+        "Self-Efficacy": {
+          "value": 2
+        },
+        "Sensitivity": {
+          "value": 2
+        },
+        "Self-transcendence": {
+          "value": 3
+        },
+        "Optimism": {
+          "value": 3
+        },
+        "Intuition": {
+          "value": 3
+        },
+        "Perceiving": {
+          "value": 2
+        },
+        "Creativity": {
+          "value": 3
+        },
+        "Openness": {
+          "value": 2
+        },
+        "Self-awareness": {
+          "value": 4
+        },
+        "Bias": {
+          "value": 3
+        }
+      }
+    }
+  }
+}

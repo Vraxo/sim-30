@@ -1,0 +1,117 @@
+{
+  "schema_version": 1,
+  "character": {
+    "id": "thomas-matthews",
+    "name": "Thomas Matthews",
+    "name_fa": "توماس متیوز",
+    "work": "Dexter",
+    "format": "television series character",
+    "portrayed_by": "Geoff Pierson",
+    "source_page": "https://www.tvmaze.com/shows/161/dexter/characters",
+    "source_materials": [
+      {
+        "title": "Dexter",
+        "type": "television_series",
+        "creator": "James Manos Jr.",
+        "year": 2006,
+        "role": "portrayal"
+      }
+    ],
+    "image": "https://static.tvmaze.com/uploads/images/medium_portrait/145/363721.jpg",
+    "sim30_profile": {
+      "model_version": 2,
+      "scores": {
+        "Extraversion": {
+          "value": 3
+        },
+        "Assertiveness": {
+          "value": 1
+        },
+        "Leadership": {
+          "value": 1
+        },
+        "Competition": {
+          "value": 2
+        },
+        "Antagonism": {
+          "value": 2
+        },
+        "Bluntness": {
+          "value": 3
+        },
+        "Playfulness": {
+          "value": 4
+        },
+        "Honesty": {
+          "value": 4
+        },
+        "Trust": {
+          "value": 4
+        },
+        "Arrogance": {
+          "value": 2
+        },
+        "Emotion": {
+          "value": 4
+        },
+        "Neuroticism": {
+          "value": 3
+        },
+        "Impulsiveness": {
+          "value": 4
+        },
+        "Adventure": {
+          "value": 4
+        },
+        "Resentment": {
+          "value": 2
+        },
+        "Entitlement": {
+          "value": 2
+        },
+        "Determination": {
+          "value": 2
+        },
+        "Discipline": {
+          "value": 2
+        },
+        "Freedom": {
+          "value": 4
+        },
+        "Self-reliance": {
+          "value": 2
+        },
+        "Self-Efficacy": {
+          "value": 2
+        },
+        "Sensitivity": {
+          "value": 4
+        },
+        "Self-transcendence": {
+          "value": 4
+        },
+        "Optimism": {
+          "value": 4
+        },
+        "Intuition": {
+          "value": 3
+        },
+        "Perceiving": {
+          "value": 5
+        },
+        "Creativity": {
+          "value": 3
+        },
+        "Openness": {
+          "value": 4
+        },
+        "Self-awareness": {
+          "value": 4
+        },
+        "Bias": {
+          "value": 3
+        }
+      }
+    }
+  }
+}

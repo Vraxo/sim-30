@@ -1,0 +1,117 @@
+{
+  "schema_version": 1,
+  "character": {
+    "id": "lumen-pierce",
+    "name": "Lumen Pierce",
+    "name_fa": "لومن پیرس",
+    "work": "Dexter",
+    "format": "television series character",
+    "portrayed_by": "Julia Stiles",
+    "source_page": "https://www.tvmaze.com/shows/161/dexter/characters",
+    "source_materials": [
+      {
+        "title": "Dexter",
+        "type": "television_series",
+        "creator": "James Manos Jr.",
+        "year": 2006,
+        "role": "portrayal"
+      }
+    ],
+    "image": "https://static.tvmaze.com/uploads/images/medium_portrait/0/2242.jpg",
+    "sim30_profile": {
+      "model_version": 2,
+      "scores": {
+        "Extraversion": {
+          "value": 4
+        },
+        "Assertiveness": {
+          "value": 3
+        },
+        "Leadership": {
+          "value": 3
+        },
+        "Competition": {
+          "value": 5
+        },
+        "Antagonism": {
+          "value": 3
+        },
+        "Bluntness": {
+          "value": 3
+        },
+        "Playfulness": {
+          "value": 4
+        },
+        "Honesty": {
+          "value": 3
+        },
+        "Trust": {
+          "value": 4
+        },
+        "Arrogance": {
+          "value": 4
+        },
+        "Emotion": {
+          "value": 1
+        },
+        "Neuroticism": {
+          "value": 2
+        },
+        "Impulsiveness": {
+          "value": 3
+        },
+        "Adventure": {
+          "value": 2
+        },
+        "Resentment": {
+          "value": 2
+        },
+        "Entitlement": {
+          "value": 4
+        },
+        "Determination": {
+          "value": 2
+        },
+        "Discipline": {
+          "value": 2
+        },
+        "Freedom": {
+          "value": 2
+        },
+        "Self-reliance": {
+          "value": 2
+        },
+        "Self-Efficacy": {
+          "value": 2
+        },
+        "Sensitivity": {
+          "value": 1
+        },
+        "Self-transcendence": {
+          "value": 1
+        },
+        "Optimism": {
+          "value": 2
+        },
+        "Intuition": {
+          "value": 3
+        },
+        "Perceiving": {
+          "value": 3
+        },
+        "Creativity": {
+          "value": 3
+        },
+        "Openness": {
+          "value": 2
+        },
+        "Self-awareness": {
+          "value": 3
+        },
+        "Bias": {
+          "value": 3
+        }
+      }
+    }
+  }
+}

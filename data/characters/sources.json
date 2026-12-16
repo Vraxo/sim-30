@@ -30,6 +30,13 @@
       "url": "https://thescriptsavant.com/movies/The_Dark_Knight_Rises.pdf",
       "license": "Third-party screenplay copy; research reference only.",
       "limitations": "Script draft may differ from released film; page locators refer to this copy."
+    },
+    {
+      "id": "tvmaze-dexter-character-catalog",
+      "title": "TVmaze — Dexter cast and characters",
+      "url": "https://www.tvmaze.com/shows/161/dexter/characters",
+      "license": "Cast and character metadata reference; character imagery remains the property of its respective rights holders.",
+      "limitations": "Used to cross-check series characters and performer credits; SIM-30 scores are independent editorial interpretations."
     }
   ]
 }
