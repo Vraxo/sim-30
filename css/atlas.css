@@ -592,3 +592,89 @@
 .atlas-browser > .atlas-section-heading { margin-bottom: 12px; }
 .atlas-browser > .atlas-section-heading h2 { font-size: 16px; font-weight: 600; letter-spacing: -.015em; }
 .atlas-toolbar { margin-bottom: 18px; padding-block: 8px; }
+
+
+/* Keep portraits full-size when profile bars are enabled, and make hover
+   feedback equally visible with or without the optional chart. */
+.atlas-character-grid.has-profile-bars {
+  grid-template-columns: repeat(auto-fill, minmax(124px, 1fr));
+  gap: 28px 18px;
+}
+.atlas-character-grid.has-profile-bars .atlas-character-card {
+  padding-block: 10px 12px;
+}
+.atlas-character-grid.has-profile-bars .atlas-character-avatar-wrap {
+  width: 112px;
+  height: 112px;
+  flex: 0 0 112px;
+}
+.atlas-character-grid.has-profile-bars .atlas-character-avatar.is-circular {
+  width: clamp(68px, 6vw, 88px);
+  height: clamp(68px, 6vw, 88px);
+  border-width: 2px;
+  border-color: #625a7b;
+}
+.atlas-character-grid.has-profile-bars .atlas-character-avatar.is-circular .atlas-character-image {
+  width: 100%;
+  height: 100%;
+}
+.atlas-character-card {
+  transition:
+    transform .28s cubic-bezier(.2,.8,.2,1),
+    background-color .22s ease,
+    border-color .22s ease,
+    box-shadow .28s ease;
+}
+.atlas-character-card:hover,
+.atlas-character-card:focus-visible {
+  z-index: 2;
+  transform: translateY(-6px);
+  border-color: color-mix(in srgb, var(--purple) 68%, transparent);
+  background: color-mix(in srgb, var(--purple) 9%, transparent);
+  box-shadow: 0 10px 24px rgba(0,0,0,.24), 0 0 0 1px rgba(171,157,242,.08);
+}
+.atlas-character-avatar-wrap {
+  transition: transform .3s cubic-bezier(.2,.8,.2,1), filter .3s ease;
+}
+.atlas-character-card:hover .atlas-character-avatar-wrap,
+.atlas-character-card:focus-visible .atlas-character-avatar-wrap {
+  transform: scale(1.075);
+  filter: drop-shadow(0 5px 10px rgba(171,157,242,.18));
+}
+.atlas-character-card:hover .atlas-character-image,
+.atlas-character-card:focus-visible .atlas-character-image {
+  transform: scale(1.11);
+  filter: saturate(1.14) contrast(1.035);
+}
+@media (max-width: 560px) {
+  .atlas-character-grid.has-profile-bars {
+    grid-template-columns: repeat(auto-fill, minmax(116px, 1fr));
+    gap: 22px 10px;
+  }
+  .atlas-character-grid.has-profile-bars .atlas-character-avatar-wrap {
+    width: 104px;
+    height: 104px;
+    flex-basis: 104px;
+  }
+  .atlas-character-grid.has-profile-bars .atlas-character-avatar.is-circular {
+    width: 72px;
+    height: 72px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .atlas-character-card,
+  .atlas-character-avatar-wrap,
+  .atlas-character-image {
+    transition: none !important;
+  }
+  .atlas-character-card:hover .atlas-character-avatar-wrap,
+  .atlas-character-card:focus-visible .atlas-character-avatar-wrap {
+    transform: none;
+    filter: none;
+  }
+  .atlas-character-card:hover .atlas-character-image,
+  .atlas-character-card:focus-visible .atlas-character-image {
+    transform: none;
+    filter: none;
+  }
+}
