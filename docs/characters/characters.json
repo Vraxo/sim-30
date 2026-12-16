@@ -1,5 +1,5 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "sources": [
     {
       "id": "openpsychometrics-swcpq",
@@ -59,6 +59,16 @@
             }
           ]
         }
+      ],
+      "name_fa": "جویی تریبیانی",
+      "source_materials": [
+        {
+          "title": "Friends",
+          "type": "television_series",
+          "creator": "David Crane and Marta Kauffman",
+          "year": 1994,
+          "role": "origin"
+        }
       ]
     },
     {
@@ -107,6 +117,16 @@
               "respondents": 582
             }
           ]
+        }
+      ],
+      "name_fa": "جیم هالپرت",
+      "source_materials": [
+        {
+          "title": "The Office (US)",
+          "type": "television_series",
+          "creator": "Greg Daniels",
+          "year": 2005,
+          "role": "origin"
         }
       ]
     },
@@ -177,6 +197,23 @@
             }
           ]
         }
+      ],
+      "name_fa": "سم‌وایز گمجی",
+      "source_materials": [
+        {
+          "title": "The Lord of the Rings",
+          "type": "novel",
+          "creator": "J. R. R. Tolkien",
+          "year": "1954–1955",
+          "role": "origin"
+        },
+        {
+          "title": "The Lord of the Rings film trilogy",
+          "type": "film_trilogy",
+          "creator": "Peter Jackson, Fran Walsh, and Philippa Boyens",
+          "year": "2001–2003",
+          "role": "adaptation"
+        }
       ]
     },
     {
@@ -215,6 +252,16 @@
               "respondents": 420
             }
           ]
+        }
+      ],
+      "name_fa": "نئو",
+      "source_materials": [
+        {
+          "title": "The Matrix",
+          "type": "film",
+          "creator": "Lana and Lilly Wachowski",
+          "year": 1999,
+          "role": "origin"
         }
       ]
     },
@@ -284,6 +331,16 @@
               "respondents": 45
             }
           ]
+        }
+      ],
+      "name_fa": "الیوت آلدرسون",
+      "source_materials": [
+        {
+          "title": "Mr. Robot",
+          "type": "television_series",
+          "creator": "Sam Esmail",
+          "year": 2015,
+          "role": "origin"
         }
       ]
     }

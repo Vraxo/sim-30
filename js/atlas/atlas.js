@@ -34,7 +34,10 @@
       assignment: "Level {level} · {label}", profileFor: "Character profile",
       error: "The character database could not be loaded. Please reload the page.",
       resultCount: "{count} results", browseLevel: "Explore level",
-      mediumLabelShort: "Medium", coverageLabel: "Coverage"
+      mediumLabelShort: "Medium", coverageLabel: "Coverage",
+      sourceMaterials: "Source materials", appearances: "Adaptations and appearances",
+      creator: "Creator", year: "Year", origin: "Original source", adaptation: "Adaptation",
+      typeTelevisionSeries: "Television series", typeNovel: "Novel", typeFilm: "Film", typeFilmTrilogy: "Film trilogy"
     },
     fa: {
       assessmentNav: "ارزیابی", atlasNav: "اطلس شخصیت‌ها",
@@ -68,7 +71,10 @@
       assignment: "سطح {level} · {label}", profileFor: "پروفایل شخصیت",
       error: "بارگذاری پایگاه شخصیت‌ها ناموفق بود. لطفاً صفحه را دوباره بارگذاری کنید.",
       resultCount: "{count} نتیجه", browseLevel: "مشاهدهٔ سطح",
-      mediumLabelShort: "رسانه", coverageLabel: "پوشش"
+      mediumLabelShort: "رسانه", coverageLabel: "پوشش",
+      sourceMaterials: "آثار و منابع", appearances: "اقتباس‌ها و حضورها",
+      creator: "آفریننده", year: "سال", origin: "منبع اصلی", adaptation: "اقتباس",
+      typeTelevisionSeries: "مجموعهٔ تلویزیونی", typeNovel: "رمان", typeFilm: "فیلم", typeFilmTrilogy: "سه‌گانهٔ سینمایی"
     }
   };
 
@@ -100,6 +106,11 @@
       value = value.replaceAll(`{${name}}`, String(replacement));
     }
     return value;
+  };
+  const sourceTypeLabel = (type) => {
+    const keys = { television_series: "typeTelevisionSeries", novel: "typeNovel", film: "typeFilm", film_trilogy: "typeFilmTrilogy" };
+    const key = keys[type];
+    return key ? t(key) : String(type || "").replaceAll("_", " ");
   };
   const escapeHtml = (value) => String(value ?? "").replace(/[&<>"']/g, (character) => ({
     "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"
@@ -212,7 +223,7 @@
   function matchesFilters(character) {
     const assignments = validAssignments(character);
     const searchText = [
-      character.name, character.work, character.format, character.portrayed_by,
+      character.name, character.name_fa, character.work, character.format, character.portrayed_by, ...(character.source_materials || []).map((item) => item.title),
       ...assignments.flatMap(({ spectrum, label, rationale }) => [spectrum, label, rationale])
     ].join(" ").toLocaleLowerCase();
     if (state.filters.query && !searchText.includes(state.filters.query.toLocaleLowerCase())) return false;
@@ -240,15 +251,27 @@
       }).join("");
       return `
         <button class="atlas-character-card${active ? " is-selected" : ""}" type="button" data-character-id="${escapeHtml(character.id)}" aria-pressed="${active}">
-          <span class="atlas-character-avatar" aria-hidden="true">${escapeHtml(initials)}</span>
+          <span class="atlas-character-avatar" aria-hidden="true">${character.image ? `<img class="atlas-character-image" src="${escapeHtml(character.image)}" alt="" loading="lazy"><span class="atlas-character-initials" hidden>${escapeHtml(initials)}</span>` : escapeHtml(initials)}</span>
           <span class="atlas-character-content">
             <strong>${escapeHtml(character.name)}</strong>
+            ${character.name_fa ? `<span class="atlas-character-name-fa" lang="fa" dir="rtl">${escapeHtml(character.name_fa)}</span>` : ""}
             <span class="atlas-character-work">${escapeHtml(character.work)}</span>
             <span class="atlas-character-tags">${tags}</span>
           </span>
           <span class="atlas-card-arrow" aria-hidden="true">↗</span>
         </button>`;
     }).join("");
+    bindImageFallbacks($("atlasCharacterGrid"));
+  }
+
+  function bindImageFallbacks(container) {
+    container.querySelectorAll(".atlas-character-image, .atlas-detail-image").forEach((image) => {
+      image.addEventListener("error", () => {
+        image.hidden = true;
+        const fallback = image.nextElementSibling;
+        if (fallback) fallback.hidden = false;
+      }, { once: true });
+    });
   }
 
   function renderCharacterDetail() {
@@ -297,13 +320,32 @@
     ];
 
     target.hidden = false;
+    const sourceMaterials = Array.isArray(character.source_materials) ? character.source_materials : [];
+    const sourceMaterialsMarkup = sourceMaterials.map((item) => `
+      <li><strong>${escapeHtml(item.title || "")}</strong>
+        <span>${escapeHtml(sourceTypeLabel(item.type))}</span>
+        ${item.role ? `<span>${escapeHtml(t(item.role))}</span>` : ""}
+        ${item.creator ? `<span>${escapeHtml(t("creator"))}: ${escapeHtml(item.creator)}</span>` : ""}
+        ${item.year ? `<span>${escapeHtml(t("year"))}: ${escapeHtml(item.year)}</span>` : ""}
+        ${item.url ? `<a href="${escapeHtml(item.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(t("openSource"))}</a>` : ""}
+      </li>`).join("");
+    const appearances = Array.isArray(character.appearances) ? character.appearances : [];
     target.innerHTML = `
-      <div class="atlas-detail-topline"><div><p class="eyebrow">${escapeHtml(t("profileFor"))}</p><h3>${escapeHtml(character.name)}</h3></div><button class="atlas-close-button" type="button" id="atlasCloseCharacter">${escapeHtml(t("closeDetails"))} ×</button></div>
+      <div class="atlas-detail-topline">
+        <div class="atlas-detail-identity">
+          <span class="atlas-detail-avatar">${character.image ? `<img class="atlas-detail-image" src="${escapeHtml(character.image)}" alt="${escapeHtml(character.name)}" loading="lazy">` : ""}<span class="atlas-detail-initials" ${character.image ? "hidden" : ""} aria-hidden="true">${escapeHtml(String(character.name || "?").split(/\s+/).slice(0, 2).map((part) => part[0] || "").join("").toUpperCase())}</span></span>
+          <div><p class="eyebrow">${escapeHtml(t("profileFor"))}</p><h3>${escapeHtml(character.name)}</h3>${character.name_fa ? `<p class="atlas-detail-name-fa" lang="fa" dir="rtl">${escapeHtml(character.name_fa)}</p>` : ""}</div>
+        </div>
+        <button class="atlas-close-button" type="button" id="atlasCloseCharacter">${escapeHtml(t("closeDetails"))} ×</button>
+      </div>
       <div class="atlas-character-meta"><span>${escapeHtml(t("work"))}: ${escapeHtml(character.work)}</span><span>${escapeHtml(t("medium"))}: ${escapeHtml(media)}</span>${character.portrayed_by ? `<span>Portrayed by: ${escapeHtml(character.portrayed_by)}</span>` : ""}</div>
+      ${sourceMaterialsMarkup ? `<section class="atlas-source-materials"><h4>${escapeHtml(t("sourceMaterials"))}</h4><ul>${sourceMaterialsMarkup}</ul></section>` : ""}
+      ${appearances.length ? `<section class="atlas-source-materials"><h4>${escapeHtml(t("appearances"))}</h4><ul>${appearances.map((item) => `<li><strong>${escapeHtml(item.title || "")}</strong><span>${escapeHtml(item.type || "")}</span>${item.year ? `<span>${escapeHtml(t("year"))}: ${escapeHtml(item.year)}</span>` : ""}</li>`).join("")}</ul></section>` : ""}
       <div class="atlas-detail-subheading"><h4>${escapeHtml(t("representedLevels"))}</h4></div>
       <div class="atlas-assignment-list">${assignmentMarkup}</div>
       ${sourceLinks.length ? `<div class="atlas-source-links">${sourceLinks.map((source) => `<a href="${escapeHtml(source.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(source.label)}</a>`).join("")}</div>` : ""}
     `;
+    bindImageFallbacks(target);
     $("atlasCloseCharacter").addEventListener("click", () => {
       state.selectedCharacter = null;
       renderCharacterGrid();
