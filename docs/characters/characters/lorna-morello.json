@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "character": {
+    "id": "lorna-morello",
+    "name": "Lorna Morello",
+    "name_fa": "لورنا مورلو",
+    "work": "Orange Is the New Black",
+    "format": "television drama series character",
+    "portrayed_by": "Yael Stone",
+    "source_page": "https://openpsychometrics.org/tests/characters/stats/ONB/9/",
+    "source_materials": [
+      {
+        "title": "Orange Is the New Black",
+        "type": "television_series",
+        "creator": "Jenji Kohan",
+        "year": 2013,
+        "role": "origin"
+      }
+    ],
+    "image": "https://assets.vogue.com/photos/589172988c64075803ad04c5/16%3A9/w_1280%2Cc_limit/yael-stone-orange-is-the-new-black.jpg?mbid=social_retweet",
+    "image_credit": {
+      "type": "third-party-web-image",
+      "creator": "Jessica Miglio / Netflix (via Vogue)",
+      "source": "https://www.vogue.com/article/orange-is-the-new-black-yael-stone",
+      "license": "To be reviewed by the project maintainer.",
+      "notes": "In-character photograph of Yael Stone as Lorna Morello, credited to Netflix in Vogue's feature. Externally hosted; the project does not claim ownership or reuse permission."
+    }
+  }
+}

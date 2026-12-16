@@ -1,5 +1,316 @@
 {
   "schema_version": 1,
   "category": "Internal",
-  "assignments": []
+  "assignments": [
+    {
+      "character_id": "lorna-morello",
+      "assignment": {
+        "spectrum": "Emotion",
+        "level": 1,
+        "label": "Passionate",
+        "confidence": "high",
+        "rationale": "Lorna is a strong Passionate representative: emotional rather than logical is rated 95.5 (262 respondents), romantic rather than dispassionate 95.7 (41), emotional rather than unemotional 96.3 (40), and sentimental 94.1 (25). Her expressive, idealistic, feeling-led characterization supports the emotional extreme. These crowd-sourced descriptors support a curator interpretation, not an official SIM-30 score.",
+        "evidence": [
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "emotional (not logical)",
+            "mean": 95.5,
+            "scale": "1–100",
+            "rank": 2,
+            "ranked_characters": 2125,
+            "standard_deviation": 9.6,
+            "respondents": 262
+          },
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "romantic (not dispassionate)",
+            "mean": 95.7,
+            "scale": "1–100",
+            "rank": 4,
+            "ranked_characters": 2125,
+            "standard_deviation": 14.4,
+            "respondents": 41
+          },
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "emotional (not unemotional)",
+            "mean": 96.3,
+            "scale": "1–100",
+            "rank": 4,
+            "ranked_characters": 2125,
+            "standard_deviation": 5.6,
+            "respondents": 40
+          },
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "sentimental (not unsentimental)",
+            "mean": 94.1,
+            "scale": "1–100",
+            "rank": 16,
+            "ranked_characters": 2125,
+            "standard_deviation": 12.7,
+            "respondents": 25
+          },
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "feeler (not thinker)",
+            "mean": 90.9,
+            "scale": "1–100",
+            "rank": 20,
+            "ranked_characters": 2125,
+            "standard_deviation": 14.4,
+            "respondents": 28
+          }
+        ]
+      }
+    },
+    {
+      "character_id": "deanna-troi",
+      "assignment": {
+        "spectrum": "Emotion",
+        "level": 2,
+        "label": "Empathetic",
+        "confidence": "high",
+        "rationale": "Deanna Troi is an archetypal empath, and the ratings directly support that role: empath is 97.1 (100 respondents; rank 1 of 2,125), touchy-feely 93.7 (15), kind 94.0 (21), and warm 90.0 (22). Her emotional awareness is directed toward understanding and responding to other people, distinguishing Empathetic from the more self-focused intensity of Passionate. These are curator interpretations of crowd-sourced descriptors, not official SIM-30 scores.",
+        "evidence": [
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "empath (not psychopath)",
+            "mean": 97.1,
+            "scale": "1–100",
+            "rank": 1,
+            "ranked_characters": 2125,
+            "standard_deviation": 8.5,
+            "respondents": 100
+          },
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "touchy-feely (not distant)",
+            "mean": 93.7,
+            "scale": "1–100",
+            "rank": 4,
+            "ranked_characters": 2125,
+            "standard_deviation": 9,
+            "respondents": 15
+          },
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "emotional (not unemotional)",
+            "mean": 86.7,
+            "scale": "1–100",
+            "rank": 174,
+            "ranked_characters": 2125,
+            "standard_deviation": 20.6,
+            "respondents": 26
+          },
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "warm (not cold)",
+            "mean": 90,
+            "scale": "1–100",
+            "rank": 46,
+            "ranked_characters": 2125,
+            "standard_deviation": 13.8,
+            "respondents": 22
+          },
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "kind (not cruel)",
+            "mean": 94,
+            "scale": "1–100",
+            "rank": 39,
+            "ranked_characters": 2125,
+            "standard_deviation": 9.7,
+            "respondents": 21
+          }
+        ]
+      }
+    },
+    {
+      "character_id": "data-tng",
+      "assignment": {
+        "spectrum": "Emotion",
+        "level": 3,
+        "label": "Reasoned",
+        "confidence": "high",
+        "rationale": "Data's emotional style is defined by deliberate reasoning rather than instinctive reaction. The exact reasoned descriptor is rated 93.8 (38 respondents; rank 2 of 2,125), supported by reasonable at 97.5 (24) and logical at 87.3 (32). This makes him a particularly direct representative of the Reasoned level. The assignment is a curator interpretation of crowd-sourced ratings, not an official SIM-30 score.",
+        "evidence": [
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "reasoned (not instinctual)",
+            "mean": 93.8,
+            "scale": "1–100",
+            "rank": 2,
+            "ranked_characters": 2125,
+            "standard_deviation": 15,
+            "respondents": 38
+          },
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "reasonable (not deranged)",
+            "mean": 97.5,
+            "scale": "1–100",
+            "rank": 1,
+            "ranked_characters": 2125,
+            "standard_deviation": 6.3,
+            "respondents": 24
+          },
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "logical (not emotional)",
+            "mean": 87.3,
+            "scale": "1–100",
+            "rank": 39,
+            "ranked_characters": 2125,
+            "standard_deviation": 20,
+            "respondents": 32
+          },
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "unemotional (not emotional)",
+            "mean": 88.9,
+            "scale": "1–100",
+            "rank": 7,
+            "ranked_characters": 2125,
+            "standard_deviation": 17.4,
+            "respondents": 25
+          }
+        ]
+      }
+    },
+    {
+      "character_id": "sheldon-cooper",
+      "assignment": {
+        "spectrum": "Emotion",
+        "level": 4,
+        "label": "Analytical",
+        "confidence": "medium",
+        "rationale": "Sheldon represents an analytical, logic-first approach rather than merely being calm or self-controlled. Analytical is rated 92.1 (18 respondents), with logical at 94.3 (468), analysis at 93.7 (59), and rational at 83.2 (420). The exact analytical sample is modest, so the placement is medium-confidence despite strong corroboration from larger samples.",
+        "evidence": [
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "analytical (not intuitive)",
+            "mean": 92.1,
+            "scale": "1–100",
+            "rank": 14,
+            "ranked_characters": 2125,
+            "standard_deviation": 17.1,
+            "respondents": 18
+          },
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "logical (not emotional)",
+            "mean": 94.3,
+            "scale": "1–100",
+            "rank": 1,
+            "ranked_characters": 2125,
+            "standard_deviation": 13.3,
+            "respondents": 468
+          },
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "analysis (not common sense)",
+            "mean": 93.7,
+            "scale": "1–100",
+            "rank": 5,
+            "ranked_characters": 2125,
+            "standard_deviation": 14.8,
+            "respondents": 59
+          },
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "rational (not whimsical)",
+            "mean": 83.2,
+            "scale": "1–100",
+            "rank": 140,
+            "ranked_characters": 2125,
+            "standard_deviation": 27.6,
+            "respondents": 420
+          },
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "cold (not warm)",
+            "mean": 83.3,
+            "scale": "1–100",
+            "rank": 153,
+            "ranked_characters": 2125,
+            "standard_deviation": 17.8,
+            "respondents": 387
+          }
+        ]
+      }
+    },
+    {
+      "character_id": "the-operative-serenity",
+      "assignment": {
+        "spectrum": "Emotion",
+        "level": 5,
+        "label": "Detached",
+        "confidence": "high",
+        "rationale": "The Operative is an especially clear Detached representative: unemotional is rated 90.3 (57 respondents; rank 4 of 2,125), cold 88.2 (229), distant 88.1 (95), and never cries 88.2 (69). Logical is also elevated at 88.4 (280). The combination describes emotional distance and restraint, not simply careful reasoning. These crowd-sourced descriptors support a curator interpretation, not an official SIM-30 score.",
+        "evidence": [
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "unemotional (not emotional)",
+            "mean": 90.3,
+            "scale": "1–100",
+            "rank": 4,
+            "ranked_characters": 2125,
+            "standard_deviation": 13.9,
+            "respondents": 57
+          },
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "cold (not warm)",
+            "mean": 88.2,
+            "scale": "1–100",
+            "rank": 74,
+            "ranked_characters": 2125,
+            "standard_deviation": 15.6,
+            "respondents": 229
+          },
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "distant (not touchy-feely)",
+            "mean": 88.1,
+            "scale": "1–100",
+            "rank": 43,
+            "ranked_characters": 2125,
+            "standard_deviation": 19.7,
+            "respondents": 95
+          },
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "never cries (not often crying)",
+            "mean": 88.2,
+            "scale": "1–100",
+            "rank": 69,
+            "ranked_characters": 2125,
+            "standard_deviation": 17.7,
+            "respondents": 69
+          },
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "logical (not emotional)",
+            "mean": 88.4,
+            "scale": "1–100",
+            "rank": 27,
+            "ranked_characters": 2125,
+            "standard_deviation": 14.8,
+            "respondents": 280
+          },
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "unsentimental (not sentimental)",
+            "mean": 82,
+            "scale": "1–100",
+            "rank": 70,
+            "ranked_characters": 2125,
+            "standard_deviation": 21.8,
+            "respondents": 10
+          }
+        ]
+      }
+    }
+  ]
 }

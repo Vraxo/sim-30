@@ -129,7 +129,15 @@ All five Arrogance levels now have an initial representative:
 4. Level 4 — Iroh: Modesty (high confidence)
 5. Level 5 — Milhouse Van Houten: Self-Doubt (high confidence)
 
-The remaining 20 spectrums are unassessed. The database currently covers 50 / 150 level cells. These are initial evidence-backed selections, not a complete character catalogue.
+All five Emotion levels now have an initial representative:
+
+1. Level 1 — Lorna Morello: Passionate (high confidence)
+2. Level 2 — Deanna Troi: Empathetic (high confidence)
+3. Level 3 — Data: Reasoned (high confidence)
+4. Level 4 — Sheldon Cooper: Analytical (medium confidence)
+5. Level 5 — The Operative (*Serenity*): Detached (high confidence)
+
+The remaining 19 spectrums are unassessed. The database currently covers 55 / 150 level cells. These are initial evidence-backed selections, not a complete character catalogue.
 
 ## Character records and portraits
 

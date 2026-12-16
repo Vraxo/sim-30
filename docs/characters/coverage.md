@@ -2,7 +2,7 @@
 
 This ledger tracks whether the character database contains an evidence-backed representative for each of the **150 SIM-30 level cells**.
 
-**Current coverage: 50 / 150 cells.**
+**Current coverage: 55 / 150 cells.**
 
 A dash means uncovered. An omitted assignment is not a midpoint or an assumed score. The source of truth is the combined character identity, shared source, and category assignment files in this directory. Only assignments with at least medium confidence count toward coverage.
 
@@ -25,7 +25,7 @@ A dash means uncovered. An omitted assignment is not a midpoint or an assumed sc
 
 | Spectrum | Level 1 | Level 2 | Level 3 | Level 4 | Level 5 |
 |---|---|---|---|---|---|
-| Emotion | — Passionate | — Empathetic | — Reasoned | — Analytical | — Detached |
+| Emotion | **Lorna Morello** — Passionate | **Deanna Troi** — Empathetic | **Data** — Reasoned | **Sheldon Cooper** — Analytical *(medium confidence)* | **The Operative** — Detached |
 | Neuroticism | — Emotional | — Anxious | — Composed | — Calm | — Stable |
 | Impulsiveness | — Impulsive | — Quick | — Tolerant | — Measured | — Calm |
 | Adventure | — Daring | — Bold | — Prudent | — Careful | — Timid |
