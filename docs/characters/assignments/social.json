@@ -1,0 +1,556 @@
+{
+  "schema_version": 1,
+  "category": "Social",
+  "assignments": [
+    {
+      "character_id": "joey-tribbiani",
+      "assignment": {
+        "spectrum": "Extraversion",
+        "level": 1,
+        "label": "Gregarious",
+        "confidence": "high",
+        "rationale": "The dataset rates Joey highly on the exact descriptor used by SIM-30 for Level 1, with converging ratings for extroversion and sociability. This is a curator mapping from external descriptive ratings, not an official SIM-30 score.",
+        "evidence": [
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "gregarious (not private)",
+            "mean": 87.3,
+            "scale": "1–100",
+            "rank": 28,
+            "ranked_characters": 2125,
+            "standard_deviation": 12.7,
+            "respondents": 1108
+          },
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "extrovert (not introvert)",
+            "mean": 92.9,
+            "scale": "1–100",
+            "rank": 35,
+            "ranked_characters": 2125,
+            "standard_deviation": 10.4,
+            "respondents": 1210
+          },
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "social (not reclusive)",
+            "mean": 92.8,
+            "scale": "1–100",
+            "rank": 22,
+            "ranked_characters": 2125,
+            "standard_deviation": 10,
+            "respondents": 912
+          }
+        ]
+      }
+    },
+    {
+      "character_id": "jim-halpert",
+      "assignment": {
+        "spectrum": "Extraversion",
+        "level": 2,
+        "label": "Sociable",
+        "confidence": "high",
+        "rationale": "Jim leans clearly toward the social side without reaching Joey's exceptionally gregarious extreme. Crowd ratings place him at 71.5 for extroversion (544 raters), 77.0 for being social (321 raters), and 65.9 for being chatty (582 raters). This supports Level 2 Sociable rather than Level 1 Gregarious. These are curator interpretations of crowd-sourced descriptors, not official SIM-30 scores.",
+        "evidence": [
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "extrovert (not introvert)",
+            "mean": 71.5,
+            "scale": "1–100",
+            "rank": 548,
+            "ranked_characters": 2125,
+            "standard_deviation": 25.3,
+            "respondents": 544
+          },
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "social (not reclusive)",
+            "mean": 77,
+            "scale": "1–100",
+            "rank": 329,
+            "ranked_characters": 2125,
+            "standard_deviation": 22.4,
+            "respondents": 321
+          },
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "chatty (not reserved)",
+            "mean": 65.9,
+            "scale": "1–100",
+            "rank": 653,
+            "ranked_characters": 2125,
+            "standard_deviation": 27.1,
+            "respondents": 582
+          }
+        ]
+      }
+    },
+    {
+      "character_id": "samwise-gamgee",
+      "assignment": {
+        "spectrum": "Extraversion",
+        "level": 3,
+        "label": "Amiable",
+        "confidence": "medium",
+        "rationale": "Sam's social-direction ratings cluster near the middle: introvert 61.4 (510 raters), social 59.1 (174 raters), and private 51.8 (498 raters). At the same time, warmth 91.4 (533 raters) and kindness 94.8 (525 raters) are strongly endorsed. That combination fits SIM-30's Level 3 Amiable: warm and approachable without a strong extraverted or reclusive extreme. The source does not rate the exact word “amiable,” so this is a reasoned curator mapping rather than a direct descriptor match.",
+        "evidence": [
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "introvert (not extrovert)",
+            "mean": 61.4,
+            "scale": "1–100",
+            "rank": 556,
+            "ranked_characters": 2125,
+            "standard_deviation": 28.5,
+            "respondents": 510
+          },
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "social (not reclusive)",
+            "mean": 59.1,
+            "scale": "1–100",
+            "rank": 866,
+            "ranked_characters": 2125,
+            "standard_deviation": 28.2,
+            "respondents": 174
+          },
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "private (not gregarious)",
+            "mean": 51.8,
+            "scale": "1–100",
+            "rank": 1335,
+            "ranked_characters": 2125,
+            "standard_deviation": 28.9,
+            "respondents": 498
+          },
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "warm (not cold)",
+            "mean": 91.4,
+            "scale": "1–100",
+            "rank": 32,
+            "ranked_characters": 2125,
+            "standard_deviation": 12.1,
+            "respondents": 533
+          },
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "kind (not cruel)",
+            "mean": 94.8,
+            "scale": "1–100",
+            "rank": 26,
+            "ranked_characters": 2125,
+            "standard_deviation": 9.7,
+            "respondents": 525
+          }
+        ]
+      }
+    },
+    {
+      "character_id": "neo",
+      "assignment": {
+        "spectrum": "Extraversion",
+        "level": 4,
+        "label": "Reserved",
+        "confidence": "high",
+        "rationale": "The exact reserved descriptor is strongly endorsed at 83.6 (490 raters), supported by an introvert rating of 78.5 (420 raters). This is a clear restrained-side profile, while the evidence is not as extreme as Elliot Alderson's Level 5 reclusive ratings. The assignment reflects communicative restraint and introversion, not an assumption that Neo is fully reclusive.",
+        "evidence": [
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "reserved (not chatty)",
+            "mean": 83.6,
+            "scale": "1–100",
+            "rank": 141,
+            "ranked_characters": 2125,
+            "standard_deviation": 16.2,
+            "respondents": 490
+          },
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "introvert (not extrovert)",
+            "mean": 78.5,
+            "scale": "1–100",
+            "rank": 148,
+            "ranked_characters": 2125,
+            "standard_deviation": 19.8,
+            "respondents": 420
+          }
+        ]
+      }
+    },
+    {
+      "character_id": "elliot-alderson",
+      "assignment": {
+        "spectrum": "Extraversion",
+        "level": 5,
+        "label": "Reclusive",
+        "confidence": "high",
+        "rationale": "Elliot has exceptionally strong agreement across directly relevant descriptors: introvert 97.6, private 96.6, withdrawn 96.2, reserved 95.6, and reclusive 94.3. The withdrawn descriptor has a smaller sample, but the other four ratings independently support the Level 5 pole.",
+        "evidence": [
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "introvert (not extrovert)",
+            "mean": 97.6,
+            "scale": "1–100",
+            "rank": 1,
+            "ranked_characters": 2125,
+            "standard_deviation": 5,
+            "respondents": 58
+          },
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "private (not gregarious)",
+            "mean": 96.6,
+            "scale": "1–100",
+            "rank": 1,
+            "ranked_characters": 2125,
+            "standard_deviation": 6.2,
+            "respondents": 51
+          },
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "withdrawn (not outgoing)",
+            "mean": 96.2,
+            "scale": "1–100",
+            "rank": 1,
+            "ranked_characters": 2125,
+            "standard_deviation": 8.4,
+            "respondents": 17
+          },
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "reserved (not chatty)",
+            "mean": 95.6,
+            "scale": "1–100",
+            "rank": 6,
+            "ranked_characters": 2125,
+            "standard_deviation": 7.5,
+            "respondents": 39
+          },
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "reclusive (not social)",
+            "mean": 94.3,
+            "scale": "1–100",
+            "rank": 5,
+            "ranked_characters": 2125,
+            "standard_deviation": 10.6,
+            "respondents": 45
+          }
+        ]
+      }
+    },
+    {
+      "character_id": "miranda-priestly",
+      "assignment": {
+        "spectrum": "Assertiveness",
+        "level": 1,
+        "label": "Forceful",
+        "confidence": "high",
+        "rationale": "Miranda is a strong Level 1 representative because several independent ratings converge on forceful interpersonal control: dominant and bossy are both near the top of the scale, with demanding, assertive, and firm also strongly endorsed. Her authority is often expressed through controlled, economical communication rather than volume; the placement is about forceful direction and insistence, not simply being loud. These crowd ratings support a curator mapping, not an official SIM-30 score.",
+        "evidence": [
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "dominant (not submissive)",
+            "mean": 97.6,
+            "scale": "1–100",
+            "rank": 2,
+            "ranked_characters": 2125,
+            "standard_deviation": 5.3,
+            "respondents": 80
+          },
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "bossy (not meek)",
+            "mean": 95.8,
+            "scale": "1–100",
+            "rank": 17,
+            "ranked_characters": 2125,
+            "standard_deviation": 9.4,
+            "respondents": 80
+          },
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "demanding (not unchallenging)",
+            "mean": 93.6,
+            "scale": "1–100",
+            "rank": 36,
+            "ranked_characters": 2125,
+            "standard_deviation": 17.3,
+            "respondents": 198
+          },
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "assertive (not passive)",
+            "mean": 87.4,
+            "scale": "1–100",
+            "rank": 151,
+            "ranked_characters": 2125,
+            "standard_deviation": 23.1,
+            "respondents": 85
+          },
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "firm (not shaky)",
+            "mean": 90.8,
+            "scale": "1–100",
+            "rank": 35,
+            "ranked_characters": 2125,
+            "standard_deviation": 15.1,
+            "respondents": 296
+          }
+        ]
+      }
+    },
+    {
+      "character_id": "steve-rogers-mcu",
+      "assignment": {
+        "spectrum": "Assertiveness",
+        "level": 2,
+        "label": "Confident",
+        "confidence": "high",
+        "rationale": "The MCU portrayal of Steve Rogers consistently acts with confidence, decisiveness, and resolve. The dataset gives him clearly elevated scores for confident, assertive, decisive, and resolute, while the profile does not suggest Miranda's unusually domineering or bossy extreme. This supports a confident, self-directed Level 2 placement rather than Level 1 Forceful. The assignment remains a curator interpretation of crowd-sourced descriptors, not a SIM-30 score.",
+        "evidence": [
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "assertive (not passive)",
+            "mean": 80.3,
+            "scale": "1–100",
+            "rank": 461,
+            "ranked_characters": 2125,
+            "standard_deviation": 22.1,
+            "respondents": 616
+          },
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "confident (not insecure)",
+            "mean": 81.2,
+            "scale": "1–100",
+            "rank": 370,
+            "ranked_characters": 2125,
+            "standard_deviation": 20.9,
+            "respondents": 699
+          },
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "decisive (not hesitant)",
+            "mean": 82.2,
+            "scale": "1–100",
+            "rank": 315,
+            "ranked_characters": 2125,
+            "standard_deviation": 20,
+            "respondents": 669
+          },
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "resolute (not wavering)",
+            "mean": 80.5,
+            "scale": "1–100",
+            "rank": 240,
+            "ranked_characters": 2125,
+            "standard_deviation": 23.2,
+            "respondents": 185
+          }
+        ]
+      }
+    },
+    {
+      "character_id": "data-tng",
+      "assignment": {
+        "spectrum": "Assertiveness",
+        "level": 3,
+        "label": "Poised",
+        "confidence": "medium",
+        "rationale": "Data is a considered midpoint representative: his assertiveness rating is close to the center rather than strongly active or passive, while calm, deliberateness, stability, and resolve are rated very highly. His characteristic composure and measured agency fit SIM-30's Level 3 Poised better than either a forceful or yielding extreme. The direct assertiveness sample is small (26 respondents) and variable, so this is deliberately medium-confidence and should be revisited if stronger evidence becomes available.",
+        "evidence": [
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "assertive (not passive)",
+            "mean": 59.9,
+            "scale": "1–100",
+            "rank": 1291,
+            "ranked_characters": 2125,
+            "standard_deviation": 28.3,
+            "respondents": 26
+          },
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "confident (not insecure)",
+            "mean": 68,
+            "scale": "1–100",
+            "rank": 881,
+            "ranked_characters": 2125,
+            "standard_deviation": 29.1,
+            "respondents": 33
+          },
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "calm (not anxious)",
+            "mean": 90.7,
+            "scale": "1–100",
+            "rank": 7,
+            "ranked_characters": 2125,
+            "standard_deviation": 19.8,
+            "respondents": 27
+          },
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "deliberate (not spontaneous)",
+            "mean": 94.7,
+            "scale": "1–100",
+            "rank": 1,
+            "ranked_characters": 2125,
+            "standard_deviation": 8.7,
+            "respondents": 18
+          },
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "resolute (not wavering)",
+            "mean": 92.3,
+            "scale": "1–100",
+            "rank": 15,
+            "ranked_characters": 2125,
+            "standard_deviation": 9.8,
+            "respondents": 19
+          }
+        ]
+      }
+    },
+    {
+      "character_id": "waymond-wang",
+      "assignment": {
+        "spectrum": "Assertiveness",
+        "level": 4,
+        "label": "Accommodating",
+        "confidence": "medium",
+        "rationale": "Waymond's characteristic response to conflict is cooperative, gentle, and accommodating rather than forceful or competitive. The exact accommodating descriptor is strongly endorsed and is reinforced by ratings for cooperation, gentleness, warmth, and a passive lean. He is not devoid of agency—his approach is a deliberate ethic rather than simple helplessness—which makes Level 4 Accommodating a better fit than Level 5 Yielding. The descriptor samples are moderate in size, so confidence is medium.",
+        "evidence": [
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "accommodating (not stubborn)",
+            "mean": 88.8,
+            "scale": "1–100",
+            "rank": 7,
+            "ranked_characters": 2125,
+            "standard_deviation": 14.9,
+            "respondents": 64
+          },
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "passive (not assertive)",
+            "mean": 74.5,
+            "scale": "1–100",
+            "rank": 92,
+            "ranked_characters": 2125,
+            "standard_deviation": 25.8,
+            "respondents": 59
+          },
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "cooperative (not competitive)",
+            "mean": 90.6,
+            "scale": "1–100",
+            "rank": 6,
+            "ranked_characters": 2125,
+            "standard_deviation": 11.6,
+            "respondents": 55
+          },
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "gentle (not harsh)",
+            "mean": 90.6,
+            "scale": "1–100",
+            "rank": 46,
+            "ranked_characters": 2125,
+            "standard_deviation": 11.2,
+            "respondents": 37
+          },
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "warm (not cold)",
+            "mean": 88.8,
+            "scale": "1–100",
+            "rank": 72,
+            "ranked_characters": 2125,
+            "standard_deviation": 14.3,
+            "respondents": 53
+          }
+        ]
+      }
+    },
+    {
+      "character_id": "milhouse-van-houten",
+      "assignment": {
+        "spectrum": "Assertiveness",
+        "level": 5,
+        "label": "Yielding",
+        "confidence": "high",
+        "rationale": "Milhouse is a clear Level 5 representative: the dataset strongly rates him as passive, meek, insecure, hesitant, and follower-oriented. These are mutually reinforcing indicators of yielding to others and struggling to assert his own preferences, with several large respondent samples. The placement is not based on one comic trait alone; it is supported by a convergent pattern across directly relevant descriptors.",
+        "evidence": [
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "passive (not assertive)",
+            "mean": 90.6,
+            "scale": "1–100",
+            "rank": 6,
+            "ranked_characters": 2125,
+            "standard_deviation": 15.2,
+            "respondents": 380
+          },
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "meek (not bossy)",
+            "mean": 91.9,
+            "scale": "1–100",
+            "rank": 5,
+            "ranked_characters": 2125,
+            "standard_deviation": 11,
+            "respondents": 415
+          },
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "insecure (not confident)",
+            "mean": 90.8,
+            "scale": "1–100",
+            "rank": 8,
+            "ranked_characters": 2125,
+            "standard_deviation": 14.1,
+            "respondents": 430
+          },
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "hesitant (not decisive)",
+            "mean": 88.7,
+            "scale": "1–100",
+            "rank": 5,
+            "ranked_characters": 2125,
+            "standard_deviation": 14.6,
+            "respondents": 364
+          },
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "follower (not leader)",
+            "mean": 92.9,
+            "scale": "1–100",
+            "rank": 6,
+            "ranked_characters": 2125,
+            "standard_deviation": 8.9,
+            "respondents": 23
+          },
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "obedient (not rebellious)",
+            "mean": 87.6,
+            "scale": "1–100",
+            "rank": 25,
+            "ranked_characters": 2125,
+            "standard_deviation": 15.7,
+            "respondents": 389
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "sources": [
+    {
+      "id": "openpsychometrics-swcpq",
+      "title": "OpenPsychometrics — Statistical “Which Character” Personality Quiz",
+      "url": "https://openpsychometrics.org/tests/characters/data/",
+      "dataset_url": "https://openpsychometrics.org/tests/characters/data/",
+      "methodology_url": "https://openpsychometrics.org/tests/characters/documentation/",
+      "license": "CC BY-NC-SA 4.0",
+      "limitations": "Crowd-sourced descriptive ratings, not a canonical or clinical assessment. Each descriptor has its own respondent count; ratings are evidence for curation, not SIM-30 scores."
+    }
+  ]
+}

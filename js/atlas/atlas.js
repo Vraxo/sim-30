@@ -254,7 +254,7 @@
           <span class="atlas-character-avatar" aria-hidden="true">${character.image ? `<img class="atlas-character-image" src="${escapeHtml(character.image)}" alt="" loading="lazy"><span class="atlas-character-initials" hidden>${escapeHtml(initials)}</span>` : escapeHtml(initials)}</span>
           <span class="atlas-character-content">
             <strong>${escapeHtml(character.name)}</strong>
-            ${character.name_fa ? `<span class="atlas-character-name-fa" lang="fa" dir="rtl">${escapeHtml(character.name_fa)}</span>` : ""}
+            ${state.language === "fa" && character.name_fa ? `<span class="atlas-character-name-fa" lang="fa" dir="rtl">${escapeHtml(character.name_fa)}</span>` : ""}
             <span class="atlas-character-work">${escapeHtml(character.work)}</span>
             <span class="atlas-character-tags">${tags}</span>
           </span>
@@ -334,7 +334,7 @@
       <div class="atlas-detail-topline">
         <div class="atlas-detail-identity">
           <span class="atlas-detail-avatar">${character.image ? `<img class="atlas-detail-image" src="${escapeHtml(character.image)}" alt="${escapeHtml(character.name)}" loading="lazy">` : ""}<span class="atlas-detail-initials" ${character.image ? "hidden" : ""} aria-hidden="true">${escapeHtml(String(character.name || "?").split(/\s+/).slice(0, 2).map((part) => part[0] || "").join("").toUpperCase())}</span></span>
-          <div><p class="eyebrow">${escapeHtml(t("profileFor"))}</p><h3>${escapeHtml(character.name)}</h3>${character.name_fa ? `<p class="atlas-detail-name-fa" lang="fa" dir="rtl">${escapeHtml(character.name_fa)}</p>` : ""}</div>
+          <div><p class="eyebrow">${escapeHtml(t("profileFor"))}</p><h3>${escapeHtml(character.name)}</h3>${state.language === "fa" && character.name_fa ? `<p class="atlas-detail-name-fa" lang="fa" dir="rtl">${escapeHtml(character.name_fa)}</p>` : ""}</div>
         </div>
         <button class="atlas-close-button" type="button" id="atlasCloseCharacter">${escapeHtml(t("closeDetails"))} ×</button>
       </div>
@@ -438,14 +438,43 @@
 
   async function loadDatabase() {
     try {
-      const response = await fetch(new URL("docs/characters/characters.json", document.baseURI), { cache: "no-cache" });
-      if (!response.ok) throw new Error(`Character database request failed: ${response.status}`);
-      const database = await response.json();
-      if (!database || !Array.isArray(database.characters) || !Array.isArray(database.sources)) {
+      const paths = [
+        "docs/characters/characters.json",
+        "docs/characters/sources.json",
+        "docs/characters/assignments/social.json",
+        "docs/characters/assignments/internal.json",
+        "docs/characters/assignments/mind.json"
+      ];
+      const responses = await Promise.all(paths.map((path) =>
+        fetch(new URL(path, document.baseURI), { cache: "no-cache" })
+      ));
+      const failedResponse = responses.find((response) => !response.ok);
+      if (failedResponse) throw new Error(`Character database request failed: ${failedResponse.status}`);
+      const [characterDatabase, sourceDatabase, ...assignmentDatabases] = await Promise.all(
+        responses.map((response) => response.json())
+      );
+      if (!Array.isArray(characterDatabase?.characters) ||
+          !Array.isArray(sourceDatabase?.sources) ||
+          assignmentDatabases.length !== 3 ||
+          assignmentDatabases.some((database) => !Array.isArray(database?.assignments))) {
         throw new Error("Character database has an unexpected structure.");
       }
-      state.characters = database.characters;
-      state.sources = Object.fromEntries(database.sources.map((source) => [source.id, source]));
+
+      const charactersById = new Map(characterDatabase.characters.map((character) => [character.id, character]));
+      for (const database of assignmentDatabases) {
+        for (const entry of database.assignments) {
+          const character = charactersById.get(entry.character_id);
+          if (!character) throw new Error(`Assignment references unknown character: ${entry.character_id}`);
+          if (!entry.assignment || typeof entry.assignment.spectrum !== "string") {
+            throw new Error(`Invalid assignment for character: ${entry.character_id}`);
+          }
+          character.assignments ||= [];
+          character.assignments.push(entry.assignment);
+        }
+      }
+
+      state.characters = [...charactersById.values()];
+      state.sources = Object.fromEntries(sourceDatabase.sources.map((source) => [source.id, source]));
       render();
     } catch (error) {
       console.error("SIM-30 Character Atlas:", error);
