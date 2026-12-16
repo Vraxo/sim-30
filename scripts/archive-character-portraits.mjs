@@ -4,7 +4,21 @@ import path from "node:path";
 const root = process.cwd();
 const characterDirectory = path.join(root, "data", "characters", "characters");
 const assetDirectory = path.join(root, "assets", "characters");
-const files = (await readdir(characterDirectory)).filter((file) => file.endsWith(".json")).sort();
+async function listCharacterFiles(directory) {
+  const entries = await readdir(directory, { withFileTypes: true });
+  const files = [];
+  for (const entry of entries) {
+    const entryPath = path.join(directory, entry.name);
+    if (entry.isDirectory()) {
+      files.push(...await listCharacterFiles(entryPath));
+    } else if (entry.isFile() && entry.name.endsWith(".json")) {
+      files.push(entryPath);
+    }
+  }
+  return files;
+}
+
+const files = (await listCharacterFiles(characterDirectory)).sort();
 const extensions = new Map([
   ["image/jpeg", "jpg"],
   ["image/png", "png"],
@@ -16,8 +30,7 @@ const failures = [];
 let downloaded = 0;
 await mkdir(assetDirectory, { recursive: true });
 
-for (const file of files) {
-  const filePath = path.join(characterDirectory, file);
+for (const filePath of files) {
   const record = JSON.parse(await readFile(filePath, "utf8"));
   const character = record.character;
   if (!character?.image || !/^https?:\/\//i.test(character.image)) continue;
