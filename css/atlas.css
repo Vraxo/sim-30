@@ -485,3 +485,22 @@
 .atlas-character-chart-heading > span { color: var(--purple); font: 700 11px 'Space Grotesk', 'Vazirmatn', sans-serif; letter-spacing: .06em; }
 .atlas-character-chart-frame { width: min(100%, 680px); aspect-ratio: 1; margin-inline: auto; overflow: hidden; }
 .atlas-character-chart-frame svg { display: block; width: 100%; height: 100%; }
+
+/* Optional radial SIM-30 bars around character portraits. */
+.atlas-profile-bars-control { display: flex; justify-content: flex-end; margin: 10px 0 14px; }
+.atlas-profile-bars-toggle { display: inline-flex; align-items: center; gap: 9px; padding: 6px 0; border: 0; color: var(--ink); background: transparent; font: 600 11px 'Space Grotesk', 'Vazirmatn', sans-serif; cursor: pointer; }
+.atlas-profile-bars-switch { position: relative; width: 30px; height: 17px; border: 1px solid var(--muted); border-radius: 99px; background: var(--surface-raised); transition: background .16s, border-color .16s; }
+.atlas-profile-bars-switch::after { position: absolute; top: 2px; left: 2px; width: 11px; height: 11px; border-radius: 50%; background: var(--muted); content: ""; transition: transform .16s, background .16s; }
+.atlas-profile-bars-toggle[aria-pressed="true"] .atlas-profile-bars-switch { border-color: var(--purple); background: color-mix(in srgb, var(--purple) 24%, transparent); }
+.atlas-profile-bars-toggle[aria-pressed="true"] .atlas-profile-bars-switch::after { transform: translateX(13px); background: var(--purple); }
+.atlas-profile-bars-toggle:focus-visible { outline: 2px solid var(--purple); outline-offset: 4px; }
+.atlas-character-card.has-profile-bars { align-items: center; }
+.atlas-character-avatar-wrap { position: relative; display: grid; width: 78px; height: 78px; flex: 0 0 78px; place-items: center; }
+.atlas-avatar-bars { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
+.atlas-character-avatar.is-circular { z-index: 1; width: 43px; height: 43px; overflow: hidden; border-radius: 50%; border-color: var(--purple); background: var(--surface-raised); }
+.atlas-character-avatar.is-circular .atlas-character-image { width: 100%; height: 100%; border-radius: 50%; object-fit: cover; }
+.atlas-character-avatar.is-circular .atlas-character-initials { display: grid; width: 100%; height: 100%; place-items: center; }
+@media (max-width: 560px) {
+  .atlas-profile-bars-control { margin-top: 6px; }
+  .atlas-character-avatar-wrap { width: 72px; height: 72px; flex-basis: 72px; }
+}
