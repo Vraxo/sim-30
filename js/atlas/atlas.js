@@ -15,7 +15,7 @@ import { createChart } from "../assessment/chart.js";
       coverageNote: "Every character has one score for each of the 30 dimensions.", directoryEyebrow: "THE DATABASE",
       directoryTitle: "Find a character", searchLabel: "Search characters",
       searchPlaceholder: "Search a character, work, or trait…", mediumLabel: "Medium",
-      spectrumLabel: "Spectrum", levelLabel: "Level", allMedia: "All media",
+      spectrumLabel: "Spectrum", levelLabel: "Level", signatureLabel: "SIM Signature", allSignatures: "All signatures", allMedia: "All media",
       allSpectrums: "All spectrums", allLevels: "All levels", levelOption: "Level {level}",
       loading: "Loading the character database…", noCharacters: "No characters match these filters.",
       exploreEyebrow: "EXPLORE THE FRAMEWORK", exploreTitle: "Browse the spectrums",
@@ -52,7 +52,7 @@ import { createChart } from "../assessment/chart.js";
       coverageNote: "هر شخصیت برای هر ۳۰ بُعد یک امتیاز دارد.", directoryEyebrow: "پایگاه داده",
       directoryTitle: "یافتن شخصیت", searchLabel: "جست‌وجوی شخصیت‌ها",
       searchPlaceholder: "نام شخصیت، اثر یا ویژگی را جست‌وجو کنید…", mediumLabel: "رسانه",
-      spectrumLabel: "طیف", levelLabel: "سطح", allMedia: "همهٔ رسانه‌ها",
+      spectrumLabel: "طیف", levelLabel: "سطح", signatureLabel: "امضای SIM", allSignatures: "همهٔ امضاها", allMedia: "همهٔ رسانه‌ها",
       allSpectrums: "همهٔ طیف‌ها", allLevels: "همهٔ سطوح", levelOption: "سطح {level}",
       loading: "در حال بارگذاری پایگاه شخصیت‌ها…", noCharacters: "شخصیتی با این فیلترها پیدا نشد.",
       exploreEyebrow: "کاوش در چارچوب", exploreTitle: "مرور طیف‌ها",
@@ -109,7 +109,7 @@ import { createChart } from "../assessment/chart.js";
     selectedCategory: "Social",
     selectedSpectrum: "Extraversion",
     selectedCharacter: null,
-    filters: { query: "", medium: "all", spectrum: "all", level: "all" }
+    filters: { query: "", medium: "all", spectrum: "all", level: "all", signature: "all" }
   };
 
   const $ = (id) => document.getElementById(id);
@@ -203,13 +203,27 @@ import { createChart } from "../assessment/chart.js";
     $("atlasSpectrumCount").textContent = t("spectrumCount", { count: allQuestions().length });
   }
 
+  function characterSignature(character) {
+    const scores = character.sim30_profile?.scores;
+    if (!scores) return null;
+    return CATEGORY_ORDER.map((category) => {
+      const traits = QUESTIONS.filter((question) => question.category === category);
+      const values = traits.map((trait) => scores[trait.id]);
+      if (values.some((score) => !Number.isFinite(score))) return null;
+      const average = values.reduce((sum, score) => sum + score, 0) / values.length;
+      return average < 3 ? "A" : average > 3 ? "R" : "B";
+    }).join("");
+  }
+
   function fillFilters() {
     const mediumSelect = $("atlasMediumFilter");
     const spectrumSelect = $("atlasSpectrumFilter");
     const levelSelect = $("atlasLevelFilter");
+    const signatureSelect = $("atlasSignatureFilter");
     const currentMedium = state.filters.medium;
     const currentSpectrum = state.filters.spectrum;
     const currentLevel = state.filters.level;
+    const currentSignature = state.filters.signature;
 
     mediumSelect.innerHTML = `<option value="all">${escapeHtml(t("allMedia"))}</option>`;
     const availableMedia = new Set(state.characters.flatMap(formatMedia));
@@ -229,6 +243,19 @@ import { createChart } from "../assessment/chart.js";
       spectrumSelect.append(option);
     }
 
+    const signatureCounts = new Map();
+    for (const character of state.characters) {
+      const signature = characterSignature(character);
+      if (signature) signatureCounts.set(signature, (signatureCounts.get(signature) || 0) + 1);
+    }
+    signatureSelect.innerHTML = `<option value="all">${escapeHtml(t("allSignatures"))}</option>`;
+    for (const signature of [...signatureCounts.keys()].sort()) {
+      const option = document.createElement("option");
+      option.value = signature;
+      option.textContent = `${signature} · ${signatureCounts.get(signature)}`;
+      signatureSelect.append(option);
+    }
+
     levelSelect.innerHTML = `<option value="all">${escapeHtml(t("allLevels"))}</option>`;
     for (let level = 1; level <= 5; level += 1) {
       const option = document.createElement("option");
@@ -240,6 +267,7 @@ import { createChart } from "../assessment/chart.js";
     mediumSelect.value = currentMedium;
     spectrumSelect.value = currentSpectrum;
     levelSelect.value = currentLevel;
+    signatureSelect.value = currentSignature;
   }
 
   function matchesFilters(character) {
@@ -258,6 +286,7 @@ import { createChart } from "../assessment/chart.js";
     ].join(" ").toLocaleLowerCase();
 
     if (state.filters.query && !searchText.includes(state.filters.query.toLocaleLowerCase())) return false;
+    if (state.filters.signature !== "all" && characterSignature(character) !== state.filters.signature) return false;
     if (state.filters.medium !== "all" && !formatMedia(character).includes(state.filters.medium)) return false;
     if (state.filters.spectrum !== "all" &&
         profileScore(character, state.filters.spectrum) !== Number(state.filters.level)) {
@@ -601,6 +630,10 @@ import { createChart } from "../assessment/chart.js";
     });
     $("atlasLevelFilter").addEventListener("change", (event) => {
       state.filters.level = event.target.value;
+      renderCharacterGrid();
+    });
+    $("atlasSignatureFilter").addEventListener("change", (event) => {
+      state.filters.signature = event.target.value;
       renderCharacterGrid();
     });
     $("atlasCharacterGrid").addEventListener("click", (event) => {
