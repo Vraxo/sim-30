@@ -28,6 +28,7 @@ const extensions = new Map([
   ["image/avif", "avif"]
 ]);
 const failures = [];
+const missingPortraitIds = [];
 let downloaded = 0;
 let alreadyLocal = 0;
 let withoutPortrait = 0;
@@ -37,6 +38,7 @@ for (const filePath of files) {
   const character = record.character;
   if (!character?.image) {
     withoutPortrait += 1;
+    missingPortraitIds.push(character.id);
     continue;
   }
   if (!/^https?:\/\//i.test(character.image)) {
@@ -99,6 +101,7 @@ console.log(JSON.stringify({
   downloaded,
   alreadyLocal,
   withoutPortrait,
+  missingPortraitIds,
   failed: failures.length,
   failures
 }, null, 2));
