@@ -751,3 +751,6 @@ export const QUESTIONS = [
     }
   }
 ];
+
+// Keep the question catalogue available to the Atlas while exposing it as a module.
+window.QUESTIONS = QUESTIONS;
