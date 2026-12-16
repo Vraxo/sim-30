@@ -37,185 +37,395 @@
       "scores": {
         "Extraversion": 4,
         "Assertiveness": 2,
-        "Leadership": 1,
-        "Competition": 4,
-        "Antagonism": 5,
-        "Bluntness": 5,
-        "Playfulness": 5,
-        "Honesty": 2,
+        "Leadership": 4,
+        "Competition": 5,
+        "Antagonism": 4,
+        "Bluntness": 3,
+        "Playfulness": 3,
+        "Honesty": 4,
         "Trust": 3,
         "Arrogance": 4,
-        "Emotion": 3,
-        "Neuroticism": 2,
+        "Emotion": 2,
+        "Neuroticism": 4,
         "Impulsiveness": 4,
         "Adventure": 4,
         "Resentment": 5,
         "Entitlement": 5,
         "Determination": 2,
-        "Discipline": 3,
-        "Freedom": 2,
+        "Discipline": 1,
+        "Freedom": 4,
         "Self-reliance": 2,
         "Self-Efficacy": 2,
-        "Sensitivity": 3,
-        "Self-transcendence": 2,
-        "Optimism": 1,
+        "Sensitivity": 1,
+        "Self-transcendence": 1,
+        "Optimism": 2,
         "Intuition": 3,
-        "Perceiving": 4,
-        "Creativity": 5,
+        "Perceiving": 5,
+        "Creativity": 3,
         "Openness": 3,
-        "Self-awareness": 2,
-        "Bias": 4
+        "Self-awareness": 3,
+        "Bias": 3
       },
       "score_provenance": {
         "Extraversion": {
           "method": "curator-estimate",
-          "confidence": "unassessed",
-          "evidence": []
+          "confidence": "medium",
+          "evidence": [
+            {
+              "source_id": "batman-begins-screenplay",
+              "locator": "Batman Begins, manor conversations",
+              "note": "Formal manner with selective warmth toward Bruce."
+            }
+          ],
+          "rationale": "Reserved and formal outside his trusted circle."
         },
         "Assertiveness": {
           "method": "curator-estimate",
-          "confidence": "unassessed",
-          "evidence": []
+          "confidence": "medium",
+          "evidence": [
+            {
+              "source_id": "the-dark-knight-screenplay",
+              "locator": "The Dark Knight, pp. 14–15 and 57",
+              "note": "Warns Bruce about limits and questions his reading of the Joker."
+            }
+          ],
+          "rationale": "Challenges Bruce directly when safety or judgment requires it, while remaining respectful."
         },
         "Leadership": {
           "method": "curator-estimate",
-          "confidence": "unassessed",
-          "evidence": []
+          "confidence": "medium",
+          "evidence": [
+            {
+              "source_id": "the-dark-knight-screenplay",
+              "locator": "The Dark Knight, pp. 57 and 97",
+              "note": "Advises and supports without taking over."
+            }
+          ],
+          "rationale": "Supports and advises rather than seeking command; Bruce retains decision authority."
         },
         "Competition": {
           "method": "curator-estimate",
-          "confidence": "unassessed",
-          "evidence": []
+          "confidence": "medium",
+          "evidence": [
+            {
+              "source_id": "batman-begins-screenplay",
+              "locator": "Batman Begins, childhood and manor scenes",
+              "note": "Actions center on Bruce’s welfare rather than rivalry."
+            }
+          ],
+          "rationale": "His loyalty is expressed through service and protection, not personal rivalry."
         },
         "Antagonism": {
           "method": "curator-estimate",
-          "confidence": "unassessed",
-          "evidence": []
+          "confidence": "medium",
+          "evidence": [
+            {
+              "source_id": "batman-begins-screenplay",
+              "locator": "Batman Begins, childhood grief scene",
+              "note": "Comforts and reassures Bruce; care dominates."
+            }
+          ],
+          "rationale": "Compassionate and cooperative, though capable of firm disagreement."
         },
         "Bluntness": {
           "method": "curator-estimate",
-          "confidence": "unassessed",
-          "evidence": []
+          "confidence": "medium",
+          "evidence": [
+            {
+              "source_id": "the-dark-knight-screenplay",
+              "locator": "The Dark Knight, pp. 14–15",
+              "note": "Polite phrasing with frank criticism."
+            }
+          ],
+          "rationale": "Courteous but candid, especially when Bruce acts recklessly."
         },
         "Playfulness": {
           "method": "curator-estimate",
-          "confidence": "unassessed",
-          "evidence": []
+          "confidence": "medium",
+          "evidence": [
+            {
+              "source_id": "the-dark-knight-screenplay",
+              "locator": "The Dark Knight, pp. 14–15",
+              "note": "Understated teasing within a responsible manner."
+            }
+          ],
+          "rationale": "Dry wit is frequent but restrained and subordinate to responsibility."
         },
         "Honesty": {
           "method": "curator-estimate",
-          "confidence": "unassessed",
-          "evidence": []
+          "confidence": "medium",
+          "evidence": [
+            {
+              "source_id": "the-dark-knight-screenplay",
+              "locator": "The Dark Knight, pp. 94–97",
+              "note": "Withholding Rachel’s letter complicates an otherwise candid profile."
+            }
+          ],
+          "rationale": "Generally candid but withholds Rachel’s letter, believing disclosure would harm Bruce."
         },
         "Trust": {
           "method": "curator-estimate",
-          "confidence": "unassessed",
-          "evidence": []
+          "confidence": "medium",
+          "evidence": [
+            {
+              "source_id": "the-dark-knight-screenplay",
+              "locator": "The Dark Knight, p. 57",
+              "note": "Questions Bruce’s certainty about understanding the Joker."
+            }
+          ],
+          "rationale": "Discerning: loyal to Bruce while questioning his assumptions and reading threats carefully."
         },
         "Arrogance": {
           "method": "curator-estimate",
-          "confidence": "unassessed",
-          "evidence": []
+          "confidence": "medium",
+          "evidence": [
+            {
+              "source_id": "batman-begins-screenplay",
+              "locator": "Batman Begins, manor and caregiving scenes",
+              "note": "Frames his role as responsibility, not superiority."
+            }
+          ],
+          "rationale": "Humble and little concerned with personal recognition."
         },
         "Emotion": {
           "method": "curator-estimate",
-          "confidence": "unassessed",
-          "evidence": []
+          "confidence": "medium",
+          "evidence": [
+            {
+              "source_id": "batman-begins-screenplay",
+              "locator": "Batman Begins, childhood grief scene",
+              "note": "Shares the Waynes’ loss and comforts Bruce."
+            }
+          ],
+          "rationale": "Deeply caring and affected by grief, even when outwardly controlled."
         },
         "Neuroticism": {
           "method": "curator-estimate",
-          "confidence": "unassessed",
-          "evidence": []
+          "confidence": "medium",
+          "evidence": [
+            {
+              "source_id": "the-dark-knight-rises-screenplay",
+              "locator": "The Dark Knight Rises, departure scene",
+              "note": "Maintains composure while expressing profound distress."
+            }
+          ],
+          "rationale": "Composed under pressure, though losing Bruce visibly affects him."
         },
         "Impulsiveness": {
           "method": "curator-estimate",
-          "confidence": "unassessed",
-          "evidence": []
+          "confidence": "medium",
+          "evidence": [
+            {
+              "source_id": "the-dark-knight-screenplay",
+              "locator": "The Dark Knight, pp. 14–15",
+              "note": "Offers measured advice rather than impulsive action."
+            }
+          ],
+          "rationale": "Deliberate and restrained rather than reactive."
         },
         "Adventure": {
           "method": "curator-estimate",
-          "confidence": "unassessed",
-          "evidence": []
+          "confidence": "low",
+          "evidence": [
+            {
+              "source_id": "the-dark-knight-screenplay",
+              "locator": "The Dark Knight, p. 57; Burma anecdote",
+              "note": "Past dangerous service contrasts with cautious present conduct."
+            }
+          ],
+          "rationale": "Past includes dangerous service abroad, but present-day conduct is cautious and protective."
         },
         "Resentment": {
           "method": "curator-estimate",
-          "confidence": "unassessed",
-          "evidence": []
+          "confidence": "medium",
+          "evidence": [
+            {
+              "source_id": "the-dark-knight-rises-screenplay",
+              "locator": "The Dark Knight Rises, departure and café scenes",
+              "note": "Chooses concern for Bruce over retaliation."
+            }
+          ],
+          "rationale": "Continues caring for Bruce despite conflict; does not seek retaliation."
         },
         "Entitlement": {
           "method": "curator-estimate",
-          "confidence": "unassessed",
-          "evidence": []
+          "confidence": "medium",
+          "evidence": [
+            {
+              "source_id": "batman-begins-screenplay",
+              "locator": "Batman Begins, manor scenes",
+              "note": "Accepts responsibility without asserting status."
+            }
+          ],
+          "rationale": "Self-effacing and appreciative; treats service as duty, not privilege."
         },
         "Determination": {
           "method": "curator-estimate",
-          "confidence": "unassessed",
-          "evidence": []
+          "confidence": "medium",
+          "evidence": [
+            {
+              "source_id": "batman-begins-screenplay",
+              "locator": "Batman Begins, manor fire and recovery scenes",
+              "note": "Continues supporting Bruce through setbacks."
+            }
+          ],
+          "rationale": "Remains committed to Bruce and the Wayne legacy through repeated crises."
         },
         "Discipline": {
           "method": "curator-estimate",
-          "confidence": "unassessed",
-          "evidence": []
+          "confidence": "medium",
+          "evidence": [
+            {
+              "source_id": "the-dark-knight-screenplay",
+              "locator": "The Dark Knight, pp. 14–15",
+              "note": "Prepares care and practical support consistently."
+            }
+          ],
+          "rationale": "Consistent caretaking, preparation, and practical routines indicate diligence."
         },
         "Freedom": {
           "method": "curator-estimate",
-          "confidence": "unassessed",
-          "evidence": []
+          "confidence": "medium",
+          "evidence": [
+            {
+              "source_id": "batman-begins-screenplay",
+              "locator": "Batman Begins, explanation of his responsibility to Bruce",
+              "note": "Defines his commitment through an accepted obligation."
+            }
+          ],
+          "rationale": "Accepts obligations and responsibility over personal independence."
         },
         "Self-reliance": {
           "method": "curator-estimate",
-          "confidence": "unassessed",
-          "evidence": []
+          "confidence": "low",
+          "evidence": [
+            {
+              "source_id": "the-dark-knight-screenplay",
+              "locator": "The Dark Knight, p. 57; Burma anecdote",
+              "note": "Shows practical capability within a shared mission."
+            }
+          ],
+          "rationale": "Capable and resourceful, but fundamentally relational and service-oriented."
         },
         "Self-Efficacy": {
           "method": "curator-estimate",
-          "confidence": "unassessed",
-          "evidence": []
+          "confidence": "medium",
+          "evidence": [
+            {
+              "source_id": "the-dark-knight-screenplay",
+              "locator": "The Dark Knight, pp. 14–15 and 57",
+              "note": "Handles Bruce’s injuries and offers confident judgment."
+            }
+          ],
+          "rationale": "Confident in practical judgment and caregiving, without grandiosity."
         },
         "Sensitivity": {
           "method": "curator-estimate",
-          "confidence": "unassessed",
-          "evidence": []
+          "confidence": "medium",
+          "evidence": [
+            {
+              "source_id": "batman-begins-screenplay",
+              "locator": "Batman Begins, childhood grief scene",
+              "note": "Responds gently to Bruce’s guilt and grief."
+            }
+          ],
+          "rationale": "Highly attuned to Bruce’s grief and emotional state."
         },
         "Self-transcendence": {
           "method": "curator-estimate",
-          "confidence": "unassessed",
-          "evidence": []
+          "confidence": "high",
+          "evidence": [
+            {
+              "source_id": "the-dark-knight-rises-screenplay",
+              "locator": "The Dark Knight Rises, departure and café scenes",
+              "note": "Prioritizes Bruce’s future over his own attachment."
+            }
+          ],
+          "rationale": "Subordinates his wishes to Bruce’s welfare, including leaving so Bruce may choose life beyond Batman."
         },
         "Optimism": {
           "method": "curator-estimate",
-          "confidence": "unassessed",
-          "evidence": []
+          "confidence": "medium",
+          "evidence": [
+            {
+              "source_id": "the-dark-knight-rises-screenplay",
+              "locator": "The Dark Knight Rises, final café scene",
+              "note": "Holds a hopeful vision of Bruce’s future."
+            }
+          ],
+          "rationale": "Maintains hope for Bruce’s recovery despite realistic awareness of danger."
         },
         "Intuition": {
           "method": "curator-estimate",
-          "confidence": "unassessed",
-          "evidence": []
+          "confidence": "medium",
+          "evidence": [
+            {
+              "source_id": "the-dark-knight-screenplay",
+              "locator": "The Dark Knight, p. 57",
+              "note": "Recognizes Bruce may not understand the Joker’s motives."
+            }
+          ],
+          "rationale": "Observant and perceptive, especially about Bruce’s motives and the Joker’s unpredictability."
         },
         "Perceiving": {
           "method": "curator-estimate",
-          "confidence": "unassessed",
-          "evidence": []
+          "confidence": "medium",
+          "evidence": [
+            {
+              "source_id": "the-dark-knight-screenplay",
+              "locator": "The Dark Knight, pp. 14–15",
+              "note": "Routines and practical preparation show organization."
+            }
+          ],
+          "rationale": "Methodical, prepared, and organized in managing the household and supporting Batman."
         },
         "Creativity": {
           "method": "curator-estimate",
-          "confidence": "unassessed",
-          "evidence": []
+          "confidence": "medium",
+          "evidence": [
+            {
+              "source_id": "the-dark-knight-screenplay",
+              "locator": "The Dark Knight, p. 57; Burma anecdote",
+              "note": "Uses an unconventional anecdote to explain an opaque threat."
+            }
+          ],
+          "rationale": "Resourceful and tactically inventive, though not primarily an experimental creator."
         },
         "Openness": {
           "method": "curator-estimate",
-          "confidence": "unassessed",
-          "evidence": []
+          "confidence": "low",
+          "evidence": [
+            {
+              "source_id": "the-dark-knight-screenplay",
+              "locator": "The Dark Knight, trilogy-wide portrayal",
+              "note": "Balances traditional duties with adaptation to Bruce’s methods."
+            }
+          ],
+          "rationale": "Rooted in tradition but adapts to Bruce’s unusual mission and changing circumstances."
         },
         "Self-awareness": {
           "method": "curator-estimate",
-          "confidence": "unassessed",
-          "evidence": []
+          "confidence": "medium",
+          "evidence": [
+            {
+              "source_id": "the-dark-knight-rises-screenplay",
+              "locator": "The Dark Knight Rises, departure scene",
+              "note": "Acknowledges the emotional cost and purpose of leaving."
+            }
+          ],
+          "rationale": "Understands his attachment and the personal cost of his choices."
         },
         "Bias": {
           "method": "curator-estimate",
-          "confidence": "unassessed",
-          "evidence": []
+          "confidence": "medium",
+          "evidence": [
+            {
+              "source_id": "the-dark-knight-screenplay",
+              "locator": "The Dark Knight, pp. 57 and 97",
+              "note": "Pairs loyalty with independent criticism."
+            }
+          ],
+          "rationale": "Strongly loyal to Bruce but able to challenge him and consider wider consequences."
         }
       }
     }
