@@ -1,0 +1,117 @@
+{
+  "schema_version": 1,
+  "character": {
+    "id": "rita-bennett",
+    "name": "Rita Bennett",
+    "name_fa": "ریتا بنت",
+    "work": "Dexter",
+    "format": "television series character",
+    "portrayed_by": "Julie Benz",
+    "source_page": "https://www.tvmaze.com/shows/161/dexter/characters",
+    "source_materials": [
+      {
+        "title": "Dexter",
+        "type": "television_series",
+        "creator": "James Manos Jr.",
+        "year": 2006,
+        "role": "portrayal"
+      }
+    ],
+    "image": "https://static.tvmaze.com/uploads/images/medium_portrait/0/2229.jpg",
+    "sim30_profile": {
+      "model_version": 2,
+      "scores": {
+        "Extraversion": {
+          "value": 4
+        },
+        "Assertiveness": {
+          "value": 4
+        },
+        "Leadership": {
+          "value": 4
+        },
+        "Competition": {
+          "value": 5
+        },
+        "Antagonism": {
+          "value": 4
+        },
+        "Bluntness": {
+          "value": 5
+        },
+        "Playfulness": {
+          "value": 2
+        },
+        "Honesty": {
+          "value": 2
+        },
+        "Trust": {
+          "value": 2
+        },
+        "Arrogance": {
+          "value": 4
+        },
+        "Emotion": {
+          "value": 1
+        },
+        "Neuroticism": {
+          "value": 2
+        },
+        "Impulsiveness": {
+          "value": 3
+        },
+        "Adventure": {
+          "value": 4
+        },
+        "Resentment": {
+          "value": 4
+        },
+        "Entitlement": {
+          "value": 4
+        },
+        "Determination": {
+          "value": 2
+        },
+        "Discipline": {
+          "value": 3
+        },
+        "Freedom": {
+          "value": 4
+        },
+        "Self-reliance": {
+          "value": 3
+        },
+        "Self-Efficacy": {
+          "value": 3
+        },
+        "Sensitivity": {
+          "value": 1
+        },
+        "Self-transcendence": {
+          "value": 1
+        },
+        "Optimism": {
+          "value": 2
+        },
+        "Intuition": {
+          "value": 3
+        },
+        "Perceiving": {
+          "value": 4
+        },
+        "Creativity": {
+          "value": 2
+        },
+        "Openness": {
+          "value": 3
+        },
+        "Self-awareness": {
+          "value": 2
+        },
+        "Bias": {
+          "value": 3
+        }
+      }
+    }
+  }
+}

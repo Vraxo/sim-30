@@ -6,20 +6,56 @@
       "path": "data/characters/characters/alfred-pennyworth.json"
     },
     {
+      "id": "angel-batista",
+      "path": "data/characters/characters/angel-batista.json"
+    },
+    {
       "id": "angela-moss",
       "path": "data/characters/characters/angela-moss.json"
+    },
+    {
+      "id": "anton-briggs",
+      "path": "data/characters/characters/anton-briggs.json"
+    },
+    {
+      "id": "arthur-mitchell",
+      "path": "data/characters/characters/arthur-mitchell.json"
+    },
+    {
+      "id": "astor-bennett",
+      "path": "data/characters/characters/astor-bennett.json"
     },
     {
       "id": "azula",
       "path": "data/characters/characters/azula.json"
     },
     {
+      "id": "brian-moser",
+      "path": "data/characters/characters/brian-moser.json"
+    },
+    {
+      "id": "brother-sam",
+      "path": "data/characters/characters/brother-sam.json"
+    },
+    {
       "id": "butters-stotch",
       "path": "data/characters/characters/butters-stotch.json"
     },
     {
+      "id": "camilla-figg",
+      "path": "data/characters/characters/camilla-figg.json"
+    },
+    {
       "id": "charlie-brown",
       "path": "data/characters/characters/charlie-brown.json"
+    },
+    {
+      "id": "christine-hill",
+      "path": "data/characters/characters/christine-hill.json"
+    },
+    {
+      "id": "cody-bennett",
+      "path": "data/characters/characters/cody-bennett.json"
     },
     {
       "id": "data-tng",
@@ -30,8 +66,16 @@
       "path": "data/characters/characters/deanna-troi.json"
     },
     {
+      "id": "debra-morgan",
+      "path": "data/characters/characters/debra-morgan.json"
+    },
+    {
       "id": "derrial-book",
       "path": "data/characters/characters/derrial-book.json"
+    },
+    {
+      "id": "dexter-morgan",
+      "path": "data/characters/characters/dexter-morgan.json"
     },
     {
       "id": "elliot-alderson",
@@ -42,12 +86,32 @@
       "path": "data/characters/characters/eric-cartman.json"
     },
     {
+      "id": "evelyn-vogel",
+      "path": "data/characters/characters/evelyn-vogel.json"
+    },
+    {
+      "id": "frank-lundy",
+      "path": "data/characters/characters/frank-lundy.json"
+    },
+    {
       "id": "gaston",
       "path": "data/characters/characters/gaston.json"
     },
     {
       "id": "gregory-house",
       "path": "data/characters/characters/gregory-house.json"
+    },
+    {
+      "id": "hannah-mckay",
+      "path": "data/characters/characters/hannah-mckay.json"
+    },
+    {
+      "id": "harrison-morgan",
+      "path": "data/characters/characters/harrison-morgan.json"
+    },
+    {
+      "id": "harry-morgan",
+      "path": "data/characters/characters/harry-morgan.json"
     },
     {
       "id": "harry-potter",
@@ -62,8 +126,24 @@
       "path": "data/characters/characters/iroh.json"
     },
     {
+      "id": "isaak-sirko",
+      "path": "data/characters/characters/isaak-sirko.json"
+    },
+    {
       "id": "jake-peralta",
       "path": "data/characters/characters/jake-peralta.json"
+    },
+    {
+      "id": "james-doakes",
+      "path": "data/characters/characters/james-doakes.json"
+    },
+    {
+      "id": "james-gellar",
+      "path": "data/characters/characters/james-gellar.json"
+    },
+    {
+      "id": "jamie-batista",
+      "path": "data/characters/characters/jamie-batista.json"
     },
     {
       "id": "janet-good-place",
@@ -78,12 +158,20 @@
       "path": "data/characters/characters/jim-halpert.json"
     },
     {
+      "id": "joey-quinn",
+      "path": "data/characters/characters/joey-quinn.json"
+    },
+    {
       "id": "joey-tribbiani",
       "path": "data/characters/characters/joey-tribbiani.json"
     },
     {
       "id": "joffrey-baratheon",
       "path": "data/characters/characters/joffrey-baratheon.json"
+    },
+    {
+      "id": "jordan-chase",
+      "path": "data/characters/characters/jordan-chase.json"
     },
     {
       "id": "kaylee-frye",
@@ -94,12 +182,40 @@
       "path": "data/characters/characters/kenneth-parcell.json"
     },
     {
+      "id": "laura-moser",
+      "path": "data/characters/characters/laura-moser.json"
+    },
+    {
+      "id": "lila-west",
+      "path": "data/characters/characters/lila-west.json"
+    },
+    {
       "id": "logan-roy",
       "path": "data/characters/characters/logan-roy.json"
     },
     {
       "id": "lorna-morello",
       "path": "data/characters/characters/lorna-morello.json"
+    },
+    {
+      "id": "louis-greene",
+      "path": "data/characters/characters/louis-greene.json"
+    },
+    {
+      "id": "lumen-pierce",
+      "path": "data/characters/characters/lumen-pierce.json"
+    },
+    {
+      "id": "maria-laguerta",
+      "path": "data/characters/characters/maria-laguerta.json"
+    },
+    {
+      "id": "miguel-prado",
+      "path": "data/characters/characters/miguel-prado.json"
+    },
+    {
+      "id": "mike-anderson",
+      "path": "data/characters/characters/mike-anderson.json"
     },
     {
       "id": "milhouse-van-houten",
@@ -122,6 +238,14 @@
       "path": "data/characters/characters/nick-fury-mcu.json"
     },
     {
+      "id": "oliver-saxon",
+      "path": "data/characters/characters/oliver-saxon.json"
+    },
+    {
+      "id": "paul-bennett",
+      "path": "data/characters/characters/paul-bennett.json"
+    },
+    {
       "id": "pete-mitchell",
       "path": "data/characters/characters/pete-mitchell.json"
     },
@@ -136,6 +260,10 @@
     {
       "id": "professor-x",
       "path": "data/characters/characters/professor-x.json"
+    },
+    {
+      "id": "rita-bennett",
+      "path": "data/characters/characters/rita-bennett.json"
     },
     {
       "id": "ron-swanson",
@@ -166,6 +294,10 @@
       "path": "data/characters/characters/spencer-reid.json"
     },
     {
+      "id": "stan-liddy",
+      "path": "data/characters/characters/stan-liddy.json"
+    },
+    {
       "id": "steve-rogers-mcu",
       "path": "data/characters/characters/steve-rogers-mcu.json"
     },
@@ -178,8 +310,24 @@
       "path": "data/characters/characters/the-operative-serenity.json"
     },
     {
+      "id": "thomas-matthews",
+      "path": "data/characters/characters/thomas-matthews.json"
+    },
+    {
+      "id": "travis-marshall",
+      "path": "data/characters/characters/travis-marshall.json"
+    },
+    {
+      "id": "vince-masuka",
+      "path": "data/characters/characters/vince-masuka.json"
+    },
+    {
       "id": "waymond-wang",
       "path": "data/characters/characters/waymond-wang.json"
+    },
+    {
+      "id": "zach-hamilton",
+      "path": "data/characters/characters/zach-hamilton.json"
     }
   ],
   "profile_model_file": "data/characters/profile-model.json"

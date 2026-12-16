@@ -1,0 +1,117 @@
+{
+  "schema_version": 1,
+  "character": {
+    "id": "brother-sam",
+    "name": "Brother Sam",
+    "name_fa": "برادر سم",
+    "work": "Dexter",
+    "format": "television series character",
+    "portrayed_by": "Yasiin Bey",
+    "source_page": "https://www.tvmaze.com/shows/161/dexter/characters",
+    "source_materials": [
+      {
+        "title": "Dexter",
+        "type": "television_series",
+        "creator": "James Manos Jr.",
+        "year": 2006,
+        "role": "portrayal"
+      }
+    ],
+    "image": "https://static.tvmaze.com/uploads/images/medium_portrait/0/2241.jpg",
+    "sim30_profile": {
+      "model_version": 2,
+      "scores": {
+        "Extraversion": {
+          "value": 3
+        },
+        "Assertiveness": {
+          "value": 4
+        },
+        "Leadership": {
+          "value": 4
+        },
+        "Competition": {
+          "value": 5
+        },
+        "Antagonism": {
+          "value": 5
+        },
+        "Bluntness": {
+          "value": 4
+        },
+        "Playfulness": {
+          "value": 4
+        },
+        "Honesty": {
+          "value": 1
+        },
+        "Trust": {
+          "value": 1
+        },
+        "Arrogance": {
+          "value": 4
+        },
+        "Emotion": {
+          "value": 1
+        },
+        "Neuroticism": {
+          "value": 4
+        },
+        "Impulsiveness": {
+          "value": 5
+        },
+        "Adventure": {
+          "value": 3
+        },
+        "Resentment": {
+          "value": 5
+        },
+        "Entitlement": {
+          "value": 5
+        },
+        "Determination": {
+          "value": 2
+        },
+        "Discipline": {
+          "value": 1
+        },
+        "Freedom": {
+          "value": 4
+        },
+        "Self-reliance": {
+          "value": 4
+        },
+        "Self-Efficacy": {
+          "value": 2
+        },
+        "Sensitivity": {
+          "value": 1
+        },
+        "Self-transcendence": {
+          "value": 1
+        },
+        "Optimism": {
+          "value": 1
+        },
+        "Intuition": {
+          "value": 3
+        },
+        "Perceiving": {
+          "value": 4
+        },
+        "Creativity": {
+          "value": 3
+        },
+        "Openness": {
+          "value": 2
+        },
+        "Self-awareness": {
+          "value": 2
+        },
+        "Bias": {
+          "value": 4
+        }
+      }
+    }
+  }
+}
