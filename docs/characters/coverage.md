@@ -2,7 +2,7 @@
 
 This ledger tracks whether the character database contains an evidence-backed representative for each of the **150 SIM-30 level cells**.
 
-**Current coverage: 25 / 150 cells.**
+**Current coverage: 30 / 150 cells.**
 
 A dash means uncovered. An omitted assignment is not a midpoint or an assumed score. The source of truth is the combined character identity, shared source, and category assignment files in this directory. Only assignments with at least medium confidence count toward coverage.
 
@@ -15,8 +15,7 @@ A dash means uncovered. An omitted assignment is not a midpoint or an assumed sc
 | Leadership | **Logan Roy** — Commanding *(medium confidence)* | **Professor X** — Guiding *(medium confidence)* | **Jean-Luc Picard** — Collaborative *(medium confidence)* | **Ted Lasso** — Supportive *(high confidence)* | **Butters Stotch** — Submissive *(high confidence)* |
 | Competition | **Azula** — Cutthroat | **Pete Mitchell** — Ambitious | **Angela Moss** — Cooperative *(medium confidence)* | **Derrial Book** — Supportive *(medium confidence)* | **Janet** — Altruistic |
 | Antagonism | **Joffrey Baratheon** — Combative | **Dr. Gregory House** — Antagonistic *(medium confidence)* | **Jean-Luc Picard** — Diplomatic *(medium confidence)* | **Deanna Troi** — Compassion | **Samwell Tarly** — Cooperation |
-
-| Bluntness | — Brutal | — Direct | — Honest | — Considerate | — Polite |
+| Bluntness | **Eric Cartman** — Brutal | **Ron Swanson** — Direct | **Dr. Spencer Reid** — Honest *(medium confidence)* | **Iroh** — Considerate | **Alfred Pennyworth** — Polite |
 | Playfulness | — Light-hearted | — Fun-loving | — Engaged | — Responsible | — Stern |
 | Honesty | — Transparent | — Candid | — Straightforward | — Reserved | — Evasive |
 | Trust | — Credulous | — Trusting | — Discerning | — Skeptical | — Suspicious |
