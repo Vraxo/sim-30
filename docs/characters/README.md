@@ -11,6 +11,16 @@ This database is designed to fill the **150 individual level cells** in SIM-30 (
 5. **Prefer converging evidence.** An exact descriptor match is strongest when supported by related descriptors or recurring canonical behaviour. Record the source, metric, sample size, rank, and standard deviation.
 6. **Avoid redundant additions.** A new character should fill an uncovered cell or materially improve the evidence for a weakly supported cell.
 
+## Eligible source material
+
+There is **no preferred or restricted medium**. Any fictional character is eligible, including characters originating in novels, short stories, manga, anime, comics, graphic novels, films, television, video games, visual novels, theatre, radio dramas, web fiction, and other narrative media.
+
+Do not favor a character merely because their work is famous, accessible, or frequently adapted. Select the most quintessential representative of the specific SIM-30 level, based on their established characterization and the available evidence.
+
+When a character has multiple adaptations, identify the version being assessed when portrayals differ materially. Do not treat adaptations as separate characters unless they are meaningfully distinct interpretations.
+
+The initial Extraversion set spans five separate works: `Friends`, `The Office` (US), `The Lord of the Rings`, `The Matrix`, and `Mr. Robot`. This is a useful starting spread, not a requirement that every future level use a different medium or franchise.
+
 ## Level calibration
 
 - **Levels 1 and 5:** require strong evidence for an extreme descriptor, ideally supported by other relevant measures.
