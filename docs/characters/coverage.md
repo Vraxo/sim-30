@@ -2,15 +2,15 @@
 
 This ledger tracks whether the character database contains an evidence-backed representative for each of the **150 SIM-30 level cells**.
 
-**Current coverage: 1 / 150 cells.**
+**Current coverage: 5 / 150 cells.**
 
-A dash means uncovered. An omitted assignment is not a midpoint or an assumed score. The source of truth is [characters.json](characters.json).
+A dash means uncovered. An omitted assignment is not a midpoint or an assumed score. The source of truth is [characters.json](characters.json). Only assignments with at least medium confidence count toward coverage.
 
 ## Social
 
 | Spectrum | Level 1 | Level 2 | Level 3 | Level 4 | Level 5 |
 |---|---|---|---|---|---|
-| Extraversion | **Joey Tribbiani** — Gregarious | — Sociable | — Amiable | — Reserved | — Reclusive |
+| Extraversion | **Joey Tribbiani** — Gregarious | **Jim Halpert** — Sociable | **Samwise Gamgee** — Amiable *(medium confidence)* | **Neo** — Reserved | **Elliot Alderson** — Reclusive |
 | Assertiveness | — Forceful | — Confident | — Poised | — Accommodating | — Yielding |
 | Leadership | — Commanding | — Guiding | — Collaborative | — Supportive | — Submissive |
 | Competition | — Cutthroat | — Ambitious | — Cooperative | — Supportive | — Altruistic |
@@ -53,4 +53,13 @@ A dash means uncovered. An omitted assignment is not a midpoint or an assumed sc
 
 ---
 
-Update this ledger whenever a new evidence-backed assignment is added. Do not mark a cell covered based only on a character's broad archetype or one unrelated trait.
+## Interpretation notes
+
+The external ratings are crowd-sourced descriptive averages on a 1–100 scale, not SIM-30 scores. Each descriptor has its own sample size, standard deviation, and rank. The character-level mapping is a curatorial judgment.
+
+- **Levels 1 and 5:** prioritize strong direct matches to the extreme descriptors (for example, *gregarious* or *reclusive*) and corroborating indicators.
+- **Levels 2 and 4:** look for a consistent directional lean without evidence of the corresponding extreme.
+- **Level 3:** require a genuinely middle-positioned social profile. For *Amiable*, warmth and kindness are relevant too; midpoint sociability alone is not enough.
+- Confidence is recorded per assignment. Medium-confidence coverage is provisional and should be revisited when stronger candidates are found.
+
+Do not mark a cell covered based only on a character's broad archetype or one unrelated trait.
