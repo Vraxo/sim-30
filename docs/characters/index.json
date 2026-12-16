@@ -38,6 +38,10 @@
       "path": "docs/characters/characters/eric-cartman.json"
     },
     {
+      "id": "gaston",
+      "path": "docs/characters/characters/gaston.json"
+    },
+    {
       "id": "gregory-house",
       "path": "docs/characters/characters/gregory-house.json"
     },

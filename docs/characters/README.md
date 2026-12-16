@@ -121,7 +121,15 @@ All five Trust levels now have an initial representative:
 4. Level 4 — Dr. Gregory House: Skeptical (high confidence)
 5. Level 5 — Nick Fury (MCU): Suspicious (high confidence)
 
-The remaining 21 spectrums are unassessed. The database currently covers 45 / 150 level cells. These are initial evidence-backed selections, not a complete character catalogue.
+All five Arrogance levels now have an initial representative:
+
+1. Level 1 — Joffrey Baratheon: Ego (high confidence)
+2. Level 2 — Gaston: Pride (high confidence)
+3. Level 3 — Jean-Luc Picard: Confident (medium confidence)
+4. Level 4 — Iroh: Modesty (high confidence)
+5. Level 5 — Milhouse Van Houten: Self-Doubt (high confidence)
+
+The remaining 20 spectrums are unassessed. The database currently covers 50 / 150 level cells. These are initial evidence-backed selections, not a complete character catalogue.
 
 ## Character records and portraits
 
