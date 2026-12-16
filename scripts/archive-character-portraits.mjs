@@ -28,6 +28,29 @@ const extensions = new Map([
   ["image/avif", "avif"]
 ]);
 const failures = [];
+const missingPortraitIds = [];
+const fandomWikis = new Map([
+  ["ben-10", "ben10"],
+  ["breaking-bad-universe", "breakingbad"],
+  ["dexter", "dexter"]
+]);
+
+async function findFandomPortrait(character, franchise) {
+  const wiki = fandomWikis.get(franchise);
+  if (!wiki || !character?.name) return null;
+  const parameters = new URLSearchParams({
+    action: "query", format: "json", redirects: "1", prop: "pageimages",
+    piprop: "thumbnail", pithumbsize: "1000", titles: character.name
+  });
+  const response = await fetch(`https://${wiki}.fandom.com/api.php?${parameters}`, {
+    headers: { "User-Agent": "SIM-30 character portrait archival bot/1.0" },
+    signal: AbortSignal.timeout(20000)
+  });
+  if (!response.ok) return null;
+  const data = await response.json();
+  const page = Object.values(data.query?.pages || {})[0];
+  return page && !page.missing ? page.thumbnail?.source || null : null;
+}
 let downloaded = 0;
 let alreadyLocal = 0;
 let withoutPortrait = 0;
@@ -35,17 +58,20 @@ let withoutPortrait = 0;
 for (const filePath of files) {
   const record = JSON.parse(await readFile(filePath, "utf8"));
   const character = record.character;
-  if (!character?.image) {
-    withoutPortrait += 1;
-    continue;
-  }
-  if (!/^https?:\/\//i.test(character.image)) {
+  if (!character) continue;
+  if (character.image && !/^https?:\/\//i.test(character.image)) {
     alreadyLocal += 1;
     continue;
   }
 
-  const sourceUrl = character.image;
   const franchise = path.basename(path.dirname(filePath));
+  let sourceUrl = character.image || await findFandomPortrait(character, franchise);
+  if (!sourceUrl) {
+    withoutPortrait += 1;
+    missingPortraitIds.push(character.id);
+    console.warn("No portrait source found: " + character.id + " (" + character.name + ")");
+    continue;
+  }
   const destinationDirectory = path.join(assetRoot, franchise);
   try {
     const requestHeaders = {
@@ -63,6 +89,17 @@ for (const filePath of files) {
         signal: AbortSignal.timeout(30000),
         headers: requestHeaders
       });
+    }
+    if (!response.ok && character.image) {
+      const fallbackUrl = await findFandomPortrait(character, franchise);
+      if (fallbackUrl) {
+        sourceUrl = fallbackUrl;
+        response = await fetch(sourceUrl, {
+          redirect: "follow",
+          signal: AbortSignal.timeout(30000),
+          headers: requestHeaders
+        });
+      }
     }
     if (!response.ok) throw new Error("HTTP " + response.status);
     const mime = (response.headers.get("content-type") || "").split(";")[0].trim().toLowerCase();
@@ -99,6 +136,7 @@ console.log(JSON.stringify({
   downloaded,
   alreadyLocal,
   withoutPortrait,
+  missingPortraitIds,
   failed: failures.length,
   failures
 }, null, 2));

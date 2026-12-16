@@ -177,6 +177,9 @@ async function main() {
     }
 
     const character = document.character;
+    if (isRecord(character) && !character.image) {
+      console.warn(`Missing portrait: ${character.id} (${character.name})`);
+    }
     if (!isRecord(character)) {
       fail(`Character "${entry.id}": missing character object.`);
       continue;
