@@ -36,7 +36,8 @@
       resultCount: "{count} results", browseLevel: "Explore level",
       mediumLabelShort: "Medium", coverageLabel: "Coverage",
       sourceMaterials: "Source materials", appearances: "Adaptations and appearances",
-      creator: "Creator", year: "Year", origin: "Original source", adaptation: "Adaptation",\n      typeTelevisionSeries: "Television series", typeNovel: "Novel", typeFilm: "Film", typeFilmTrilogy: "Film trilogy"
+      creator: "Creator", year: "Year", origin: "Original source", adaptation: "Adaptation",
+      typeTelevisionSeries: "Television series", typeNovel: "Novel", typeFilm: "Film", typeFilmTrilogy: "Film trilogy"
     },
     fa: {
       assessmentNav: "ارزیابی", atlasNav: "اطلس شخصیت‌ها",
@@ -72,7 +73,8 @@
       resultCount: "{count} نتیجه", browseLevel: "مشاهدهٔ سطح",
       mediumLabelShort: "رسانه", coverageLabel: "پوشش",
       sourceMaterials: "منابع اصلی", appearances: "اقتباس‌ها و حضورها",
-      creator: "آفریننده", year: "سال", origin: "منبع اصلی", adaptation: "اقتباس",\n      typeTelevisionSeries: "مجموعهٔ تلویزیونی", typeNovel: "رمان", typeFilm: "فیلم", typeFilmTrilogy: "سه‌گانهٔ سینمایی"
+      creator: "آفریننده", year: "سال", origin: "منبع اصلی", adaptation: "اقتباس",
+      typeTelevisionSeries: "مجموعهٔ تلویزیونی", typeNovel: "رمان", typeFilm: "فیلم", typeFilmTrilogy: "سه‌گانهٔ سینمایی"
     }
   };
 
@@ -105,7 +107,12 @@
     }
     return value;
   };
-  const sourceTypeLabel = (type) => {\n    const keys = { television_series: "typeTelevisionSeries", novel: "typeNovel", film: "typeFilm", film_trilogy: "typeFilmTrilogy" };\n    const key = keys[type];\n    return key ? t(key) : String(type || "").replaceAll("_", " ");\n  };\n  const escapeHtml = (value) => String(value ?? "").replace(/[&<>"']/g, (character) => ({
+  const sourceTypeLabel = (type) => {
+    const keys = { television_series: "typeTelevisionSeries", novel: "typeNovel", film: "typeFilm", film_trilogy: "typeFilmTrilogy" };
+    const key = keys[type];
+    return key ? t(key) : String(type || "").replaceAll("_", " ");
+  };
+  const escapeHtml = (value) => String(value ?? "").replace(/[&<>"']/g, (character) => ({
     "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"
   })[character]);
   const validAssignments = (character) => (character.assignments || []).filter((assignment) =>
