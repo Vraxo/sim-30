@@ -1,3 +1,7 @@
+import { QUESTIONS } from "../assessment/questions.js";
+import { COPY as CHART_COPY, CATEGORY_ORDER, SCORE_COLORS } from "../assessment/copy.js";
+import { createChart } from "../assessment/chart.js";
+
 (() => {
   "use strict";
 
@@ -20,7 +24,7 @@
       levelOpen: "No characters at this score", mediumTelevision: "Television", mediumFilm: "Film",
       mediumBook: "Books", mediumComics: "Comics", mediumAnime: "Anime / manga",
       mediumGame: "Video games", mediumTheatre: "Theatre", mediumOther: "Other",
-      work: "Source material", medium: "Medium", representedLevels: "Full SIM-30 profile",
+      work: "Source material", medium: "Medium", representedLevels: "Full SIM-30 profile", chartLabel: "SIM-30 chart",
       viewEvidence: "View character details", closeDetails: "Close details",
       confidenceHigh: "High confidence", confidenceMedium: "Medium confidence",
       confidenceLow: "Low confidence", whySelected: "Why this character?",
@@ -57,7 +61,7 @@
       levelOpen: "شخصیتی با این امتیاز نیست", mediumTelevision: "تلویزیون", mediumFilm: "سینما",
       mediumBook: "کتاب", mediumComics: "کمیک", mediumAnime: "انیمه / مانگا",
       mediumGame: "بازی ویدئویی", mediumTheatre: "تئاتر", mediumOther: "سایر",
-      work: "اثر", medium: "رسانه", representedLevels: "پروفایل کامل SIM-30",
+      work: "اثر", medium: "رسانه", representedLevels: "پروفایل کامل SIM-30", chartLabel: "نمودار SIM-30",
       viewEvidence: "مشاهدهٔ جزئیات شخصیت", closeDetails: "بستن جزئیات",
       confidenceHigh: "اطمینان بالا", confidenceMedium: "اطمینان متوسط",
       confidenceLow: "اطمینان پایین", whySelected: "دلیل انتخاب شخصیت",
@@ -116,7 +120,7 @@
   const escapeHtml = (value) => String(value ?? "").replace(/[&<>"']/g, (character) => ({
     "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"
   })[character]);
-  const allQuestions = () => typeof QUESTIONS !== "undefined" ? QUESTIONS : [];
+  const allQuestions = () => QUESTIONS;
   const questionFor = (id) => allQuestions().find((question) => question.id === id);
   const categoryName = (category) => t(category.toLowerCase());
   const levelLabel = (question, level) => state.language === "fa"
@@ -282,6 +286,21 @@
     }
 
     const media = formatMedia(character).map(mediaLabel).join(" · ");
+    const scores = character.sim30_profile.scores;
+    const signature = CATEGORY_ORDER.map((category) => {
+      const traits = QUESTIONS.filter((question) => question.category === category);
+      const average = traits.reduce((sum, trait) => sum + scores[trait.id], 0) / traits.length;
+      return average < 3 ? "A" : average > 3 ? "R" : "B";
+    }).join("");
+    const chartSvg = createChart(signature, {
+      language: state.language,
+      profileName: characterName(character),
+      scores,
+      QUESTIONS,
+      CATEGORY_ORDER,
+      SCORE_COLORS,
+      COPY: CHART_COPY
+    });
     const profileMarkup = ["Social", "Internal", "Mind"].map((category) => {
       const rows = allQuestions()
         .filter((question) => question.category === category)
@@ -328,6 +347,10 @@
         <button class="atlas-close-button" type="button" id="atlasCloseCharacter">${escapeHtml(t("closeDetails"))} ×</button>
       </div>
       <div class="atlas-character-meta"><span>${escapeHtml(t("work"))}: ${escapeHtml(character.work)}</span><span>${escapeHtml(t("medium"))}: ${escapeHtml(media)}</span>${character.portrayed_by ? `<span>Portrayed by: ${escapeHtml(character.portrayed_by)}</span>` : ""}</div>
+      <section class="atlas-character-chart" aria-label="${escapeHtml(t("chartLabel"))}">
+        <div class="atlas-character-chart-heading"><h4>${escapeHtml(t("chartLabel"))}</h4><span>${escapeHtml(signature.split("").join("—"))}</span></div>
+        <div class="atlas-character-chart-frame">${chartSvg}</div>
+      </section>
       ${sourceMaterialsMarkup ? `<section class="atlas-source-materials"><h4>${escapeHtml(t("sourceMaterials"))}</h4><ul>${sourceMaterialsMarkup}</ul></section>` : ""}
       ${appearances.length ? `<section class="atlas-source-materials"><h4>${escapeHtml(t("appearances"))}</h4><ul>${appearances.map((item) => `<li><strong>${escapeHtml(item.title || "")}</strong><span>${escapeHtml(item.type || "")}</span>${item.year ? `<span>${escapeHtml(t("year"))}: ${escapeHtml(item.year)}</span>` : ""}</li>`).join("")}</ul></section>` : ""}
       <div class="atlas-detail-subheading atlas-profile-heading"><h4>${escapeHtml(t("representedLevels"))}</h4><span>30 / 30</span></div>
