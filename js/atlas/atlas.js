@@ -271,6 +271,8 @@ import { createChart } from "../assessment/chart.js";
   }
 
   function renderCharacterGrid() {
+    const grid = $("atlasCharacterGrid");
+    grid.classList.toggle("has-profile-bars", state.showProfileBars);
     const matches = state.characters.filter(matchesFilters);
     $("atlasResultCount").textContent = t("resultCount", { count: matches.length });
     if (!matches.length) {
@@ -278,7 +280,7 @@ import { createChart } from "../assessment/chart.js";
       return;
     }
 
-    $("atlasCharacterGrid").innerHTML = matches.map((character) => {
+    grid.innerHTML = matches.map((character) => {
       const displayName = characterName(character);
       const initials = String(displayName || "?").split(/\s+/).slice(0, 2).map((part) => part[0] || "").join("").toUpperCase();
       const active = state.selectedCharacter === character.id;
@@ -293,7 +295,7 @@ import { createChart } from "../assessment/chart.js";
           </span>
         </button>`;
     }).join("");
-    bindImageFallbacks($("atlasCharacterGrid"));
+    bindImageFallbacks(grid);
   }
 
   function bindImageFallbacks(container) {
