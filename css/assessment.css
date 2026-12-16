@@ -88,3 +88,23 @@ button { color: inherit; }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; } }
 
 
+
+
+/* Visual refinement: wider canvas, clearer typography, softer charcoal surfaces. */
+body { font-family: 'Space Grotesk', 'Vazirmatn', sans-serif; background: radial-gradient(ellipse at 50% -26%, #383247 0%, transparent 48%), var(--page); }
+.app-shell { width: min(100% - 64px, 1440px); }
+.intro { max-width: 900px; }
+.intro h1 { max-width: 900px; font-family: 'Space Grotesk', 'Vazirmatn', sans-serif; }
+.quiz-card { border-radius: 7px; background: linear-gradient(145deg, rgba(255,255,255,.035), transparent 56%), var(--surface); }
+.brand { font-family: 'Space Grotesk', 'Vazirmatn', sans-serif; }
+.brand-mark { border-radius: 5px; }
+.primary-nav, .language-switch { border-radius: 7px; background: rgba(34,37,45,.9); }
+.primary-nav-button, .language-button { border-radius: 4px; }
+.name-input, .button, .option-btn { border-radius: 5px; }
+.name-input, .atlas-search-wrap, .atlas-filter-control select { background: #1c1f26; }
+.option-btn { background: #292c34; }
+.option-btn:hover { background: #30343e; }
+[dir="rtl"] body, [dir="rtl"] .intro h1, [dir="rtl"] .section-heading h2, [dir="rtl"] .result-heading h2, [dir="rtl"] .question-title { font-family: 'Vazirmatn', Tahoma, sans-serif; }
+[dir="rtl"] .intro h1 { line-height: 1.45; }
+@media (max-width: 800px) { .app-shell { width: min(100% - 36px, 1440px); } }
+@media (max-width: 560px) { .app-shell { width: min(100% - 26px, 1440px); } }
