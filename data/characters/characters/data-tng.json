@@ -17,13 +17,13 @@
         "role": "origin"
       }
     ],
-    "image": "https://www.treknews.net/wp-content/uploads/2015/04/brent-spiner-tng-tunic-03.jpg",
+    "image": "https://images.prismic.io/star-trek-untold/e99d3812-731c-4c11-8da5-b3701ff198c0_TNG_Data1.png?auto=compress%2Cformat&width=810",
     "image_credit": {
       "type": "third-party-web-image",
-      "creator": "TrekNews",
-      "source": "https://treknews.net/2015/04/08/brent-spiner-tng-tunic/",
-      "license": "Copyright status not verified; image remains the property of its respective rights holder.",
-      "notes": "Externally hosted character image selected for non-commercial editorial display. The project does not claim ownership or a reuse license. Replace if the host removes the image or permission is required."
+      "creator": "StarTrek.com / Paramount",
+      "source": "https://www.startrek.com/series/star-trek-the-next-generation",
+      "license": "To be reviewed by the project maintainer.",
+      "notes": "Official Star Trek character portrait of Lieutenant Commander Data in his gold operations uniform. Hosted by StarTrek.com; maintainer is handling licensing."
     }
   }
 }
