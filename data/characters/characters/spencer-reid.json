@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "character": {
+    "id": "spencer-reid",
+    "name": "Dr. Spencer Reid",
+    "name_fa": "دکتر اسپنسر رید",
+    "work": "Criminal Minds",
+    "format": "television crime drama character",
+    "portrayed_by": "Matthew Gray Gubler",
+    "source_page": "https://www.openpsychometrics.org/tests/characters/stats/CM/1/",
+    "source_materials": [
+      {
+        "title": "Criminal Minds",
+        "type": "television_series",
+        "creator": "Jeff Davis",
+        "year": 2005,
+        "role": "origin"
+      }
+    ],
+    "image": "https://ca-times.brightspotcdn.com/dims4/default/ceedc79/2147483647/strip/true/crop/2000x1921%2B0%2B0/resize/999x960%21/quality/75/?url=https%3A%2F%2Fcalifornia-times-brightspot.s3.amazonaws.com%2F63%2F5a%2Fe6e309d5fac3603adb84fe733797%2Ftn-gnp-0811-minds-pg-002",
+    "image_credit": {
+      "type": "third-party-web-image",
+      "creator": "Raul Roa / Los Angeles Times",
+      "source": "https://www.latimes.com/socal/glendale-news-press/about/site-index/tn-gnp-0811-minds-pg-photogallery.html",
+      "license": "To be reviewed by the project maintainer.",
+      "notes": "Photograph of Matthew Gray Gubler playing Spencer Reid on the Criminal Minds set. Externally hosted; the project does not claim ownership or reuse permission."
+    }
+  }
+}

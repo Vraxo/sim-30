@@ -1421,6 +1421,266 @@
           }
         ]
       }
+    },
+    {
+      "character_id": "eric-cartman",
+      "assignment": {
+        "spectrum": "Bluntness",
+        "level": 1,
+        "label": "Brutal",
+        "confidence": "high",
+        "rationale": "Cartman's communication routinely crosses beyond frankness into verbal cruelty. The dataset places him at the extreme for harshness, rudeness, and insulting behaviour, which converge on SIM-30's Brutal pole rather than merely describing someone who speaks plainly. This is a curator mapping from crowd-sourced descriptors, not an official SIM-30 score.",
+        "evidence": [
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "harsh (not gentle)",
+            "mean": 98.6,
+            "scale": "1–100",
+            "rank": 5,
+            "ranked_characters": 2125,
+            "standard_deviation": 4.4,
+            "respondents": 34
+          },
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "rude (not respectful)",
+            "mean": 98.5,
+            "scale": "1–100",
+            "rank": 1,
+            "ranked_characters": 2125,
+            "standard_deviation": 4.5,
+            "respondents": 54
+          },
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "insulting (not complimentary)",
+            "mean": 98.4,
+            "scale": "1–100",
+            "rank": 1,
+            "ranked_characters": 2125,
+            "standard_deviation": 4.3,
+            "respondents": 59
+          },
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "frank (not sugarcoated)",
+            "mean": 88.4,
+            "scale": "1–100",
+            "rank": 119,
+            "ranked_characters": 2125,
+            "standard_deviation": 22.2,
+            "respondents": 39
+          }
+        ]
+      }
+    },
+    {
+      "character_id": "ron-swanson",
+      "assignment": {
+        "spectrum": "Bluntness",
+        "level": 2,
+        "label": "Direct",
+        "confidence": "high",
+        "rationale": "Ron is unusually frank and direct, regularly stating his position without softening or circling around it. The directness rating is especially well-supported by a large respondent sample, while his respectfulness sits near the midpoint rather than at the rude extreme. That makes Direct a better fit than Brutal: the defining trait is plain-spoken delivery, not verbal cruelty.",
+        "evidence": [
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "frank (not sugarcoated)",
+            "mean": 98.4,
+            "scale": "1–100",
+            "rank": 1,
+            "ranked_characters": 2125,
+            "standard_deviation": 4.5,
+            "respondents": 47
+          },
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "direct (not roundabout)",
+            "mean": 95.7,
+            "scale": "1–100",
+            "rank": 5,
+            "ranked_characters": 2125,
+            "standard_deviation": 10.4,
+            "respondents": 922
+          },
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "respectful (not rude)",
+            "mean": 51.4,
+            "scale": "1–100",
+            "rank": 1274,
+            "ranked_characters": 2125,
+            "standard_deviation": 28.5,
+            "respondents": 1123
+          }
+        ]
+      }
+    },
+    {
+      "character_id": "spencer-reid",
+      "assignment": {
+        "spectrum": "Bluntness",
+        "level": 3,
+        "label": "Honest",
+        "confidence": "medium",
+        "rationale": "Reid's communication is grounded in factual accuracy and candid explanation. He can be frank, but the ratings also show a strong respectful and kind lean, so his honesty is not chiefly expressed as harshness or tactless directness. The placement is a reasoned midpoint interpretation rather than a direct score for the exact SIM-30 label.",
+        "evidence": [
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "factual (not exaggerating)",
+            "mean": 91.8,
+            "scale": "1–100",
+            "rank": 12,
+            "ranked_characters": 2125,
+            "standard_deviation": 19,
+            "respondents": 100
+          },
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "frank (not sugarcoated)",
+            "mean": 82.7,
+            "scale": "1–100",
+            "rank": 282,
+            "ranked_characters": 2125,
+            "standard_deviation": 22.9,
+            "respondents": 126
+          },
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "respectful (not rude)",
+            "mean": 80.5,
+            "scale": "1–100",
+            "rank": 296,
+            "ranked_characters": 2125,
+            "standard_deviation": 20.5,
+            "respondents": 88
+          },
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "kind (not cruel)",
+            "mean": 89.4,
+            "scale": "1–100",
+            "rank": 151,
+            "ranked_characters": 2125,
+            "standard_deviation": 16.2,
+            "respondents": 100
+          }
+        ]
+      }
+    },
+    {
+      "character_id": "iroh",
+      "assignment": {
+        "spectrum": "Bluntness",
+        "level": 4,
+        "label": "Considerate",
+        "confidence": "high",
+        "rationale": "Iroh consistently chooses tact, acceptance, and gentleness when communicating, showing concern for how his words affect others. His strong respectfulness and tactfulness scores converge with unusually high acceptance and forgiveness, while frankness is comparatively moderate. This supports Considerate rather than simply formal or conventionally polite.",
+        "evidence": [
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "respectful (not rude)",
+            "mean": 93.4,
+            "scale": "1–100",
+            "rank": 8,
+            "ranked_characters": 2125,
+            "standard_deviation": 12.7,
+            "respondents": 554
+          },
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "tactful (not indiscreet)",
+            "mean": 83.7,
+            "scale": "1–100",
+            "rank": 47,
+            "ranked_characters": 2125,
+            "standard_deviation": 21.3,
+            "respondents": 188
+          },
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "accepting (not judgemental)",
+            "mean": 93.4,
+            "scale": "1–100",
+            "rank": 9,
+            "ranked_characters": 2125,
+            "standard_deviation": 11.2,
+            "respondents": 355
+          },
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "forgiving (not vengeful)",
+            "mean": 93.6,
+            "scale": "1–100",
+            "rank": 7,
+            "ranked_characters": 2125,
+            "standard_deviation": 12,
+            "respondents": 559
+          },
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "frank (not sugarcoated)",
+            "mean": 56.1,
+            "scale": "1–100",
+            "rank": 1509,
+            "ranked_characters": 2125,
+            "standard_deviation": 31,
+            "respondents": 59
+          }
+        ]
+      }
+    },
+    {
+      "character_id": "alfred-pennyworth",
+      "assignment": {
+        "spectrum": "Bluntness",
+        "level": 5,
+        "label": "Polite",
+        "confidence": "high",
+        "rationale": "The Nolan-trilogy Alfred is formal, proper, and consistently respectful, maintaining courteous language even when delivering a rebuke. Strong properness, respectfulness, and tactfulness ratings provide convergent evidence for the Polite pole; his manner is more ceremonious than Iroh's considerate approach.",
+        "evidence": [
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "respectful (not rude)",
+            "mean": 92,
+            "scale": "1–100",
+            "rank": 24,
+            "ranked_characters": 2125,
+            "standard_deviation": 12.4,
+            "respondents": 332
+          },
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "proper (not scandalous)",
+            "mean": 92.2,
+            "scale": "1–100",
+            "rank": 7,
+            "ranked_characters": 2125,
+            "standard_deviation": 12.8,
+            "respondents": 293
+          },
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "tactful (not indiscreet)",
+            "mean": 83,
+            "scale": "1–100",
+            "rank": 60,
+            "ranked_characters": 2125,
+            "standard_deviation": 21.1,
+            "respondents": 77
+          },
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "gentle (not harsh)",
+            "mean": 74.2,
+            "scale": "1–100",
+            "rank": 368,
+            "ranked_characters": 2125,
+            "standard_deviation": 20.4,
+            "respondents": 30
+          }
+        ]
+      }
     }
   ]
 }

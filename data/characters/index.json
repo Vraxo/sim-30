@@ -2,6 +2,10 @@
   "schema_version": 2,
   "characters": [
     {
+      "id": "alfred-pennyworth",
+      "path": "data/characters/characters/alfred-pennyworth.json"
+    },
+    {
       "id": "angela-moss",
       "path": "data/characters/characters/angela-moss.json"
     },
@@ -30,8 +34,16 @@
       "path": "data/characters/characters/elliot-alderson.json"
     },
     {
+      "id": "eric-cartman",
+      "path": "data/characters/characters/eric-cartman.json"
+    },
+    {
       "id": "gregory-house",
       "path": "data/characters/characters/gregory-house.json"
+    },
+    {
+      "id": "iroh",
+      "path": "data/characters/characters/iroh.json"
     },
     {
       "id": "janet-good-place",
@@ -78,12 +90,20 @@
       "path": "data/characters/characters/professor-x.json"
     },
     {
+      "id": "ron-swanson",
+      "path": "data/characters/characters/ron-swanson.json"
+    },
+    {
       "id": "samwell-tarly",
       "path": "data/characters/characters/samwell-tarly.json"
     },
     {
       "id": "samwise-gamgee",
       "path": "data/characters/characters/samwise-gamgee.json"
+    },
+    {
+      "id": "spencer-reid",
+      "path": "data/characters/characters/spencer-reid.json"
     },
     {
       "id": "steve-rogers-mcu",

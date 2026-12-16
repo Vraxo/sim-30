@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "character": {
+    "id": "eric-cartman",
+    "name": "Eric Cartman",
+    "name_fa": "اریک کارتمن",
+    "work": "South Park",
+    "format": "animated television series character",
+    "portrayed_by": "Trey Parker (voice)",
+    "source_page": "https://www.openpsychometrics.org/tests/characters/stats/SP/3/",
+    "source_materials": [
+      {
+        "title": "South Park",
+        "type": "television_series",
+        "creator": "Trey Parker and Matt Stone",
+        "year": 1997,
+        "role": "origin"
+      }
+    ],
+    "image": "https://www.looper.com/img/gallery/the-untold-truth-of-eric-cartman/intro-1605652805.jpg",
+    "image_credit": {
+      "type": "third-party-web-image",
+      "creator": "Looper",
+      "source": "https://www.looper.com/280717/the-untold-truth-of-eric-cartman/",
+      "license": "To be reviewed by the project maintainer.",
+      "notes": "Editorial image depicting Eric Cartman. Externally hosted; the project does not claim ownership or reuse permission."
+    }
+  }
+}

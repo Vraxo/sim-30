@@ -89,7 +89,15 @@ All five Antagonism levels now have an initial representative:
 4. Level 4 — Deanna Troi: Compassion (high confidence)
 5. Level 5 — Samwell Tarly: Cooperation (high confidence)
 
-The remaining 25 spectrums are unassessed. The database currently covers 25 / 150 level cells. These are initial evidence-backed selections, not a complete character catalogue.
+All five Bluntness levels now have an initial representative:
+
+1. Level 1 — Eric Cartman: Brutal (high confidence)
+2. Level 2 — Ron Swanson: Direct (high confidence)
+3. Level 3 — Dr. Spencer Reid: Honest (medium confidence)
+4. Level 4 — Iroh: Considerate (high confidence)
+5. Level 5 — Alfred Pennyworth (Nolan films): Polite (high confidence)
+
+The remaining 24 spectrums are unassessed. The database currently covers 30 / 150 level cells. These are initial evidence-backed selections, not a complete character catalogue.
 
 ## Character records and portraits
 
