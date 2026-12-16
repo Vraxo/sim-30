@@ -580,17 +580,20 @@ import { createChart } from "../assessment/chart.js";
   function bindEvents() {
     $("assessmentTab").addEventListener("click", () => setView("assessment"));
     $("atlasTab").addEventListener("click", () => setView("atlas"));
-    $("atlasProfileBarsToggle").addEventListener("click", () => {
-      state.showProfileBars = !state.showProfileBars;
-      try {
-        localStorage.setItem("sim30-atlas-profile-bars", String(state.showProfileBars));
-      } catch {
-        // Keep the preference active for this page session.
-      }
-      $("atlasProfileBarsToggle").setAttribute("aria-pressed", String(state.showProfileBars));
-      renderCharacterGrid();
-    });
-    $("atlasProfileBarsToggle").setAttribute("aria-pressed", String(state.showProfileBars));
+    const profileBarsToggle = $("atlasProfileBarsToggle");
+    if (profileBarsToggle) {
+      profileBarsToggle.addEventListener("click", () => {
+        state.showProfileBars = !state.showProfileBars;
+        try {
+          localStorage.setItem("sim30-atlas-profile-bars", String(state.showProfileBars));
+        } catch {
+          // Keep the preference active for this page session.
+        }
+        profileBarsToggle.setAttribute("aria-pressed", String(state.showProfileBars));
+        renderCharacterGrid();
+      });
+      profileBarsToggle.setAttribute("aria-pressed", String(state.showProfileBars));
+    }
     $("atlasSearch").addEventListener("input", (event) => {
       state.filters.query = event.target.value.trim();
       renderCharacterGrid();
