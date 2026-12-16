@@ -4,7 +4,7 @@ This ledger tracks whether the character database contains an evidence-backed re
 
 **Current coverage: 10 / 150 cells.**
 
-A dash means uncovered. An omitted assignment is not a midpoint or an assumed score. The source of truth is [characters.json](characters.json). Only assignments with at least medium confidence count toward coverage.
+A dash means uncovered. An omitted assignment is not a midpoint or an assumed score. The source of truth is the combined character identity, shared source, and category assignment files in this directory. Only assignments with at least medium confidence count toward coverage.
 
 ## Social
 
