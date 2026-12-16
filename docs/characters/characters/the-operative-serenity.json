@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "character": {
+    "id": "the-operative-serenity",
+    "name": "The Operative",
+    "name_fa": "مأمور",
+    "work": "Firefly + Serenity",
+    "format": "science-fiction film character",
+    "portrayed_by": "Chiwetel Ejiofor",
+    "source_page": "https://openpsychometrics.org/tests/characters/stats/FS/10/",
+    "source_materials": [
+      {
+        "title": "Serenity",
+        "type": "feature_film",
+        "creator": "Joss Whedon",
+        "year": 2005,
+        "role": "origin"
+      }
+    ],
+    "image": "https://m.media-amazon.com/images/M/MV5BOTgyMjEyMTk3N15BMl5BanBnXkFtZTgwOTMwODAzMDI%40._V1_.jpg",
+    "image_credit": {
+      "type": "third-party-web-image",
+      "creator": "IMDb / Universal Pictures",
+      "source": "https://www.imdb.com/title/tt0379786/mediaviewer/rm872683520/",
+      "license": "To be reviewed by the project maintainer.",
+      "notes": "Film still showing Chiwetel Ejiofor as The Operative in Serenity. Externally hosted; the project does not claim ownership or reuse permission."
+    }
+  }
+}

@@ -94,6 +94,10 @@
       "path": "data/characters/characters/logan-roy.json"
     },
     {
+      "id": "lorna-morello",
+      "path": "data/characters/characters/lorna-morello.json"
+    },
+    {
       "id": "milhouse-van-houten",
       "path": "data/characters/characters/milhouse-van-houten.json"
     },
@@ -146,6 +150,10 @@
       "path": "data/characters/characters/severus-snape.json"
     },
     {
+      "id": "sheldon-cooper",
+      "path": "data/characters/characters/sheldon-cooper.json"
+    },
+    {
       "id": "sherlock-holmes",
       "path": "data/characters/characters/sherlock-holmes.json"
     },
@@ -160,6 +168,10 @@
     {
       "id": "ted-lasso",
       "path": "data/characters/characters/ted-lasso.json"
+    },
+    {
+      "id": "the-operative-serenity",
+      "path": "data/characters/characters/the-operative-serenity.json"
     },
     {
       "id": "waymond-wang",
