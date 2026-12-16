@@ -2,7 +2,7 @@
   "schema_version": 1,
   "character": {
     "id": "lila-west",
-    "name": "Lila West",
+    "name": "Lila Tournay",
     "name_fa": "لیلا وست",
     "work": "Dexter",
     "format": "television series character",
@@ -112,6 +112,9 @@
           "value": 1
         }
       }
-    }
+    },
+    "aliases": [
+      "Lila West"
+    ]
   }
 }
