@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "character": {
+    "id": "derrial-book",
+    "name": "Derrial Book",
+    "name_fa": "دریال بوک",
+    "work": "Firefly",
+    "format": "television science fiction series character",
+    "portrayed_by": "Ron Glass",
+    "source_page": "https://openpsychometrics.org/tests/characters/stats/FS/8/",
+    "source_materials": [
+      {
+        "title": "Firefly",
+        "type": "television_series",
+        "creator": "Joss Whedon",
+        "year": 2002,
+        "role": "origin"
+      }
+    ],
+    "image": "https://www.looper.com/img/gallery/alan-tudyk-teases-more-reunions-with-the-firefly-cast-exclusive/the-one-firefly-cast-member-we-know-tudyk-wont-reunite-with-1613166120.jpg",
+    "image_credit": {
+      "type": "third-party-web-image",
+      "creator": "Looper",
+      "source": "https://www.looper.com/333472/alan-tudyk-teases-more-reunions-with-the-firefly-cast-exclusive/",
+      "license": "Copyright status and reuse permission not verified; image remains the property of its respective rights holder.",
+      "notes": "Editorial portrait of Ron Glass as Shepherd Book. The project does not claim ownership or a reuse license."
+    }
+  }
+}

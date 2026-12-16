@@ -861,6 +861,236 @@
           }
         ]
       }
+    },
+    {
+      "character_id": "azula",
+      "assignment": {
+        "spectrum": "Competition",
+        "level": 1,
+        "label": "Cutthroat",
+        "confidence": "high",
+        "rationale": "Azula is an unusually clear extreme competitor: the crowd dataset places her near the top of all rated characters for competitive, with equally extreme driven and overachiever ratings. Her canonical pursuit of victory and control routinely treats rivals and allies as instruments, making Cutthroat a better fit than ordinary ambition. This remains a curator mapping from crowd-sourced descriptors, not an official SIM-30 score.",
+        "evidence": [
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "competitive (not cooperative)",
+            "mean": 97.5,
+            "scale": "1–100",
+            "rank": 5,
+            "ranked_characters": 2125,
+            "standard_deviation": 6.5,
+            "respondents": 499
+          },
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "driven (not unambitious)",
+            "mean": 96.8,
+            "scale": "1–100",
+            "rank": 8,
+            "ranked_characters": 2125,
+            "standard_deviation": 8.3,
+            "respondents": 501
+          },
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "overachiever (not underachiever)",
+            "mean": 96.8,
+            "scale": "1–100",
+            "rank": 4,
+            "ranked_characters": 2125,
+            "standard_deviation": 6.5,
+            "respondents": 123
+          }
+        ]
+      }
+    },
+    {
+      "character_id": "pete-mitchell",
+      "assignment": {
+        "spectrum": "Competition",
+        "level": 2,
+        "label": "Ambitious",
+        "confidence": "high",
+        "rationale": "Pete's competitive streak is pronounced, but it is expressed primarily as personal drive, achievement, and the desire to excel rather than the ruthless exploitation that defines Azula. The dataset rates him clearly above the midpoint for ambitious and competitive, supported by a strong driven rating. His later growth toward teamwork does not erase the persistent ambition that characterizes him.",
+        "evidence": [
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "ambitious (not realistic)",
+            "mean": 82.2,
+            "scale": "1–100",
+            "rank": 193,
+            "ranked_characters": 2125,
+            "standard_deviation": 23,
+            "respondents": 89
+          },
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "competitive (not cooperative)",
+            "mean": 78.4,
+            "scale": "1–100",
+            "rank": 492,
+            "ranked_characters": 2125,
+            "standard_deviation": 24.4,
+            "respondents": 104
+          },
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "driven (not unambitious)",
+            "mean": 87.1,
+            "scale": "1–100",
+            "rank": 384,
+            "ranked_characters": 2125,
+            "standard_deviation": 19.1,
+            "respondents": 82
+          }
+        ]
+      }
+    },
+    {
+      "character_id": "angela-moss",
+      "assignment": {
+        "spectrum": "Competition",
+        "level": 3,
+        "label": "Cooperative",
+        "confidence": "medium",
+        "rationale": "Angela's competitive rating is almost exactly at the scale midpoint, and her selfishness rating is similarly close to neutral. Her characterization includes both self-advancement and meaningful cooperation with people close to her, rather than a defining drive to dominate or a consistently self-effacing approach. The direct competition sample is small and variable, so this is a provisional midpoint interpretation rather than a strong claim that she is exceptionally cooperative.",
+        "evidence": [
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "competitive (not cooperative)",
+            "mean": 52,
+            "scale": "1–100",
+            "rank": 1282,
+            "ranked_characters": 2125,
+            "standard_deviation": 33.2,
+            "respondents": 34
+          },
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "selfish (not altruistic)",
+            "mean": 52.8,
+            "scale": "1–100",
+            "rank": 849,
+            "ranked_characters": 2125,
+            "standard_deviation": 28.6,
+            "respondents": 49
+          },
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "moderate (not extreme)",
+            "mean": 52.8,
+            "scale": "1–100",
+            "rank": 698,
+            "ranked_characters": 2125,
+            "standard_deviation": 32.1,
+            "respondents": 46
+          }
+        ]
+      }
+    },
+    {
+      "character_id": "derrial-book",
+      "assignment": {
+        "spectrum": "Competition",
+        "level": 4,
+        "label": "Supportive",
+        "confidence": "medium",
+        "rationale": "Book's characteristic contribution is to support, guide, and care for the people around him rather than to compete with them. His supportive rating is reinforced by a strong cooperative score with a much larger sample, plus nurturing and giving ratings. The direct supportive sample is modest, so confidence remains medium.",
+        "evidence": [
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "supportive (not catty)",
+            "mean": 86.5,
+            "scale": "1–100",
+            "rank": 119,
+            "ranked_characters": 2125,
+            "standard_deviation": 12,
+            "respondents": 20
+          },
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "cooperative (not competitive)",
+            "mean": 86.4,
+            "scale": "1–100",
+            "rank": 33,
+            "ranked_characters": 2125,
+            "standard_deviation": 15.6,
+            "respondents": 364
+          },
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "nurturing (not poisonous)",
+            "mean": 87,
+            "scale": "1–100",
+            "rank": 98,
+            "ranked_characters": 2125,
+            "standard_deviation": 13.5,
+            "respondents": 145
+          },
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "giving (not receiving)",
+            "mean": 86.7,
+            "scale": "1–100",
+            "rank": 74,
+            "ranked_characters": 2125,
+            "standard_deviation": 15.9,
+            "respondents": 79
+          }
+        ]
+      }
+    },
+    {
+      "character_id": "janet-good-place",
+      "assignment": {
+        "spectrum": "Competition",
+        "level": 5,
+        "label": "Altruistic",
+        "confidence": "high",
+        "rationale": "Janet is a strong Level 5 representative: the dataset directly rates her highly for altruism, with substantial respondent counts, and corroborates this with giving, generosity, and cooperation. Her defining role is to help others without pursuing personal advantage, making Altruistic more precise than merely supportive.",
+        "evidence": [
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "altruistic (not selfish)",
+            "mean": 86.8,
+            "scale": "1–100",
+            "rank": 57,
+            "ranked_characters": 2125,
+            "standard_deviation": 17.1,
+            "respondents": 244
+          },
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "giving (not receiving)",
+            "mean": 92.2,
+            "scale": "1–100",
+            "rank": 6,
+            "ranked_characters": 2125,
+            "standard_deviation": 14.7,
+            "respondents": 95
+          },
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "cooperative (not competitive)",
+            "mean": 86,
+            "scale": "1–100",
+            "rank": 35,
+            "ranked_characters": 2125,
+            "standard_deviation": 21.2,
+            "respondents": 127
+          },
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "generous (not stingy)",
+            "mean": 86.2,
+            "scale": "1–100",
+            "rank": 88,
+            "ranked_characters": 2125,
+            "standard_deviation": 17.3,
+            "respondents": 138
+          }
+        ]
+      }
     }
   ]
 }
