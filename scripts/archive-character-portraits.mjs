@@ -43,13 +43,13 @@ for (const filePath of files) {
       signal: AbortSignal.timeout(30000),
       headers: { "User-Agent": "SIM-30-Character-Atlas/1.0 (local asset archival)" }
     });
-    if (!response.ok) throw new Error(\`HTTP \${response.status}\`);
+    if (!response.ok) throw new Error("HTTP " + response.status);
     const mime = (response.headers.get("content-type") || "").split(";")[0].trim().toLowerCase();
     const extension = extensions.get(mime);
-    if (!extension) throw new Error(\`Unsupported content type: \${mime || "missing"}\`);
+    if (!extension) throw new Error("Unsupported content type: " + (mime || "missing"));
     const bytes = Buffer.from(await response.arrayBuffer());
     if (bytes.length < 256 || bytes.length > 15 * 1024 * 1024) {
-      throw new Error(\`Unexpected image size: \${bytes.length} bytes\`);
+      throw new Error("Unexpected image size: " + bytes.length + " bytes");
     }
     const signatureValid =
       (mime === "image/jpeg" && bytes[0] === 0xff && bytes[1] === 0xd8) ||
@@ -59,19 +59,17 @@ for (const filePath of files) {
       (mime === "image/avif" && bytes.toString("ascii", 4, 8) === "ftyp");
     if (!signatureValid) throw new Error("Response does not contain a valid image signature");
 
-    const assetName = \`\${character.id}.\${extension}\`;
-    const relativePath = \`assets/characters/\${assetName}\`;
+    const assetName = character.id + "." + extension;
+    const relativePath = "assets/characters/" + assetName;
     await writeFile(path.join(assetDirectory, assetName), bytes);
     character.image = relativePath;
-    await writeFile(filePath, \`\${JSON.stringify(record, null, 2)}\n\`);
+    await writeFile(filePath, JSON.stringify(record, null, 2) + "\n");
     downloaded += 1;
-    console.log(\`Downloaded \${character.id}: \${relativePath} (\${bytes.length} bytes)\`);
+    console.log("Downloaded " + character.id + ": " + relativePath + " (" + bytes.length + " bytes)");
   } catch (error) {
     failures.push({ id: character.id, url: sourceUrl, error: error.message });
-    console.warn(\`Skipped \${character.id}: \${error.message}\`);
+    console.warn("Skipped " + character.id + ": " + error.message);
   }
 }
 
 console.log(JSON.stringify({ totalRecords: files.length, downloaded, failed: failures.length, failures }, null, 2));
-
-// Retry archival after correcting the URL matcher.
