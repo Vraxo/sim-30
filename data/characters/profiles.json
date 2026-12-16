@@ -180,6 +180,41 @@
       }
     },
     {
+      "character_id": "charlie-brown",
+      "scores": {
+        "Extraversion": 4,
+        "Assertiveness": 4,
+        "Leadership": 4,
+        "Competition": 5,
+        "Antagonism": 5,
+        "Bluntness": 4,
+        "Playfulness": 4,
+        "Honesty": 2,
+        "Trust": 2,
+        "Arrogance": 5,
+        "Emotion": 2,
+        "Neuroticism": 2,
+        "Impulsiveness": 4,
+        "Adventure": 4,
+        "Resentment": 5,
+        "Entitlement": 5,
+        "Determination": 2,
+        "Discipline": 3,
+        "Freedom": 3,
+        "Self-reliance": 4,
+        "Self-Efficacy": 5,
+        "Sensitivity": 2,
+        "Self-transcendence": 2,
+        "Optimism": 2,
+        "Intuition": 3,
+        "Perceiving": 3,
+        "Creativity": 3,
+        "Openness": 2,
+        "Self-awareness": 3,
+        "Bias": 3
+      }
+    },
+    {
       "character_id": "data-tng",
       "scores": {
         "Extraversion": 4,
