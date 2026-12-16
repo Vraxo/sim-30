@@ -359,11 +359,7 @@ import { CATEGORY_ORDER } from "../assessment/copy.js";
           const score = profileScore(character, question.id);
           const provenance = character.sim30_profile?.score_provenance?.[question.id];
           const rationale = provenance?.rationale || "No rationale recorded.";
-          const evidence = (provenance?.evidence || [])
-            .map((item) => [item.locator, item.note].filter(Boolean).join(": "))
-            .filter(Boolean)
-            .join(" · ");
-          const tooltip = [rationale, evidence].filter(Boolean).join("\n\n");
+          const tooltip = rationale;
           const accessibleDescription = spectrumName(question) + ": " + score + " out of 5. " + rationale;
           return `
             <button class="atlas-profile-bar-item" type="button"
