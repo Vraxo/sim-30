@@ -5,10 +5,10 @@
     en: {
       assessmentNav: "Assessment", atlasNav: "Character Atlas",
       atlasEyebrow: "THE SIM-30 CHARACTER INDEX", atlasTitle: "Character Atlas",
-      atlasSubtitle: "Explore the fictional characters who best embody each level of the 30 SIM-30 spectrums.",
-      characters: "Characters", curatedEntries: "Curated entries", coveredLevels: "Covered levels",
-      of150: "Out of 150 level cells", overallCoverage: "Overall coverage",
-      coverageNote: "Only evidence-backed levels count.", directoryEyebrow: "THE DATABASE",
+      atlasSubtitle: "Browse complete 30-score profiles for every character across the Social, Internal, and Mind dimensions.",
+      characters: "Characters", curatedEntries: "Complete profiles", coveredLevels: "Complete profiles",
+      of150: "With all 30 scores", overallCoverage: "Profile completeness",
+      coverageNote: "Every character has one score for each of the 30 dimensions.", directoryEyebrow: "THE DATABASE",
       directoryTitle: "Find a character", searchLabel: "Search characters",
       searchPlaceholder: "Search a character, work, or trait…", mediumLabel: "Medium",
       spectrumLabel: "Spectrum", levelLabel: "Level", allMedia: "All media",
@@ -16,11 +16,11 @@
       loading: "Loading the character database…", noCharacters: "No characters match these filters.",
       exploreEyebrow: "EXPLORE THE FRAMEWORK", exploreTitle: "Browse the spectrums",
       social: "Social", internal: "Internal", mind: "Mind",
-      coverageCount: "{count} / 5 levels", levelCovered: "Representative selected",
-      levelOpen: "Not covered yet", mediumTelevision: "Television", mediumFilm: "Film",
+      coverageCount: "{count} characters", levelCovered: "Characters at this score",
+      levelOpen: "No characters at this score", mediumTelevision: "Television", mediumFilm: "Film",
       mediumBook: "Books", mediumComics: "Comics", mediumAnime: "Anime / manga",
       mediumGame: "Video games", mediumTheatre: "Theatre", mediumOther: "Other",
-      work: "Source material", medium: "Medium", representedLevels: "Represented levels",
+      work: "Source material", medium: "Medium", representedLevels: "Full SIM-30 profile",
       viewEvidence: "View character details", closeDetails: "Close details",
       confidenceHigh: "High confidence", confidenceMedium: "Medium confidence",
       confidenceLow: "Low confidence", whySelected: "Why this character?",
@@ -29,7 +29,7 @@
       notOfficial: "Crowd-sourced descriptive rating · not a SIM-30 score",
       notAssessed: "No representative has been selected for this level yet.",
       sourceCharacter: "Character ratings ↗", openSource: "Dataset & methodology ↗", noEvidence: "No quantitative evidence recorded.",
-      disclaimer: "Character placements are curated interpretations supported by cited evidence, not official or clinical personality assessments. Unfilled levels remain unassessed.",
+      disclaimer: "SIM-30 character profiles are curated interpretations of established portrayals, not official or clinical personality assessments.",
       characterCount: "{count} characters", spectrumCount: "{count} spectrums",
       assignment: "Level {level} · {label}", profileFor: "Character profile",
       error: "The character database could not be loaded. Please reload the page.",
@@ -42,10 +42,10 @@
     fa: {
       assessmentNav: "ارزیابی", atlasNav: "اطلس شخصیت‌ها",
       atlasEyebrow: "نمایهٔ شخصیت‌های SIM-30", atlasTitle: "اطلس شخصیت‌ها",
-      atlasSubtitle: "شخصیت‌های داستانی را که هر یک از سطوح ۳۰ طیف SIM-30 را به بهترین شکل نشان می‌دهند کشف کنید.",
-      characters: "شخصیت‌ها", curatedEntries: "مدخل‌های گزینش‌شده", coveredLevels: "سطوح پوشش‌داده‌شده",
-      of150: "از ۱۵۰ سطح", overallCoverage: "پوشش کلی",
-      coverageNote: "فقط سطوح دارای شواهد محاسبه می‌شوند.", directoryEyebrow: "پایگاه داده",
+      atlasSubtitle: "پروفایل کامل ۳۰ امتیازی شخصیت‌ها را در سه بُعد اجتماعی، درونی و ذهنی مرور کنید.",
+      characters: "شخصیت‌ها", curatedEntries: "پروفایل‌های کامل", coveredLevels: "پروفایل‌های کامل",
+      of150: "با هر ۳۰ امتیاز", overallCoverage: "کامل بودن پروفایل‌ها",
+      coverageNote: "هر شخصیت برای هر ۳۰ بُعد یک امتیاز دارد.", directoryEyebrow: "پایگاه داده",
       directoryTitle: "یافتن شخصیت", searchLabel: "جست‌وجوی شخصیت‌ها",
       searchPlaceholder: "نام شخصیت، اثر یا ویژگی را جست‌وجو کنید…", mediumLabel: "رسانه",
       spectrumLabel: "طیف", levelLabel: "سطح", allMedia: "همهٔ رسانه‌ها",
@@ -53,11 +53,11 @@
       loading: "در حال بارگذاری پایگاه شخصیت‌ها…", noCharacters: "شخصیتی با این فیلترها پیدا نشد.",
       exploreEyebrow: "کاوش در چارچوب", exploreTitle: "مرور طیف‌ها",
       social: "اجتماعی", internal: "درونی", mind: "ذهن",
-      coverageCount: "{count} / ۵ سطح", levelCovered: "شخصیت نماینده انتخاب شده",
-      levelOpen: "هنوز پوشش داده نشده", mediumTelevision: "تلویزیون", mediumFilm: "سینما",
+      coverageCount: "{count} شخصیت", levelCovered: "شخصیت‌ها در این امتیاز",
+      levelOpen: "شخصیتی با این امتیاز نیست", mediumTelevision: "تلویزیون", mediumFilm: "سینما",
       mediumBook: "کتاب", mediumComics: "کمیک", mediumAnime: "انیمه / مانگا",
       mediumGame: "بازی ویدئویی", mediumTheatre: "تئاتر", mediumOther: "سایر",
-      work: "اثر", medium: "رسانه", representedLevels: "سطوح نمایندگی‌شده",
+      work: "اثر", medium: "رسانه", representedLevels: "پروفایل کامل SIM-30",
       viewEvidence: "مشاهدهٔ جزئیات شخصیت", closeDetails: "بستن جزئیات",
       confidenceHigh: "اطمینان بالا", confidenceMedium: "اطمینان متوسط",
       confidenceLow: "اطمینان پایین", whySelected: "دلیل انتخاب شخصیت",
@@ -66,7 +66,7 @@
       notOfficial: "امتیاز توصیفی جمع‌سپاری‌شده · نه امتیاز SIM-30",
       notAssessed: "هنوز شخصیتی برای این سطح انتخاب نشده است.",
       sourceCharacter: "امتیازهای شخصیت ↗", openSource: "مجموعه‌داده و روش‌شناسی ↗", noEvidence: "شواهد کمّی ثبت نشده است.",
-      disclaimer: "جایگاه شخصیت‌ها تفسیرهای گزینش‌شده بر پایهٔ شواهد ارجاع‌شده هستند، نه ارزیابی رسمی یا بالینی شخصیت. سطوح خالی همچنان ارزیابی‌نشده‌اند.",
+      disclaimer: "پروفایل‌های SIM-30 تفسیرهای گزینش‌شده از شخصیت‌پردازی داستانی هستند، نه ارزیابی رسمی یا بالینی شخصیت.",
       characterCount: "{count} شخصیت", spectrumCount: "{count} طیف",
       assignment: "سطح {level} · {label}", profileFor: "پروفایل شخصیت",
       error: "بارگذاری پایگاه شخصیت‌ها ناموفق بود. لطفاً صفحه را دوباره بارگذاری کنید.",
@@ -92,7 +92,7 @@
   const state = {
     language: document.documentElement.lang === "fa" ? "fa" : "en",
     characters: [],
-    sources: {},
+    profileModel: null,
     selectedCategory: "Social",
     selectedSpectrum: "Extraversion",
     selectedCharacter: null,
@@ -116,10 +116,6 @@
   const escapeHtml = (value) => String(value ?? "").replace(/[&<>"']/g, (character) => ({
     "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"
   })[character]);
-  const validAssignments = (character) => (character.assignments || []).filter((assignment) =>
-    Number.isInteger(assignment.level) && assignment.level >= 1 && assignment.level <= 5 &&
-    assignment.confidence !== "low"
-  );
   const allQuestions = () => typeof QUESTIONS !== "undefined" ? QUESTIONS : [];
   const questionFor = (id) => allQuestions().find((question) => question.id === id);
   const categoryName = (category) => t(category.toLowerCase());
@@ -127,6 +123,10 @@
     ? question.fa.options[String(level)]
     : question.en.options[String(level)];
   const spectrumName = (question) => state.language === "fa" ? question.fa.id : question.id;
+  const profileScore = (character, dimensionId) => character.sim30_profile?.scores?.[dimensionId];
+  const profileComplete = (character) => allQuestions().length === 30 &&
+    allQuestions().every((question) => Number.isInteger(profileScore(character, question.id)) &&
+      profileScore(character, question.id) >= 1 && profileScore(character, question.id) <= 5);
   const formatMedia = (character) => {
     const format = String(character.format || "").toLowerCase();
     const media = [];
@@ -140,19 +140,6 @@
     return media.length ? media : ["other"];
   };
   const mediaLabel = (media) => t((MEDIA.find(([key]) => key === media) || ["other", "mediumOther"])[1]);
-  const confidenceLabel = (confidence) => t(`confidence${confidence.charAt(0).toUpperCase()}${confidence.slice(1)}`);
-  const evidenceBackedCells = () => {
-    const cells = new Set();
-    for (const character of state.characters) {
-      for (const assignment of validAssignments(character)) {
-        cells.add(`${assignment.spectrum}:${assignment.level}`);
-      }
-    }
-    return cells;
-  };
-  const getAssignments = () => state.characters.flatMap((character) =>
-    validAssignments(character).map((assignment) => ({ character, assignment }))
-  );
 
   function applyCopy() {
     document.querySelectorAll("[data-atlas-copy]").forEach((node) => {
@@ -167,13 +154,16 @@
   }
 
   function renderOverview() {
-    const covered = evidenceBackedCells().size;
-    $("atlasCharacterCount").textContent = String(state.characters.length);
-    $("atlasCoveredCount").textContent = `${covered} / 150`;
-    $("atlasProgressLabel").textContent = `${(covered / 150 * 100).toFixed(1)}%`;
-    $("atlasProgressFill").style.width = `${covered / 150 * 100}%`;
-    $("atlasProgressTrack").setAttribute("aria-valuenow", String(covered));
-    $("atlasProgressTrack").setAttribute("aria-valuetext", `${covered} of 150 levels`);
+    const complete = state.characters.filter(profileComplete).length;
+    const total = state.characters.length;
+    const percentage = total ? (complete / total) * 100 : 0;
+    $("atlasCharacterCount").textContent = String(total);
+    $("atlasCoveredCount").textContent = `${complete} / ${total}`;
+    $("atlasProgressLabel").textContent = `${percentage.toFixed(1)}%`;
+    $("atlasProgressFill").style.width = `${percentage}%`;
+    $("atlasProgressTrack").setAttribute("aria-valuemax", String(total));
+    $("atlasProgressTrack").setAttribute("aria-valuenow", String(complete));
+    $("atlasProgressTrack").setAttribute("aria-valuetext", `${complete} of ${total} complete profiles`);
     for (const category of ["Social", "Internal", "Mind"]) {
       const count = allQuestions().filter((question) => question.category === category).length;
       const target = category.toLowerCase() + "SpectrumCount";
@@ -222,15 +212,30 @@
   }
 
   function matchesFilters(character) {
-    const assignments = validAssignments(character);
     const searchText = [
-      character.name, character.name_fa, character.work, character.format, character.portrayed_by, ...(character.source_materials || []).map((item) => item.title),
-      ...assignments.flatMap(({ spectrum, label, rationale }) => [spectrum, label, rationale])
+      character.name,
+      character.name_fa,
+      character.work,
+      character.format,
+      character.portrayed_by,
+      ...(character.source_materials || []).map((item) => item.title),
+      ...allQuestions().flatMap((question) => [
+        question.id,
+        spectrumName(question),
+        levelLabel(question, profileScore(character, question.id))
+      ])
     ].join(" ").toLocaleLowerCase();
+
     if (state.filters.query && !searchText.includes(state.filters.query.toLocaleLowerCase())) return false;
     if (state.filters.medium !== "all" && !formatMedia(character).includes(state.filters.medium)) return false;
-    if (state.filters.spectrum !== "all" && !assignments.some((item) => item.spectrum === state.filters.spectrum)) return false;
-    if (state.filters.level !== "all" && !assignments.some((item) => item.level === Number(state.filters.level))) return false;
+    if (state.filters.spectrum !== "all" &&
+        profileScore(character, state.filters.spectrum) !== Number(state.filters.level)) {
+      if (state.filters.level !== "all") return false;
+    }
+    if (state.filters.spectrum !== "all" && state.filters.level === "all" &&
+        !Number.isInteger(profileScore(character, state.filters.spectrum))) return false;
+    if (state.filters.spectrum === "all" && state.filters.level !== "all" &&
+        !allQuestions().some((question) => profileScore(character, question.id) === Number(state.filters.level))) return false;
     return true;
   }
 
@@ -276,40 +281,31 @@
       return;
     }
 
-    const assignments = validAssignments(character);
     const media = formatMedia(character).map(mediaLabel).join(" · ");
-    const assignmentMarkup = assignments.length ? assignments.map((assignment) => {
-      const question = questionFor(assignment.spectrum);
-      const label = question ? levelLabel(question, assignment.level) : assignment.label;
-      const evidence = assignment.evidence || [];
+    const profileMarkup = ["Social", "Internal", "Mind"].map((category) => {
+      const rows = allQuestions()
+        .filter((question) => question.category === category)
+        .map((question) => {
+          const score = profileScore(character, question.id);
+          const label = levelLabel(question, score);
+          return `
+            <div class="atlas-profile-score">
+              <strong class="atlas-profile-dimension${state.language === "fa" ? " is-persian" : ""}">${escapeHtml(spectrumName(question))}</strong>
+              <span class="atlas-profile-score-mark l${score}">${score}</span>
+              <span class="atlas-profile-score-label${state.language === "fa" ? " is-persian" : ""}">${escapeHtml(label)}</span>
+            </div>`;
+        }).join("");
       return `
-        <article class="atlas-assignment">
-          <div class="atlas-assignment-heading">
-            <span class="atlas-level-mark l${assignment.level}">${assignment.level}</span>
-            <div><strong>${escapeHtml(question ? spectrumName(question) : assignment.spectrum)}</strong><span>${escapeHtml(label)}</span></div>
-            <span class="atlas-confidence confidence-${escapeHtml(assignment.confidence)}">${escapeHtml(confidenceLabel(assignment.confidence))}</span>
-          </div>
-          <p class="atlas-rationale">${escapeHtml(assignment.rationale || "")}</p>
-          ${evidence.length ? `
-            <div class="atlas-evidence-list">
-              ${evidence.map((item) => `
-                <div class="atlas-evidence-item">
-                  <strong>${escapeHtml(item.descriptor)}</strong>
-                  <span>${escapeHtml(t("mean"))}: ${Number(item.mean).toFixed(1)} / 100</span>
-                  <span>${escapeHtml(t("respondents"))}: ${Number(item.respondents).toLocaleString()}</span>
-                  ${Number.isInteger(item.rank) ? `<span>${escapeHtml(t("rank"))}: #${item.rank} / ${Number(item.ranked_characters || 0).toLocaleString()}</span>` : ""}
-                </div>`).join("")}
-            </div>` : `<p class="atlas-muted-note">${escapeHtml(t("noEvidence"))}</p>`}
-          <p class="atlas-evidence-note">${escapeHtml(t("notOfficial"))}</p>
-        </article>`;
-    }).join("") : `<p class="atlas-empty-state">${escapeHtml(t("notAssessed"))}</p>`;
+        <section class="atlas-profile-category">
+          <h4>${escapeHtml(categoryName(category))}</h4>
+          <div class="atlas-profile-grid">${rows}</div>
+        </section>`;
+    }).join("");
 
     const sourceLinks = [
       ...(character.source_page ? [{ url: character.source_page, label: t("sourceCharacter") }] : []),
-      ...[...new Set(assignments.map((assignment) => {
-        const source = state.sources[assignment.evidence?.[0]?.source_id];
-        return source?.methodology_url || source?.dataset_url || source?.url || "";
-      }).filter(Boolean))].map((url) => ({ url, label: t("openSource") }))
+      ...(state.profileModel?.source_context?.dataset_url ? [{ url: state.profileModel.source_context.dataset_url, label: t("openSource") }] : []),
+      ...(state.profileModel?.source_context?.methodology_url ? [{ url: state.profileModel.source_context.methodology_url, label: t("openSource") }] : [])
     ];
 
     target.hidden = false;
@@ -334,8 +330,8 @@
       <div class="atlas-character-meta"><span>${escapeHtml(t("work"))}: ${escapeHtml(character.work)}</span><span>${escapeHtml(t("medium"))}: ${escapeHtml(media)}</span>${character.portrayed_by ? `<span>Portrayed by: ${escapeHtml(character.portrayed_by)}</span>` : ""}</div>
       ${sourceMaterialsMarkup ? `<section class="atlas-source-materials"><h4>${escapeHtml(t("sourceMaterials"))}</h4><ul>${sourceMaterialsMarkup}</ul></section>` : ""}
       ${appearances.length ? `<section class="atlas-source-materials"><h4>${escapeHtml(t("appearances"))}</h4><ul>${appearances.map((item) => `<li><strong>${escapeHtml(item.title || "")}</strong><span>${escapeHtml(item.type || "")}</span>${item.year ? `<span>${escapeHtml(t("year"))}: ${escapeHtml(item.year)}</span>` : ""}</li>`).join("")}</ul></section>` : ""}
-      <div class="atlas-detail-subheading"><h4>${escapeHtml(t("representedLevels"))}</h4></div>
-      <div class="atlas-assignment-list">${assignmentMarkup}</div>
+      <div class="atlas-detail-subheading atlas-profile-heading"><h4>${escapeHtml(t("representedLevels"))}</h4><span>30 / 30</span></div>
+      <div class="atlas-profile-categories">${profileMarkup}</div>
       ${sourceLinks.length ? `<div class="atlas-source-links">${sourceLinks.map((source) => `<a href="${escapeHtml(source.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(source.label)}</a>`).join("")}</div>` : ""}
     `;
     bindImageFallbacks(target);
@@ -350,15 +346,17 @@
     const questions = allQuestions().filter((question) => question.category === state.selectedCategory);
     const grid = $("atlasSpectrumGrid");
     grid.innerHTML = questions.map((question) => {
-      const assignments = getAssignments().filter((item) => item.assignment.spectrum === question.id);
-      const covered = new Set(assignments.map((item) => item.assignment.level)).size;
+      const counts = [1, 2, 3, 4, 5].map((level) =>
+        state.characters.filter((character) => profileScore(character, question.id) === level).length
+      );
       const selected = question.id === state.selectedSpectrum;
-      const labels = [1, 2, 3, 4, 5].map((level) =>
-        `<span class="atlas-mini-level l${level}" title="${escapeHtml(levelLabel(question, level))}">${level}</span>`
-      ).join("");
+      const labels = counts.map((count, index) => {
+        const level = index + 1;
+        return `<span class="atlas-mini-level l${level}" title="${escapeHtml(levelLabel(question, level))}: ${count}">${count}</span>`;
+      }).join("");
       return `
         <button class="atlas-spectrum-card${selected ? " is-selected" : ""}" type="button" data-spectrum-id="${escapeHtml(question.id)}" aria-pressed="${selected}">
-          <span class="atlas-spectrum-card-top"><strong>${escapeHtml(spectrumName(question))}</strong><small>${escapeHtml(t("coverageCount", { count: covered }))}</small></span>
+          <span class="atlas-spectrum-card-top"><strong>${escapeHtml(spectrumName(question))}</strong><small>${escapeHtml(t("characterCount", { count: state.characters.length }))}</small></span>
           <span class="atlas-mini-levels">${labels}</span>
         </button>`;
     }).join("");
@@ -368,43 +366,31 @@
     const question = questionFor(state.selectedSpectrum) || allQuestions()[0];
     if (!question) return;
     state.selectedSpectrum = question.id;
-    const allAssignments = getAssignments();
-    const assignedLevels = new Map();
-    for (const item of allAssignments) {
-      if (item.assignment.spectrum === question.id && !assignedLevels.has(item.assignment.level)) {
-        assignedLevels.set(item.assignment.level, item);
-      }
-    }
 
     const levels = [1, 2, 3, 4, 5].map((level) => {
-      const item = assignedLevels.get(level);
-      const label = levelLabel(question, level);
-      if (!item) {
-        return `
-          <article class="atlas-level-card is-uncovered">
-            <span class="atlas-level-mark l${level}">${level}</span>
-            <div class="atlas-level-name"><strong>${escapeHtml(label)}</strong><span>${escapeHtml(t("levelOpen"))}</span></div>
-            <span class="atlas-uncovered-mark" aria-hidden="true">—</span>
-          </article>`;
-      }
-      const character = item.character;
-      const assignment = item.assignment;
-      const bestEvidence = assignment.evidence?.[0];
+      const members = state.characters
+        .filter((character) => profileScore(character, question.id) === level)
+        .sort((a, b) => characterName(a).localeCompare(characterName(b)));
+      const memberMarkup = members.map((character) => `
+        <button class="atlas-level-character" type="button" data-character-id="${escapeHtml(character.id)}">
+          <strong${state.language === "fa" ? ' lang="fa" dir="rtl"' : ""}>${escapeHtml(characterName(character))}</strong>
+          <span>${escapeHtml(character.work)}</span>
+        </button>`).join("");
       return `
-        <article class="atlas-level-card">
+        <article class="atlas-level-card atlas-score-level${members.length ? "" : " is-uncovered"}">
           <span class="atlas-level-mark l${level}">${level}</span>
-          <div class="atlas-level-name"><strong>${escapeHtml(label)}</strong><span>${escapeHtml(t("levelCovered"))}</span></div>
-          <button class="atlas-level-character" type="button" data-character-id="${escapeHtml(character.id)}"><strong${state.language === "fa" ? ' lang="fa" dir="rtl"' : ""}>${escapeHtml(characterName(character))}</strong><span>${escapeHtml(character.work)}</span></button>
-          <span class="atlas-confidence confidence-${escapeHtml(assignment.confidence)}">${escapeHtml(confidenceLabel(assignment.confidence))}</span>
-          ${bestEvidence ? `<small class="atlas-level-evidence">${escapeHtml(bestEvidence.descriptor)} · ${Number(bestEvidence.mean).toFixed(1)} / 100 · ${escapeHtml(t("sample", { count: Number(bestEvidence.respondents).toLocaleString() }))}</small>` : ""}
+          <div class="atlas-level-name">
+            <strong>${escapeHtml(levelLabel(question, level))}</strong>
+            <span>${escapeHtml(t("characterCount", { count: members.length }))}</span>
+          </div>
+          <div class="atlas-spectrum-members">${memberMarkup || '<span class="atlas-uncovered-mark">—</span>'}</div>
         </article>`;
     }).join("");
 
-    const covered = assignedLevels.size;
     $("atlasSpectrumDetail").innerHTML = `
       <div class="atlas-spectrum-detail-heading">
         <div><p class="eyebrow">${escapeHtml(categoryName(question.category))}</p><h3>${escapeHtml(spectrumName(question))}</h3></div>
-        <span class="atlas-spectrum-coverage">${escapeHtml(t("coverageCount", { count: covered }))}</span>
+        <span class="atlas-spectrum-coverage">${escapeHtml(t("characterCount", { count: state.characters.length }))}</span>
       </div>
       <div class="atlas-level-list">${levels}</div>
     `;
@@ -431,27 +417,37 @@
 
   async function loadDatabase() {
     try {
-      const paths = [
-        "data/characters/index.json",
-        "data/characters/sources.json",
-        "data/characters/assignments/social.json",
-        "data/characters/assignments/internal.json",
-        "data/characters/assignments/mind.json"
-      ];
-      const responses = await Promise.all(paths.map((path) =>
-        fetch(new URL(path, document.baseURI), { cache: "no-cache" })
-      ));
-      const failedResponse = responses.find((response) => !response.ok);
-      if (failedResponse) throw new Error(`Character database request failed: ${failedResponse.status} (${failedResponse.url})`);
-      const [characterIndex, sourceDatabase, ...assignmentDatabases] = await Promise.all(
-        responses.map((response) => response.json())
-      );
+      const indexResponse = await fetch(new URL("data/characters/index.json", document.baseURI), { cache: "no-cache" });
+      if (!indexResponse.ok) throw new Error(`Character index request failed: ${indexResponse.status}`);
+      const characterIndex = await indexResponse.json();
       if (!Array.isArray(characterIndex?.characters) ||
-          !Array.isArray(sourceDatabase?.sources) ||
-          assignmentDatabases.length !== 3 ||
-          assignmentDatabases.some((database) => !Array.isArray(database?.assignments))) {
-        throw new Error("Character database has an unexpected structure.");
+          typeof characterIndex.profile_file !== "string" ||
+          typeof characterIndex.profile_model_file !== "string") {
+        throw new Error("Character index does not define the complete-profile data files.");
       }
+
+      const [profileResponse, modelResponse] = await Promise.all([
+        fetch(new URL(characterIndex.profile_file, document.baseURI), { cache: "no-cache" }),
+        fetch(new URL(characterIndex.profile_model_file, document.baseURI), { cache: "no-cache" })
+      ]);
+      if (!profileResponse.ok) throw new Error(`Profile database request failed: ${profileResponse.status}`);
+      if (!modelResponse.ok) throw new Error(`Profile model request failed: ${modelResponse.status}`);
+
+      const [profileDatabase, profileModel] = await Promise.all([
+        profileResponse.json(),
+        modelResponse.json()
+      ]);
+      const modelDimensions = profileModel?.dimensions?.map((dimension) => dimension.id) || [];
+      const questionDimensions = allQuestions().map((question) => question.id);
+      if (profileDatabase?.schema_version !== 1 ||
+          profileModel?.version !== 1 ||
+          !Array.isArray(profileDatabase?.profiles) ||
+          modelDimensions.length !== 30 ||
+          modelDimensions.join("|") !== questionDimensions.join("|") ||
+          profileDatabase.dimension_order?.join("|") !== questionDimensions.join("|")) {
+        throw new Error("Profile database and SIM-30 question catalogue do not match.");
+      }
+
       const characterResponses = await Promise.all(characterIndex.characters.map((entry) =>
         fetch(new URL(entry.path, document.baseURI), { cache: "no-cache" })
       ));
@@ -459,6 +455,7 @@
       if (failedCharacter) throw new Error(`Character record request failed: ${failedCharacter.status} (${failedCharacter.url})`);
       const characterRecords = await Promise.all(characterResponses.map((response) => response.json()));
       const charactersById = new Map();
+
       for (let index = 0; index < characterIndex.characters.length; index += 1) {
         const entry = characterIndex.characters[index];
         const character = characterRecords[index]?.character;
@@ -468,20 +465,31 @@
         }
         charactersById.set(entry.id, character);
       }
-      for (const database of assignmentDatabases) {
-        for (const entry of database.assignments) {
-          const character = charactersById.get(entry.character_id);
-          if (!character) throw new Error(`Assignment references unknown character: ${entry.character_id}`);
-          if (!entry.assignment || typeof entry.assignment.spectrum !== "string") {
-            throw new Error(`Invalid assignment for character: ${entry.character_id}`);
-          }
-          character.assignments ||= [];
-          character.assignments.push(entry.assignment);
+
+      const profilesById = new Map();
+      for (const profile of profileDatabase.profiles) {
+        if (!profile?.character_id || profilesById.has(profile.character_id)) {
+          throw new Error("Profile database contains a duplicate or invalid character ID.");
         }
+        const scores = profile.scores;
+        if (!scores || Object.keys(scores).length !== 30 ||
+            questionDimensions.some((dimension) => !Number.isInteger(scores[dimension]) || scores[dimension] < 1 || scores[dimension] > 5)) {
+          throw new Error(`Invalid or incomplete 30-score profile: ${profile.character_id}`);
+        }
+        profilesById.set(profile.character_id, scores);
       }
 
+      if (profilesById.size !== charactersById.size) {
+        throw new Error("Profile count does not match the character count.");
+      }
+      for (const [id, character] of charactersById) {
+        const scores = profilesById.get(id);
+        if (!scores) throw new Error(`Missing full SIM-30 profile for character: ${id}`);
+        character.sim30_profile = { scores };
+      }
+
+      state.profileModel = profileModel;
       state.characters = [...charactersById.values()];
-      state.sources = Object.fromEntries(sourceDatabase.sources.map((source) => [source.id, source]));
       render();
     } catch (error) {
       console.error("SIM-30 Character Atlas:", error);
