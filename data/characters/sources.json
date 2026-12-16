@@ -9,6 +9,27 @@
       "methodology_url": "https://openpsychometrics.org/tests/characters/documentation/",
       "license": "CC BY-NC-SA 4.0",
       "limitations": "Crowd-sourced descriptive ratings, not a canonical or clinical assessment. Each descriptor has its own respondent count; ratings are evidence for curation, not SIM-30 scores."
+    },
+    {
+      "id": "batman-begins-screenplay",
+      "title": "Batman Begins — screenplay by Christopher Nolan and David S. Goyer",
+      "url": "https://www.scrite.io/wp-content/uploads/2024/07/Batman-Begins-Script.pdf",
+      "license": "Third-party screenplay copy; research reference only.",
+      "limitations": "Script draft may differ from released film; page locators refer to this copy."
+    },
+    {
+      "id": "the-dark-knight-screenplay",
+      "title": "The Dark Knight — screenplay by Jonathan Nolan and Christopher Nolan",
+      "url": "https://www.nolanfans.com/library/pdf/thedarkknight-screenplay.pdf",
+      "license": "Third-party screenplay copy; research reference only.",
+      "limitations": "Script draft may differ from released film; page locators refer to this copy."
+    },
+    {
+      "id": "the-dark-knight-rises-screenplay",
+      "title": "The Dark Knight Rises — screenplay by Jonathan Nolan and Christopher Nolan",
+      "url": "https://thescriptsavant.com/movies/The_Dark_Knight_Rises.pdf",
+      "license": "Third-party screenplay copy; research reference only.",
+      "limitations": "Script draft may differ from released film; page locators refer to this copy."
     }
   ]
 }
