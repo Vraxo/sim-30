@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "character": {
+    "id": "nick-fury-mcu",
+    "name": "Nick Fury",
+    "name_fa": "نیک فیوری",
+    "work": "Marvel Cinematic Universe",
+    "format": "superhero film and television franchise character",
+    "portrayed_by": "Samuel L. Jackson",
+    "source_page": "https://www.openpsychometrics.org/tests/characters/stats/MCU/7/",
+    "source_materials": [
+      {
+        "title": "Marvel Comics",
+        "type": "comic_book_universe",
+        "creator": "Stan Lee and Jack Kirby",
+        "year": 1963,
+        "role": "origin"
+      },
+      {
+        "title": "Marvel Cinematic Universe",
+        "type": "film_and_television_franchise",
+        "creator": "Marvel Studios",
+        "year": 2008,
+        "role": "adaptation"
+      }
+    ],
+    "image": "https://hips.hearstapps.com/digitalspyuk.cdnds.net/17/33/1502794376-samuel-l-jackson-nick-fury-side-eye.jpg?crop=0.680xw%3A1.00xh%3B0.231xw%2C0&resize=1200%3A%2A",
+    "image_credit": {
+      "type": "third-party-web-image",
+      "creator": "Digital Spy / Hearst",
+      "source": "https://www.digitalspy.com/movies/a26593301/avengers-endgame-actors-samuel-l-jackson-hints-nick-fury/",
+      "license": "To be reviewed by the project maintainer.",
+      "notes": "Photograph of Samuel L. Jackson as Nick Fury. Externally hosted; the project does not claim ownership or reuse permission."
+    }
+  }
+}

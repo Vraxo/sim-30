@@ -2221,6 +2221,276 @@
           }
         ]
       }
+    },
+    {
+      "character_id": "kenneth-parcell",
+      "assignment": {
+        "spectrum": "Trust",
+        "level": 1,
+        "label": "Credulous",
+        "confidence": "high",
+        "rationale": "Kenneth's profile is an unusually strong match for credulity: gullible is rated 93.3 (135 respondents), believing 96.7 (29), and naive 91.8 (97). The convergence is stronger than simple friendliness or optimism and supports the Level 1 extreme. This remains a curator mapping from crowd-sourced descriptors, not an official SIM-30 score.",
+        "evidence": [
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "gullible (not cynical)",
+            "mean": 93.3,
+            "scale": "1–100",
+            "rank": 5,
+            "ranked_characters": 2125,
+            "standard_deviation": 12,
+            "respondents": 135
+          },
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "believing (not questioning)",
+            "mean": 96.7,
+            "scale": "1–100",
+            "rank": 1,
+            "ranked_characters": 2125,
+            "standard_deviation": 6,
+            "respondents": 29
+          },
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "naive (not paranoid)",
+            "mean": 91.8,
+            "scale": "1–100",
+            "rank": 2,
+            "ranked_characters": 2125,
+            "standard_deviation": 17.9,
+            "respondents": 97
+          }
+        ]
+      }
+    },
+    {
+      "character_id": "ned-flanders",
+      "assignment": {
+        "spectrum": "Trust",
+        "level": 2,
+        "label": "Trusting",
+        "confidence": "high",
+        "rationale": "Ned strongly leans toward trusting: the direct trusting descriptor is 86.5 (466 respondents), with gullible at 86.4 (43). He is more credulous than discerning, but the gullibility evidence is less extreme and less extensively sampled than Kenneth's; Ned therefore represents a clear trusting lean without taking the most extreme Credulous cell. These are curator interpretations, not official SIM-30 scores.",
+        "evidence": [
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "trusting (not suspicious)",
+            "mean": 86.5,
+            "scale": "1–100",
+            "rank": 30,
+            "ranked_characters": 2125,
+            "standard_deviation": 22.7,
+            "respondents": 466
+          },
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "gullible (not cynical)",
+            "mean": 86.4,
+            "scale": "1–100",
+            "rank": 29,
+            "ranked_characters": 2125,
+            "standard_deviation": 18.3,
+            "respondents": 43
+          },
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "believing (not questioning)",
+            "mean": 93.1,
+            "scale": "1–100",
+            "rank": 2,
+            "ranked_characters": 2125,
+            "standard_deviation": 20,
+            "respondents": 21
+          }
+        ]
+      }
+    },
+    {
+      "character_id": "data-tng",
+      "assignment": {
+        "spectrum": "Trust",
+        "level": 3,
+        "label": "Discerning",
+        "confidence": "medium",
+        "rationale": "Data is a deliberate midpoint representative: trusting is 75.8 (28 respondents), while gullible is more moderate at 63.2 (33). Those ratings sit alongside very high reasonable (97.5; 24), analytical (97.1; 12), and perceptive (88.6; 108) scores. The combination suggests considered, evidence-led trust rather than credulity or reflexive suspicion. The direct trust samples are small, so this is a medium-confidence curator mapping.",
+        "evidence": [
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "trusting (not suspicious)",
+            "mean": 75.8,
+            "scale": "1–100",
+            "rank": 167,
+            "ranked_characters": 2125,
+            "standard_deviation": 28.9,
+            "respondents": 28
+          },
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "gullible (not cynical)",
+            "mean": 63.2,
+            "scale": "1–100",
+            "rank": 383,
+            "ranked_characters": 2125,
+            "standard_deviation": 32.6,
+            "respondents": 33
+          },
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "reasonable (not deranged)",
+            "mean": 97.5,
+            "scale": "1–100",
+            "rank": 1,
+            "ranked_characters": 2125,
+            "standard_deviation": 6.3,
+            "respondents": 24
+          },
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "analytical (not intuitive)",
+            "mean": 97.1,
+            "scale": "1–100",
+            "rank": 1,
+            "ranked_characters": 2125,
+            "standard_deviation": 6,
+            "respondents": 12
+          },
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "perceptive (not unobservant)",
+            "mean": 88.6,
+            "scale": "1–100",
+            "rank": 212,
+            "ranked_characters": 2125,
+            "standard_deviation": 18.2,
+            "respondents": 108
+          },
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "cautious (not impulsive)",
+            "mean": 84.7,
+            "scale": "1–100",
+            "rank": 55,
+            "ranked_characters": 2125,
+            "standard_deviation": 19.1,
+            "respondents": 41
+          }
+        ]
+      }
+    },
+    {
+      "character_id": "gregory-house",
+      "assignment": {
+        "spectrum": "Trust",
+        "level": 4,
+        "label": "Skeptical",
+        "confidence": "high",
+        "rationale": "House is an especially clear skeptic: questioning is 96.8 (23 respondents), cynical 95.7 (37), and skeptical 94.0 (70). Suspicious is also elevated (85.0; 76), but the strongest evidence is his habit of challenging explanations, testing claims, and demanding proof. The curation distinguishes critical skepticism from the more generalized interpersonal suspicion at Level 5.",
+        "evidence": [
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "skeptical (not spiritual)",
+            "mean": 94,
+            "scale": "1–100",
+            "rank": 5,
+            "ranked_characters": 2125,
+            "standard_deviation": 11.6,
+            "respondents": 70
+          },
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "questioning (not believing)",
+            "mean": 96.8,
+            "scale": "1–100",
+            "rank": 1,
+            "ranked_characters": 2125,
+            "standard_deviation": 5.9,
+            "respondents": 23
+          },
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "cynical (not gullible)",
+            "mean": 95.7,
+            "scale": "1–100",
+            "rank": 2,
+            "ranked_characters": 2125,
+            "standard_deviation": 8.4,
+            "respondents": 37
+          },
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "suspicious (not trusting)",
+            "mean": 85,
+            "scale": "1–100",
+            "rank": 173,
+            "ranked_characters": 2125,
+            "standard_deviation": 24.3,
+            "respondents": 76
+          }
+        ]
+      }
+    },
+    {
+      "character_id": "nick-fury-mcu",
+      "assignment": {
+        "spectrum": "Trust",
+        "level": 5,
+        "label": "Suspicious",
+        "confidence": "high",
+        "rationale": "The MCU version of Nick Fury is strongly associated with guardedness and distrust. Suspicious is rated 81.1 (683 respondents), guarded 91.3 (687), and secretive 93.7 (93), with skeptical at 86.8 (613). The combination supports the Level 5 Suspicious pole: he habitually withholds information and treats trust as something that must be earned. This is a curator mapping from crowd-sourced ratings, not an official SIM-30 score.",
+        "evidence": [
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "suspicious (not trusting)",
+            "mean": 81.1,
+            "scale": "1–100",
+            "rank": 273,
+            "ranked_characters": 2125,
+            "standard_deviation": 23.7,
+            "respondents": 683
+          },
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "guarded (not open)",
+            "mean": 91.3,
+            "scale": "1–100",
+            "rank": 47,
+            "ranked_characters": 2125,
+            "standard_deviation": 12.6,
+            "respondents": 687
+          },
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "secretive (not open-book)",
+            "mean": 93.7,
+            "scale": "1–100",
+            "rank": 19,
+            "ranked_characters": 2125,
+            "standard_deviation": 11.3,
+            "respondents": 93
+          },
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "skeptical (not spiritual)",
+            "mean": 86.8,
+            "scale": "1–100",
+            "rank": 75,
+            "ranked_characters": 2125,
+            "standard_deviation": 17,
+            "respondents": 613
+          },
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "cynical (not gullible)",
+            "mean": 83.3,
+            "scale": "1–100",
+            "rank": 197,
+            "ranked_characters": 2125,
+            "standard_deviation": 21.4,
+            "respondents": 55
+          }
+        ]
+      }
     }
   ]
 }
