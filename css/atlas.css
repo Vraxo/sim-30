@@ -702,10 +702,11 @@
 
 
 /* Dense, side-by-side profile bars with a themed in-page rationale tooltip. */
-.atlas-profile-chart { gap: 9px; }
-.atlas-profile-chart-category > h4 { margin-bottom: 4px; }
+.atlas-profile-chart { display: block; }
 .atlas-profile-chart-grid {
-  grid-template-columns: repeat(10, minmax(0, 1fr));
+  display: grid;
+  grid-template-columns: repeat(30, minmax(0, 1fr));
+  align-items: end;
   gap: 0;
 }
 .atlas-profile-bar-item {
@@ -762,7 +763,7 @@
 .atlas-profile-bar-item:last-child:hover::after,
 .atlas-profile-bar-item:last-child:focus-visible::after { transform: translate(0, 0); }
 @media (max-width: 560px) {
-  .atlas-profile-chart-grid { grid-template-columns: repeat(10, minmax(0, 1fr)); gap: 0; }
+  .atlas-profile-chart-grid { grid-template-columns: repeat(30, minmax(0, 1fr)); gap: 0; }
   .atlas-profile-bar-item { grid-template-rows: 10px 43px auto; gap: 2px; }
   .atlas-profile-bar-track { height: 43px; width: 6px; }
   .atlas-profile-bar-label { font-size: 6px; min-height: 18px; }

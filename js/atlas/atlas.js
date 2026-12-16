@@ -352,31 +352,21 @@ import { CATEGORY_ORDER } from "../assessment/copy.js";
       const average = traits.reduce((sum, trait) => sum + scores[trait.id], 0) / traits.length;
       return average < 3 ? "A" : average > 3 ? "R" : "B";
     }).join("");
-    const profileChartMarkup = ["Social", "Internal", "Mind"].map((category) => {
-      const dimensions = allQuestions()
-        .filter((question) => question.category === category)
-        .map((question) => {
-          const score = profileScore(character, question.id);
-          const provenance = character.sim30_profile?.score_provenance?.[question.id];
-          const rationale = provenance?.rationale || "No rationale recorded.";
-          const tooltip = rationale;
-          const accessibleDescription = spectrumName(question) + ": " + score + " out of 5. " + rationale;
-          return `
-            <button class="atlas-profile-bar-item" type="button"
-              data-rationale="${escapeHtml(tooltip)}"
-              aria-label="${escapeHtml(accessibleDescription)}">
-              <span class="atlas-profile-bar-score l${score}">${score}</span>
-              <span class="atlas-profile-bar-track" aria-hidden="true">
-                <span class="atlas-profile-bar-fill l${score}" style="height: ${score * 20}%"></span>
-              </span>
-              <span class="atlas-profile-bar-label${state.language === "fa" ? " is-persian" : ""}">${escapeHtml(spectrumName(question))}</span>
-            </button>`;
-        }).join("");
+    const profileChartMarkup = allQuestions().map((question) => {
+      const score = profileScore(character, question.id);
+      const provenance = character.sim30_profile?.score_provenance?.[question.id];
+      const rationale = provenance?.rationale || "No rationale recorded.";
+      const accessibleDescription = spectrumName(question) + ": " + score + " out of 5. " + rationale;
       return `
-        <section class="atlas-profile-chart-category">
-          <h4>${escapeHtml(categoryName(category))}</h4>
-          <div class="atlas-profile-chart-grid">${dimensions}</div>
-        </section>`;
+        <button class="atlas-profile-bar-item" type="button"
+          data-rationale="${escapeHtml(rationale)}"
+          aria-label="${escapeHtml(accessibleDescription)}">
+          <span class="atlas-profile-bar-score l${score}">${score}</span>
+          <span class="atlas-profile-bar-track" aria-hidden="true">
+            <span class="atlas-profile-bar-fill l${score}" style="height: ${score * 20}%"></span>
+          </span>
+          <span class="atlas-profile-bar-label${state.language === "fa" ? " is-persian" : ""}">${escapeHtml(spectrumName(question))}</span>
+        </button>`;
     }).join("");
     const profileMarkup = ["Social", "Internal", "Mind"].map((category) => {
       const rows = allQuestions()
