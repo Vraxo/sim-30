@@ -18,13 +18,6 @@
       }
     ],
     "image": "https://static.wikia.nocookie.net/southparkla/images/8/8a/Butters.png/revision/latest?cb=20170911043456&path-prefix=es",
-    "image_credit": {
-      "type": "third-party-web-image",
-      "creator": "South Park Wiki (Fandom)",
-      "source": "https://southpark.fandom.com/es/wiki/Butters_Stotch",
-      "license": "Copyright status not verified; image remains the property of its respective rights holder.",
-      "notes": "Externally hosted character image selected for non-commercial editorial display. The project does not claim ownership or a reuse license. Replace if the host removes the image or permission is required."
-    },
     "sim30_profile": {
       "model_version": 2,
       "scores": {

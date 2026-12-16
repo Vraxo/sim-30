@@ -17,13 +17,6 @@
       }
     ],
     "image": "assets/characters/pinkie-pie.png",
-    "image_credit": {
-      "type": "third-party-web-image",
-      "creator": "PNG Mart",
-      "source": "https://www.pngmart.com/image/755213",
-      "license": "To be reviewed by the project maintainer.",
-      "notes": "Pinkie Pie character artwork with transparent background. Externally hosted; the project does not claim ownership or reuse permission. Downloaded into the repository from the original source URL; local storage does not imply a reuse license."
-    },
     "sim30_profile": {
       "model_version": 2,
       "scores": {

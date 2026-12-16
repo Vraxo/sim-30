@@ -18,13 +18,6 @@
       }
     ],
     "image": "assets/characters/kaylee-frye.jpg",
-    "image_credit": {
-      "type": "third-party-web-image",
-      "creator": "IMDb",
-      "source": "https://www.imdb.com/title/tt0303461/mediaviewer/rm3687815424/",
-      "license": "To be reviewed by the project maintainer.",
-      "notes": "Promotional image of Jewel Staite as Kaylee Frye. Externally hosted; the project does not claim ownership or reuse permission. Downloaded into the repository from the original source URL; local storage does not imply a reuse license."
-    },
     "sim30_profile": {
       "model_version": 2,
       "scores": {

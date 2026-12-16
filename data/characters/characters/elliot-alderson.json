@@ -18,13 +18,6 @@
       }
     ],
     "image": "assets/characters/elliot-alderson.jpg",
-    "image_credit": {
-      "type": "third-party-web-image",
-      "creator": "Nadav Kander / USA Network",
-      "source": "https://commons.wikimedia.org/wiki/File:Mr_robot_photo.jpg",
-      "license": "To be reviewed by the project maintainer.",
-      "notes": "Actual season 2 promotional portrait of Rami Malek as Elliot Alderson. Image hosted on Wikimedia Commons; maintainer is handling licensing. Downloaded into the repository from the original source URL; local storage does not imply a reuse license."
-    },
     "sim30_profile": {
       "model_version": 2,
       "scores": {
