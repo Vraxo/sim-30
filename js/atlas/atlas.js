@@ -594,6 +594,9 @@ import { createChart } from "../assessment/chart.js";
       if (state.characters.length) render();
       else applyCopy();
     });
+    document.addEventListener("sim30:themechange", () => {
+      if (state.selectedCharacter) renderCharacterDetail();
+    });
   }
 
   function initialize() {
