@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en" dir="ltr">
+<html lang="en" dir="ltr" data-theme="monokai-pro">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -12,6 +12,8 @@
   <link rel="stylesheet" href="css/tokens.css">
   <link rel="stylesheet" href="css/assessment.css">
   <link rel="stylesheet" href="css/atlas.css">
+  <link rel="stylesheet" href="css/themes.css">
+  <script type="module" src="js/theme.js"></script>
   <script type="module" src="js/assessment/assessment.js"></script>
   <script type="module" src="js/atlas/atlas.js"></script>
 </head>
@@ -23,6 +25,10 @@
         <button class="primary-nav-button is-active" id="assessmentTab" type="button" aria-pressed="true" data-atlas-copy="assessmentNav">Assessment</button>
         <button class="primary-nav-button" id="atlasTab" type="button" aria-pressed="false" data-atlas-copy="atlasNav">Character Atlas</button>
       </nav>
+      <button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch theme" aria-pressed="true" title="Switch between Monokai Pro and Midnight">
+        <span class="theme-toggle-indicator" aria-hidden="true"></span>
+        <span id="themeToggleLabel">Monokai Pro</span>
+      </button>
       <div class="language-switch" role="group" aria-label="Language">
         <button class="language-button is-selected" type="button" data-language="en" aria-pressed="true">EN</button>
         <button class="language-button" type="button" data-language="fa" aria-pressed="false">فا</button>
