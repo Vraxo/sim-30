@@ -105,7 +105,15 @@ All five Playfulness levels now have an initial representative:
 4. Level 4 — Hermione Granger: Responsible (high confidence)
 5. Level 5 — Severus Snape: Stern (high confidence)
 
-The remaining 23 spectrums are unassessed. The database currently covers 35 / 150 level cells. These are initial evidence-backed selections, not a complete character catalogue.
+All five Honesty levels now have an initial representative:
+
+1. Level 1 — Kaylee Frye: Transparent (high confidence)
+2. Level 2 — Ron Swanson: Candid (high confidence)
+3. Level 3 — Dr. Spencer Reid: Straightforward (medium confidence)
+4. Level 4 — Sherlock Holmes: Reserved (medium confidence)
+5. Level 5 — Petyr Baelish: Evasive (high confidence)
+
+The remaining 22 spectrums are unassessed. The database currently covers 40 / 150 level cells. These are initial evidence-backed selections, not a complete character catalogue.
 
 ## Character records and portraits
 

@@ -1951,6 +1951,276 @@
           }
         ]
       }
+    },
+    {
+      "character_id": "kaylee-frye",
+      "assignment": {
+        "spectrum": "Honesty",
+        "level": 1,
+        "label": "Transparent",
+        "confidence": "high",
+        "rationale": "Kaylee is unusually open-hearted and transparent. The dataset places her strongly toward transparent (87.6; 83 respondents), supported by open-book (84.3; 107) and one-faced (93.3; 117). This convergence supports Level 1 Transparent. These are crowd-sourced descriptors interpreted by the curator, not an official SIM-30 score.",
+        "evidence": [
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "transparent (not machiavellian)",
+            "mean": 87.6,
+            "scale": "1–100",
+            "rank": 2,
+            "ranked_characters": 2125,
+            "standard_deviation": 17.6,
+            "respondents": 83
+          },
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "open-book (not secretive)",
+            "mean": 84.3,
+            "scale": "1–100",
+            "rank": 48,
+            "ranked_characters": 2125,
+            "standard_deviation": 15.5,
+            "respondents": 107
+          },
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "one-faced (not two-faced)",
+            "mean": 93.3,
+            "scale": "1–100",
+            "rank": 9,
+            "ranked_characters": 2125,
+            "standard_deviation": 9.9,
+            "respondents": 117
+          }
+        ]
+      }
+    },
+    {
+      "character_id": "ron-swanson",
+      "assignment": {
+        "spectrum": "Honesty",
+        "level": 2,
+        "label": "Candid",
+        "confidence": "high",
+        "rationale": "Ron is an exceptionally strong Candid fit: frank is rated 98.4 (47 respondents) and direct 95.7 (922). He is also highly guarded and reserved, showing that candor is not the same as indiscriminate disclosure: he says what he thinks without making his private life an open book. This is a curator mapping, not an official SIM-30 score.",
+        "evidence": [
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "frank (not sugarcoated)",
+            "mean": 98.4,
+            "scale": "1–100",
+            "rank": 1,
+            "ranked_characters": 2125,
+            "standard_deviation": 4.5,
+            "respondents": 47
+          },
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "direct (not roundabout)",
+            "mean": 95.7,
+            "scale": "1–100",
+            "rank": 5,
+            "ranked_characters": 2125,
+            "standard_deviation": 10.4,
+            "respondents": 922
+          },
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "guarded (not open)",
+            "mean": 95.1,
+            "scale": "1–100",
+            "rank": 3,
+            "ranked_characters": 2125,
+            "standard_deviation": 10.2,
+            "respondents": 931
+          }
+        ]
+      }
+    },
+    {
+      "character_id": "spencer-reid",
+      "assignment": {
+        "spectrum": "Honesty",
+        "level": 3,
+        "label": "Straightforward",
+        "confidence": "medium",
+        "rationale": "Spencer communicates clearly and directly without the extreme candor of Ron or the full openness of Kaylee. His straightforward rating is 63.2 (72 respondents) and direct is 70.8 (79), while transparent is near the midpoint at 53.9 (127). This supports straightforward expression without claiming unusually open disclosure. The samples are modest and variable, so the placement is medium-confidence and remains a curator interpretation.",
+        "evidence": [
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "straightforward (not cryptic)",
+            "mean": 63.2,
+            "scale": "1–100",
+            "rank": 989,
+            "ranked_characters": 2125,
+            "standard_deviation": 36,
+            "respondents": 72
+          },
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "direct (not roundabout)",
+            "mean": 70.8,
+            "scale": "1–100",
+            "rank": 745,
+            "ranked_characters": 2125,
+            "standard_deviation": 35.1,
+            "respondents": 79
+          },
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "frank (not sugarcoated)",
+            "mean": 82.7,
+            "scale": "1–100",
+            "rank": 282,
+            "ranked_characters": 2125,
+            "standard_deviation": 22.9,
+            "respondents": 126
+          },
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "one-faced (not two-faced)",
+            "mean": 81.8,
+            "scale": "1–100",
+            "rank": 283,
+            "ranked_characters": 2125,
+            "standard_deviation": 25.7,
+            "respondents": 126
+          },
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "transparent (not machiavellian)",
+            "mean": 53.9,
+            "scale": "1–100",
+            "rank": 945,
+            "ranked_characters": 2125,
+            "standard_deviation": 34.8,
+            "respondents": 127
+          }
+        ]
+      }
+    },
+    {
+      "character_id": "sherlock-holmes",
+      "assignment": {
+        "spectrum": "Honesty",
+        "level": 4,
+        "label": "Reserved",
+        "confidence": "medium",
+        "rationale": "Sherlock strongly guards personal information: secretive is 88.2 (82 respondents), guarded 86.6 (1,004), and reserved 64.7 (1,001). However, his cryptic rating is 63.5 (992), and directness is high, so the pattern is better read as withholding and personal reserve than the active, consistently indirect evasion at Level 5. A higher machiavellian rating (76.2; 84) adds ambiguity; this is therefore a medium-confidence curator mapping.",
+        "evidence": [
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "secretive (not open-book)",
+            "mean": 88.2,
+            "scale": "1–100",
+            "rank": 127,
+            "ranked_characters": 2125,
+            "standard_deviation": 14.8,
+            "respondents": 82
+          },
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "guarded (not open)",
+            "mean": 86.6,
+            "scale": "1–100",
+            "rank": 202,
+            "ranked_characters": 2125,
+            "standard_deviation": 17.6,
+            "respondents": 1004
+          },
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "reserved (not chatty)",
+            "mean": 64.7,
+            "scale": "1–100",
+            "rank": 650,
+            "ranked_characters": 2125,
+            "standard_deviation": 29.9,
+            "respondents": 1001
+          },
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "cryptic (not straightforward)",
+            "mean": 63.5,
+            "scale": "1–100",
+            "rank": 219,
+            "ranked_characters": 2125,
+            "standard_deviation": 36.6,
+            "respondents": 992
+          },
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "machiavellian (not transparent)",
+            "mean": 76.2,
+            "scale": "1–100",
+            "rank": 244,
+            "ranked_characters": 2125,
+            "standard_deviation": 30.5,
+            "respondents": 84
+          },
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "direct (not roundabout)",
+            "mean": 82.3,
+            "scale": "1–100",
+            "rank": 315,
+            "ranked_characters": 2125,
+            "standard_deviation": 24.7,
+            "respondents": 971
+          }
+        ]
+      }
+    },
+    {
+      "character_id": "petyr-baelish",
+      "assignment": {
+        "spectrum": "Honesty",
+        "level": 5,
+        "label": "Evasive",
+        "confidence": "high",
+        "rationale": "Petyr sits at the evasive pole across several directly relevant measures: secretive 93.9 (58 respondents), cryptic 92.2 (268), machiavellian 91.7 (53), and roundabout 85.8 (288). Their convergence supports strategic opacity and indirectness rather than mere personal privacy. This is a curator mapping from crowd-sourced descriptors, not an official SIM-30 score.",
+        "evidence": [
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "secretive (not open-book)",
+            "mean": 93.9,
+            "scale": "1–100",
+            "rank": 17,
+            "ranked_characters": 2125,
+            "standard_deviation": 13.7,
+            "respondents": 58
+          },
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "cryptic (not straightforward)",
+            "mean": 92.2,
+            "scale": "1–100",
+            "rank": 1,
+            "ranked_characters": 2125,
+            "standard_deviation": 12.7,
+            "respondents": 268
+          },
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "machiavellian (not transparent)",
+            "mean": 91.7,
+            "scale": "1–100",
+            "rank": 16,
+            "ranked_characters": 2125,
+            "standard_deviation": 19,
+            "respondents": 53
+          },
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "roundabout (not direct)",
+            "mean": 85.8,
+            "scale": "1–100",
+            "rank": 3,
+            "ranked_characters": 2125,
+            "standard_deviation": 20.2,
+            "respondents": 288
+          }
+        ]
+      }
     }
   ]
 }

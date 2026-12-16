@@ -78,6 +78,10 @@
       "path": "data/characters/characters/joffrey-baratheon.json"
     },
     {
+      "id": "kaylee-frye",
+      "path": "data/characters/characters/kaylee-frye.json"
+    },
+    {
       "id": "logan-roy",
       "path": "data/characters/characters/logan-roy.json"
     },
@@ -96,6 +100,10 @@
     {
       "id": "pete-mitchell",
       "path": "data/characters/characters/pete-mitchell.json"
+    },
+    {
+      "id": "petyr-baelish",
+      "path": "data/characters/characters/petyr-baelish.json"
     },
     {
       "id": "pinkie-pie",
@@ -120,6 +128,10 @@
     {
       "id": "severus-snape",
       "path": "data/characters/characters/severus-snape.json"
+    },
+    {
+      "id": "sherlock-holmes",
+      "path": "data/characters/characters/sherlock-holmes.json"
     },
     {
       "id": "spencer-reid",
