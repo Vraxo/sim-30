@@ -1,5 +1,5 @@
 {
-  "schema_version": 2,
+  "schema_version": 3,
   "characters": [
     {
       "id": "alfred-pennyworth",
@@ -177,5 +177,7 @@
       "id": "waymond-wang",
       "path": "docs/characters/characters/waymond-wang.json"
     }
-  ]
+  ],
+  "profile_file": "docs/characters/profiles.json",
+  "profile_model_file": "docs/characters/profile-model.json"
 }
