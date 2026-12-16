@@ -24,7 +24,7 @@ import { createChart } from "../assessment/chart.js";
       levelOpen: "No characters at this score", mediumTelevision: "Television", mediumFilm: "Film",
       mediumBook: "Books", mediumComics: "Comics", mediumAnime: "Anime / manga",
       mediumGame: "Video games", mediumTheatre: "Theatre", mediumOther: "Other",
-      work: "Source material", medium: "Medium", representedLevels: "Full SIM-30 profile", chartLabel: "SIM-30 chart",
+      work: "Source material", medium: "Medium", representedLevels: "Full SIM-30 profile", chartLabel: "SIM-30 chart", profileBarsLabel: "Profile bars",
       viewEvidence: "View character details", closeDetails: "Close details",
       confidenceHigh: "High confidence", confidenceMedium: "Medium confidence",
       confidenceLow: "Low confidence", whySelected: "Why this character?",
@@ -61,7 +61,7 @@ import { createChart } from "../assessment/chart.js";
       levelOpen: "شخصیتی با این امتیاز نیست", mediumTelevision: "تلویزیون", mediumFilm: "سینما",
       mediumBook: "کتاب", mediumComics: "کمیک", mediumAnime: "انیمه / مانگا",
       mediumGame: "بازی ویدئویی", mediumTheatre: "تئاتر", mediumOther: "سایر",
-      work: "اثر", medium: "رسانه", representedLevels: "پروفایل کامل SIM-30", chartLabel: "نمودار SIM-30",
+      work: "اثر", medium: "رسانه", representedLevels: "پروفایل کامل SIM-30", chartLabel: "نمودار SIM-30", profileBarsLabel: "میله‌های پروفایل",
       viewEvidence: "مشاهدهٔ جزئیات شخصیت", closeDetails: "بستن جزئیات",
       confidenceHigh: "اطمینان بالا", confidenceMedium: "اطمینان متوسط",
       confidenceLow: "اطمینان پایین", whySelected: "دلیل انتخاب شخصیت",
@@ -93,8 +93,17 @@ import { createChart } from "../assessment/chart.js";
     ["other", "mediumOther"]
   ];
 
+  const readProfileBarsPreference = () => {
+    try {
+      return localStorage.getItem("sim30-atlas-profile-bars") === "true";
+    } catch {
+      return false;
+    }
+  };
+
   const state = {
     language: document.documentElement.lang === "fa" ? "fa" : "en",
+    showProfileBars: readProfileBarsPreference(),
     characters: [],
     profileModel: null,
     selectedCategory: "Social",
@@ -128,6 +137,34 @@ import { createChart } from "../assessment/chart.js";
     : question.en.options[String(level)];
   const spectrumName = (question) => state.language === "fa" ? question.fa.id : question.id;
   const profileScore = (character, dimensionId) => character.sim30_profile?.scores?.[dimensionId];
+
+  function createAvatarBars(scores) {
+    const center = 40;
+    const innerRadius = 26;
+    const maxHeight = 9;
+    const gap = 1.8;
+    const totalSlots = QUESTIONS.length + CATEGORY_ORDER.length * gap;
+    const step = (Math.PI * 2) / totalSlots;
+    const startAngle = 210 * Math.PI / 180;
+    const lines = [];
+    let position = 0;
+
+    for (const category of CATEGORY_ORDER) {
+      for (const question of QUESTIONS.filter((item) => item.category === category)) {
+        const angle = startAngle + position * step;
+        const height = (6 - scores[question.id]) * (maxHeight / 5);
+        const x1 = center + innerRadius * Math.cos(angle);
+        const y1 = center + innerRadius * Math.sin(angle);
+        const x2 = center + (innerRadius + height) * Math.cos(angle);
+        const y2 = center + (innerRadius + height) * Math.sin(angle);
+        lines.push(`<line x1="${x1.toFixed(2)}" y1="${y1.toFixed(2)}" x2="${x2.toFixed(2)}" y2="${y2.toFixed(2)}" stroke="var(--level-${scores[question.id]})" stroke-width="2.5" stroke-linecap="round"/>`);
+        position += 1;
+      }
+      position += gap;
+    }
+
+    return `<svg class="atlas-avatar-bars" viewBox="0 0 80 80" aria-hidden="true" focusable="false">${lines.join("")}</svg>`;
+  }
   const profileComplete = (character) => allQuestions().length === 30 &&
     allQuestions().every((question) => Number.isInteger(profileScore(character, question.id)) &&
       profileScore(character, question.id) >= 1 && profileScore(character, question.id) <= 5);
@@ -256,8 +293,11 @@ import { createChart } from "../assessment/chart.js";
       const initials = String(displayName || "?").split(/\s+/).slice(0, 2).map((part) => part[0] || "").join("").toUpperCase();
       const active = state.selectedCharacter === character.id;
       return `
-        <button class="atlas-character-card${active ? " is-selected" : ""}" type="button" data-character-id="${escapeHtml(character.id)}" aria-pressed="${active}">
-          <span class="atlas-character-avatar" aria-hidden="true">${character.image ? `<img class="atlas-character-image" src="${escapeHtml(character.image)}" alt="" loading="lazy"><span class="atlas-character-initials" hidden>${escapeHtml(initials)}</span>` : escapeHtml(initials)}</span>
+        <button class="atlas-character-card${active ? " is-selected" : ""}${state.showProfileBars ? " has-profile-bars" : ""}" type="button" data-character-id="${escapeHtml(character.id)}" aria-pressed="${active}">
+          <span class="atlas-character-avatar-wrap">
+            ${state.showProfileBars ? createAvatarBars(character.sim30_profile.scores) : ""}
+            <span class="atlas-character-avatar${state.showProfileBars ? " is-circular" : ""}" aria-hidden="true">${character.image ? `<img class="atlas-character-image" src="${escapeHtml(character.image)}" alt="" loading="lazy"><span class="atlas-character-initials" hidden>${escapeHtml(initials)}</span>` : escapeHtml(initials)}</span>
+          </span>
           <span class="atlas-character-content">
             <strong${state.language === "fa" ? ' lang="fa" dir="rtl"' : ""}>${escapeHtml(displayName)}</strong>
           </span>
@@ -540,6 +580,17 @@ import { createChart } from "../assessment/chart.js";
   function bindEvents() {
     $("assessmentTab").addEventListener("click", () => setView("assessment"));
     $("atlasTab").addEventListener("click", () => setView("atlas"));
+    $("atlasProfileBarsToggle").addEventListener("click", () => {
+      state.showProfileBars = !state.showProfileBars;
+      try {
+        localStorage.setItem("sim30-atlas-profile-bars", String(state.showProfileBars));
+      } catch {
+        // Keep the preference active for this page session.
+      }
+      $("atlasProfileBarsToggle").setAttribute("aria-pressed", String(state.showProfileBars));
+      renderCharacterGrid();
+    });
+    $("atlasProfileBarsToggle").setAttribute("aria-pressed", String(state.showProfileBars));
     $("atlasSearch").addEventListener("input", (event) => {
       state.filters.query = event.target.value.trim();
       renderCharacterGrid();
