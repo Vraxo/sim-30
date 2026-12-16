@@ -65,7 +65,7 @@ All five Assertiveness levels now also have an initial representative:
 4. Level 4 — Waymond Wang: Accommodating (medium confidence)
 5. Level 5 — Milhouse Van Houten: Yielding
 
-All five Leadership levels now also have an initial representative:
+All five Leadership levels now have an initial representative:
 
 1. Level 1 — Logan Roy: Commanding (medium confidence)
 2. Level 2 — Professor X: Guiding (medium confidence)
@@ -73,7 +73,7 @@ All five Leadership levels now also have an initial representative:
 4. Level 4 — Ted Lasso: Supportive (high confidence)
 5. Level 5 — Butters Stotch: Submissive (high confidence)
 
-All five Competition levels now also have an initial representative:
+All five Competition levels now have an initial representative:
 
 1. Level 1 — Azula: Cutthroat (high confidence)
 2. Level 2 — Pete Mitchell: Ambitious (high confidence)
@@ -97,7 +97,15 @@ All five Bluntness levels now have an initial representative:
 4. Level 4 — Iroh: Considerate (high confidence)
 5. Level 5 — Alfred Pennyworth (Nolan films): Polite (high confidence)
 
-The remaining 24 spectrums are unassessed. The database currently covers 30 / 150 level cells. These are initial evidence-backed selections, not a complete character catalogue.
+All five Playfulness levels now have an initial representative:
+
+1. Level 1 — Pinkie Pie: Light-hearted (high confidence)
+2. Level 2 — Jake Peralta: Fun-loving (high confidence)
+3. Level 3 — Harry Potter: Engaged (medium confidence)
+4. Level 4 — Hermione Granger: Responsible (high confidence)
+5. Level 5 — Severus Snape: Stern (high confidence)
+
+The remaining 23 spectrums are unassessed. The database currently covers 35 / 150 level cells. These are initial evidence-backed selections, not a complete character catalogue.
 
 ## Character records and portraits
 
