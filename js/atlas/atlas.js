@@ -195,16 +195,6 @@ import { createChart } from "../assessment/chart.js";
   }
 
   function renderOverview() {
-    const complete = state.characters.filter(profileComplete).length;
-    const total = state.characters.length;
-    const percentage = total ? (complete / total) * 100 : 0;
-    $("atlasCharacterCount").textContent = String(total);
-    $("atlasCoveredCount").textContent = `${complete} / ${total}`;
-    $("atlasProgressLabel").textContent = `${percentage.toFixed(1)}%`;
-    $("atlasProgressFill").style.width = `${percentage}%`;
-    $("atlasProgressTrack").setAttribute("aria-valuemax", String(total));
-    $("atlasProgressTrack").setAttribute("aria-valuenow", String(complete));
-    $("atlasProgressTrack").setAttribute("aria-valuetext", `${complete} of ${total} complete profiles`);
     for (const category of ["Social", "Internal", "Mind"]) {
       const count = allQuestions().filter((question) => question.category === category).length;
       const target = category.toLowerCase() + "SpectrumCount";

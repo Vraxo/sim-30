@@ -82,44 +82,28 @@
     </section>
 
     <section class="atlas-view" id="atlasView" hidden aria-labelledby="atlasTitle">
-      <section class="atlas-overview" aria-label="Profile completeness">
-        <div class="atlas-stat">
-          <span class="atlas-stat-label" data-atlas-copy="characters">Characters</span>
-          <strong id="atlasCharacterCount">—</strong>
-          <span class="atlas-stat-note" data-atlas-copy="curatedEntries">Complete profiles</span>
-        </div>
-        <div class="atlas-stat">
-          <span class="atlas-stat-label" data-atlas-copy="coveredLevels">Complete profiles</span>
-          <strong id="atlasCoveredCount">—</strong>
-          <span class="atlas-stat-note" data-atlas-copy="of150">With all 30 scores</span>
-        </div>
-        <div class="atlas-stat atlas-stat-progress">
-          <div class="atlas-progress-heading"><span class="atlas-stat-label" data-atlas-copy="overallCoverage">Profile completeness</span><strong id="atlasProgressLabel">—</strong></div>
-          <div class="atlas-progress-track" role="progressbar" id="atlasProgressTrack" aria-label="Overall coverage" aria-valuemin="0" aria-valuemax="150" aria-valuenow="0"><span class="atlas-progress-fill" id="atlasProgressFill"></span></div>
-          <span class="atlas-stat-note" data-atlas-copy="coverageNote">Every character has all 30 scores.</span>
-        </div>
-      </section>
-
       <section class="atlas-browser" aria-labelledby="browserTitle">
         <div class="atlas-section-heading">
           <div><p class="eyebrow" data-atlas-copy="directoryEyebrow">THE DATABASE</p><h2 id="browserTitle" data-atlas-copy="directoryTitle">Find a character</h2></div>
           <span class="atlas-result-count" id="atlasResultCount">—</span>
         </div>
-        <div class="atlas-filters">
-          <label class="atlas-search-wrap">
-            <span class="visually-hidden" data-atlas-copy="searchLabel">Search characters</span>
-            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 5 5"></path></svg>
-            <input id="atlasSearch" type="search" autocomplete="off" placeholder="Search a character, work, or trait…" data-atlas-placeholder="searchPlaceholder">
-          </label>
-          <label class="atlas-filter-control"><span data-atlas-copy="mediumLabel">Medium</span><select id="atlasMediumFilter"><option value="all">All media</option></select></label>
-          <label class="atlas-filter-control"><span data-atlas-copy="spectrumLabel">Spectrum</span><select id="atlasSpectrumFilter"><option value="all">All spectrums</option></select></label>
-          <label class="atlas-filter-control"><span data-atlas-copy="levelLabel">Level</span><select id="atlasLevelFilter"><option value="all">All levels</option></select></label>
-        </div>
-        <div class="atlas-profile-bars-control">
-          <button class="atlas-profile-bars-toggle" id="atlasProfileBarsToggle" type="button" aria-pressed="false">
-            <span class="atlas-profile-bars-switch" aria-hidden="true"></span>
-            <span data-atlas-copy="profileBarsLabel">Profile bars</span>
-          </button>
+        <div class="atlas-toolbar">
+          <div class="atlas-filters">
+            <label class="atlas-search-wrap">
+              <span class="visually-hidden" data-atlas-copy="searchLabel">Search characters</span>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 5 5"></path></svg>
+              <input id="atlasSearch" type="search" autocomplete="off" placeholder="Search characters…" data-atlas-placeholder="searchPlaceholder">
+            </label>
+            <label class="atlas-filter-control"><span class="visually-hidden" data-atlas-copy="mediumLabel">Medium</span><select id="atlasMediumFilter" aria-label="Medium"><option value="all">All media</option></select></label>
+            <label class="atlas-filter-control"><span class="visually-hidden" data-atlas-copy="spectrumLabel">Spectrum</span><select id="atlasSpectrumFilter" aria-label="Spectrum"><option value="all">All spectrums</option></select></label>
+            <label class="atlas-filter-control"><span class="visually-hidden" data-atlas-copy="levelLabel">Level</span><select id="atlasLevelFilter" aria-label="Level"><option value="all">All levels</option></select></label>
+          </div>
+          <div class="atlas-profile-bars-control">
+            <button class="atlas-profile-bars-toggle" id="atlasProfileBarsToggle" type="button" aria-pressed="false">
+              <span class="atlas-profile-bars-switch" aria-hidden="true"></span>
+              <span data-atlas-copy="profileBarsLabel">Profile bars</span>
+            </button>
+          </div>
         </div>
         <div class="atlas-character-grid" id="atlasCharacterGrid" aria-live="polite">
           <p class="atlas-loading" data-atlas-copy="loading">Loading the character database…</p>
