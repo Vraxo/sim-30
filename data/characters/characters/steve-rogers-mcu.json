@@ -25,13 +25,6 @@
       }
     ],
     "image": "assets/characters/steve-rogers-mcu.jpg",
-    "image_credit": {
-      "type": "third-party-web-image",
-      "creator": "Pinterest",
-      "source": "https://www.pinterest.com/pin/843580573934650316/",
-      "license": "Copyright status not verified; image remains the property of its respective rights holder.",
-      "notes": "Externally hosted character image selected for non-commercial editorial display. The project does not claim ownership or a reuse license. Replace if the host removes the image or permission is required. Downloaded into the repository from the original source URL; local storage does not imply a reuse license."
-    },
     "sim30_profile": {
       "model_version": 2,
       "scores": {

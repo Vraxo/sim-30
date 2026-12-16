@@ -18,13 +18,6 @@
       }
     ],
     "image": "assets/characters/azula.png",
-    "image_credit": {
-      "type": "third-party-web-image",
-      "creator": "Avatar: The Last Airbender / Avatar Legends",
-      "source": "https://commons.wikimedia.org/wiki/File:Azula.png",
-      "license": "Creative Commons Attribution 3.0 Unported (CC BY 3.0), as documented on Wikimedia Commons.",
-      "notes": "Screenshot from an official Avatar: The Last Airbender channel video released under CC BY 3.0. Attribute the source and license; additional trademark and jurisdiction-specific legal constraints may apply. Downloaded into the repository from the original source URL; local storage does not imply a reuse license."
-    },
     "sim30_profile": {
       "model_version": 2,
       "scores": {

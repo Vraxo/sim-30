@@ -18,13 +18,6 @@
       }
     ],
     "image": "assets/characters/milhouse-van-houten.jpg",
-    "image_credit": {
-      "type": "third-party-web-image",
-      "creator": "Wikisimpsons",
-      "source": "https://simpsonswiki.com/wiki/Milhouse_Van_Houten",
-      "license": "Copyright status not verified; image remains the property of its respective rights holder.",
-      "notes": "Externally hosted character image selected for non-commercial editorial display. The project does not claim ownership or a reuse license. Replace if the host removes the image or permission is required. Downloaded into the repository from the original source URL; local storage does not imply a reuse license."
-    },
     "sim30_profile": {
       "model_version": 2,
       "scores": {

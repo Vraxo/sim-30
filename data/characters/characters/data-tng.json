@@ -18,13 +18,6 @@
       }
     ],
     "image": "assets/characters/data-tng.jpg",
-    "image_credit": {
-      "type": "third-party-web-image",
-      "creator": "StarTrek.com / Paramount",
-      "source": "https://www.startrek.com/series/star-trek-the-next-generation",
-      "license": "To be reviewed by the project maintainer.",
-      "notes": "Official Star Trek character portrait of Lieutenant Commander Data in his gold operations uniform. Hosted by StarTrek.com; maintainer is handling licensing. Downloaded into the repository from the original source URL; local storage does not imply a reuse license."
-    },
     "sim30_profile": {
       "model_version": 2,
       "scores": {

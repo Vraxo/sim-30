@@ -17,13 +17,6 @@
       }
     ],
     "image": "assets/characters/charlie-brown.jpg",
-    "image_credit": {
-      "type": "third-party-web-image",
-      "creator": "Apple TV Press / WildBrain",
-      "source": "https://www.apple.com/mx/tv-pr/originals/snoopy-in-space/",
-      "license": "Copyright status and reuse permission not verified; image remains the property of its respective rights holder.",
-      "notes": "Official Apple TV press image of Charlie Brown from Snoopy in Space. The image is externally hosted; the project does not claim ownership or a reuse license. Downloaded into the repository from the original source URL; local storage does not imply a reuse license."
-    },
     "sim30_profile": {
       "model_version": 2,
       "scores": {

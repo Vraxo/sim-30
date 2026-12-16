@@ -25,13 +25,6 @@
       }
     ],
     "image": "assets/characters/nick-fury-mcu.jpg",
-    "image_credit": {
-      "type": "third-party-web-image",
-      "creator": "Digital Spy / Hearst",
-      "source": "https://www.digitalspy.com/movies/a26593301/avengers-endgame-actors-samuel-l-jackson-hints-nick-fury/",
-      "license": "To be reviewed by the project maintainer.",
-      "notes": "Photograph of Samuel L. Jackson as Nick Fury. Externally hosted; the project does not claim ownership or reuse permission. Downloaded into the repository from the original source URL; local storage does not imply a reuse license."
-    },
     "sim30_profile": {
       "model_version": 2,
       "scores": {
