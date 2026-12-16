@@ -2,7 +2,7 @@
 
 This ledger tracks whether the character database contains an evidence-backed representative for each of the **150 SIM-30 level cells**.
 
-**Current coverage: 5 / 150 cells.**
+**Current coverage: 10 / 150 cells.**
 
 A dash means uncovered. An omitted assignment is not a midpoint or an assumed score. The source of truth is [characters.json](characters.json). Only assignments with at least medium confidence count toward coverage.
 
@@ -11,7 +11,7 @@ A dash means uncovered. An omitted assignment is not a midpoint or an assumed sc
 | Spectrum | Level 1 | Level 2 | Level 3 | Level 4 | Level 5 |
 |---|---|---|---|---|---|
 | Extraversion | **Joey Tribbiani** — Gregarious | **Jim Halpert** — Sociable | **Samwise Gamgee** — Amiable *(medium confidence)* | **Neo** — Reserved | **Elliot Alderson** — Reclusive |
-| Assertiveness | — Forceful | — Confident | — Poised | — Accommodating | — Yielding |
+| Assertiveness | **Miranda Priestly** — Forceful | **Steve Rogers** — Confident | **Data** — Poised *(medium confidence)* | **Waymond Wang** — Accommodating *(medium confidence)* | **Milhouse Van Houten** — Yielding |
 | Leadership | — Commanding | — Guiding | — Collaborative | — Supportive | — Submissive |
 | Competition | — Cutthroat | — Ambitious | — Cooperative | — Supportive | — Altruistic |
 | Antagonism | — Combative | — Antagonistic | — Diplomatic | — Compassion | — Cooperation |

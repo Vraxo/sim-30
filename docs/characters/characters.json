@@ -343,6 +343,415 @@
           "role": "origin"
         }
       ]
+    },
+    {
+      "id": "miranda-priestly",
+      "name": "Miranda Priestly",
+      "name_fa": "میراندا پریستلی",
+      "work": "The Devil Wears Prada",
+      "format": "novel and film character",
+      "portrayed_by": "Meryl Streep (film adaptation)",
+      "source_page": "https://openpsychometrics.org/tests/characters/stats/DWP/1/",
+      "source_materials": [
+        {
+          "title": "The Devil Wears Prada",
+          "type": "novel",
+          "creator": "Lauren Weisberger",
+          "year": 2003,
+          "role": "origin"
+        },
+        {
+          "title": "The Devil Wears Prada",
+          "type": "film",
+          "creator": "David Frankel",
+          "year": 2006,
+          "role": "adaptation"
+        }
+      ],
+      "assignments": [
+        {
+          "spectrum": "Assertiveness",
+          "level": 1,
+          "label": "Forceful",
+          "confidence": "high",
+          "rationale": "Miranda is a strong Level 1 representative because several independent ratings converge on forceful interpersonal control: dominant and bossy are both near the top of the scale, with demanding, assertive, and firm also strongly endorsed. Her authority is often expressed through controlled, economical communication rather than volume; the placement is about forceful direction and insistence, not simply being loud. These crowd ratings support a curator mapping, not an official SIM-30 score.",
+          "evidence": [
+            {
+              "source_id": "openpsychometrics-swcpq",
+              "descriptor": "dominant (not submissive)",
+              "mean": 97.6,
+              "scale": "1–100",
+              "rank": 2,
+              "ranked_characters": 2125,
+              "standard_deviation": 5.3,
+              "respondents": 80
+            },
+            {
+              "source_id": "openpsychometrics-swcpq",
+              "descriptor": "bossy (not meek)",
+              "mean": 95.8,
+              "scale": "1–100",
+              "rank": 17,
+              "ranked_characters": 2125,
+              "standard_deviation": 9.4,
+              "respondents": 80
+            },
+            {
+              "source_id": "openpsychometrics-swcpq",
+              "descriptor": "demanding (not unchallenging)",
+              "mean": 93.6,
+              "scale": "1–100",
+              "rank": 36,
+              "ranked_characters": 2125,
+              "standard_deviation": 17.3,
+              "respondents": 198
+            },
+            {
+              "source_id": "openpsychometrics-swcpq",
+              "descriptor": "assertive (not passive)",
+              "mean": 87.4,
+              "scale": "1–100",
+              "rank": 151,
+              "ranked_characters": 2125,
+              "standard_deviation": 23.1,
+              "respondents": 85
+            },
+            {
+              "source_id": "openpsychometrics-swcpq",
+              "descriptor": "firm (not shaky)",
+              "mean": 90.8,
+              "scale": "1–100",
+              "rank": 35,
+              "ranked_characters": 2125,
+              "standard_deviation": 15.1,
+              "respondents": 296
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "steve-rogers-mcu",
+      "name": "Steve Rogers (Captain America)",
+      "name_fa": "استیو راجرز (کاپیتان آمریکا)",
+      "work": "Marvel Cinematic Universe",
+      "format": "film series",
+      "portrayed_by": "Chris Evans",
+      "source_page": "https://openpsychometrics.org/tests/characters/stats/MCU/2/",
+      "source_materials": [
+        {
+          "title": "Captain America",
+          "type": "comic_series",
+          "creator": "Joe Simon and Jack Kirby",
+          "year": 1941,
+          "role": "origin"
+        },
+        {
+          "title": "Captain America: The First Avenger",
+          "type": "film",
+          "creator": "Joe Johnston",
+          "year": 2011,
+          "role": "adaptation"
+        }
+      ],
+      "assignments": [
+        {
+          "spectrum": "Assertiveness",
+          "level": 2,
+          "label": "Confident",
+          "confidence": "high",
+          "rationale": "The MCU portrayal of Steve Rogers consistently acts with confidence, decisiveness, and resolve. The dataset gives him clearly elevated scores for confident, assertive, decisive, and resolute, while the profile does not suggest Miranda's unusually domineering or bossy extreme. This supports a confident, self-directed Level 2 placement rather than Level 1 Forceful. The assignment remains a curator interpretation of crowd-sourced descriptors, not a SIM-30 score.",
+          "evidence": [
+            {
+              "source_id": "openpsychometrics-swcpq",
+              "descriptor": "assertive (not passive)",
+              "mean": 80.3,
+              "scale": "1–100",
+              "rank": 461,
+              "ranked_characters": 2125,
+              "standard_deviation": 22.1,
+              "respondents": 616
+            },
+            {
+              "source_id": "openpsychometrics-swcpq",
+              "descriptor": "confident (not insecure)",
+              "mean": 81.2,
+              "scale": "1–100",
+              "rank": 370,
+              "ranked_characters": 2125,
+              "standard_deviation": 20.9,
+              "respondents": 699
+            },
+            {
+              "source_id": "openpsychometrics-swcpq",
+              "descriptor": "decisive (not hesitant)",
+              "mean": 82.2,
+              "scale": "1–100",
+              "rank": 315,
+              "ranked_characters": 2125,
+              "standard_deviation": 20,
+              "respondents": 669
+            },
+            {
+              "source_id": "openpsychometrics-swcpq",
+              "descriptor": "resolute (not wavering)",
+              "mean": 80.5,
+              "scale": "1–100",
+              "rank": 240,
+              "ranked_characters": 2125,
+              "standard_deviation": 23.2,
+              "respondents": 185
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "data-tng",
+      "name": "Data",
+      "name_fa": "دیتا",
+      "work": "Star Trek: The Next Generation",
+      "format": "television science-fiction series",
+      "portrayed_by": "Brent Spiner",
+      "source_page": "https://www.openpsychometrics.org/tests/characters/stats/TNG/9/",
+      "source_materials": [
+        {
+          "title": "Star Trek: The Next Generation",
+          "type": "television_series",
+          "creator": "Gene Roddenberry",
+          "year": 1987,
+          "role": "origin"
+        }
+      ],
+      "assignments": [
+        {
+          "spectrum": "Assertiveness",
+          "level": 3,
+          "label": "Poised",
+          "confidence": "medium",
+          "rationale": "Data is a considered midpoint representative: his assertiveness rating is close to the center rather than strongly active or passive, while calm, deliberateness, stability, and resolve are rated very highly. His characteristic composure and measured agency fit SIM-30's Level 3 Poised better than either a forceful or yielding extreme. The direct assertiveness sample is small (26 respondents) and variable, so this is deliberately medium-confidence and should be revisited if stronger evidence becomes available.",
+          "evidence": [
+            {
+              "source_id": "openpsychometrics-swcpq",
+              "descriptor": "assertive (not passive)",
+              "mean": 59.9,
+              "scale": "1–100",
+              "rank": 1291,
+              "ranked_characters": 2125,
+              "standard_deviation": 28.3,
+              "respondents": 26
+            },
+            {
+              "source_id": "openpsychometrics-swcpq",
+              "descriptor": "confident (not insecure)",
+              "mean": 68,
+              "scale": "1–100",
+              "rank": 881,
+              "ranked_characters": 2125,
+              "standard_deviation": 29.1,
+              "respondents": 33
+            },
+            {
+              "source_id": "openpsychometrics-swcpq",
+              "descriptor": "calm (not anxious)",
+              "mean": 90.7,
+              "scale": "1–100",
+              "rank": 7,
+              "ranked_characters": 2125,
+              "standard_deviation": 19.8,
+              "respondents": 27
+            },
+            {
+              "source_id": "openpsychometrics-swcpq",
+              "descriptor": "deliberate (not spontaneous)",
+              "mean": 94.7,
+              "scale": "1–100",
+              "rank": 1,
+              "ranked_characters": 2125,
+              "standard_deviation": 8.7,
+              "respondents": 18
+            },
+            {
+              "source_id": "openpsychometrics-swcpq",
+              "descriptor": "resolute (not wavering)",
+              "mean": 92.3,
+              "scale": "1–100",
+              "rank": 15,
+              "ranked_characters": 2125,
+              "standard_deviation": 9.8,
+              "respondents": 19
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "waymond-wang",
+      "name": "Waymond Wang",
+      "name_fa": "ویموند وانگ",
+      "work": "Everything Everywhere All at Once",
+      "format": "film",
+      "portrayed_by": "Ke Huy Quan",
+      "source_page": "https://openpsychometrics.org/tests/characters/stats/EEAO/3/",
+      "source_materials": [
+        {
+          "title": "Everything Everywhere All at Once",
+          "type": "film",
+          "creator": "Daniel Kwan and Daniel Scheinert",
+          "year": 2022,
+          "role": "origin"
+        }
+      ],
+      "assignments": [
+        {
+          "spectrum": "Assertiveness",
+          "level": 4,
+          "label": "Accommodating",
+          "confidence": "medium",
+          "rationale": "Waymond's characteristic response to conflict is cooperative, gentle, and accommodating rather than forceful or competitive. The exact accommodating descriptor is strongly endorsed and is reinforced by ratings for cooperation, gentleness, warmth, and a passive lean. He is not devoid of agency—his approach is a deliberate ethic rather than simple helplessness—which makes Level 4 Accommodating a better fit than Level 5 Yielding. The descriptor samples are moderate in size, so confidence is medium.",
+          "evidence": [
+            {
+              "source_id": "openpsychometrics-swcpq",
+              "descriptor": "accommodating (not stubborn)",
+              "mean": 88.8,
+              "scale": "1–100",
+              "rank": 7,
+              "ranked_characters": 2125,
+              "standard_deviation": 14.9,
+              "respondents": 64
+            },
+            {
+              "source_id": "openpsychometrics-swcpq",
+              "descriptor": "passive (not assertive)",
+              "mean": 74.5,
+              "scale": "1–100",
+              "rank": 92,
+              "ranked_characters": 2125,
+              "standard_deviation": 25.8,
+              "respondents": 59
+            },
+            {
+              "source_id": "openpsychometrics-swcpq",
+              "descriptor": "cooperative (not competitive)",
+              "mean": 90.6,
+              "scale": "1–100",
+              "rank": 6,
+              "ranked_characters": 2125,
+              "standard_deviation": 11.6,
+              "respondents": 55
+            },
+            {
+              "source_id": "openpsychometrics-swcpq",
+              "descriptor": "gentle (not harsh)",
+              "mean": 90.6,
+              "scale": "1–100",
+              "rank": 46,
+              "ranked_characters": 2125,
+              "standard_deviation": 11.2,
+              "respondents": 37
+            },
+            {
+              "source_id": "openpsychometrics-swcpq",
+              "descriptor": "warm (not cold)",
+              "mean": 88.8,
+              "scale": "1–100",
+              "rank": 72,
+              "ranked_characters": 2125,
+              "standard_deviation": 14.3,
+              "respondents": 53
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "milhouse-van-houten",
+      "name": "Milhouse Van Houten",
+      "name_fa": "میلهاوس ون هاوتن",
+      "work": "The Simpsons",
+      "format": "animated television sitcom",
+      "portrayed_by": "Pamela Hayden (original voice)",
+      "source_page": "https://openpsychometrics.org/tests/characters/stats/S/8/",
+      "source_materials": [
+        {
+          "title": "The Simpsons",
+          "type": "animated_television_series",
+          "creator": "Matt Groening",
+          "year": 1989,
+          "role": "origin"
+        }
+      ],
+      "assignments": [
+        {
+          "spectrum": "Assertiveness",
+          "level": 5,
+          "label": "Yielding",
+          "confidence": "high",
+          "rationale": "Milhouse is a clear Level 5 representative: the dataset strongly rates him as passive, meek, insecure, hesitant, and follower-oriented. These are mutually reinforcing indicators of yielding to others and struggling to assert his own preferences, with several large respondent samples. The placement is not based on one comic trait alone; it is supported by a convergent pattern across directly relevant descriptors.",
+          "evidence": [
+            {
+              "source_id": "openpsychometrics-swcpq",
+              "descriptor": "passive (not assertive)",
+              "mean": 90.6,
+              "scale": "1–100",
+              "rank": 6,
+              "ranked_characters": 2125,
+              "standard_deviation": 15.2,
+              "respondents": 380
+            },
+            {
+              "source_id": "openpsychometrics-swcpq",
+              "descriptor": "meek (not bossy)",
+              "mean": 91.9,
+              "scale": "1–100",
+              "rank": 5,
+              "ranked_characters": 2125,
+              "standard_deviation": 11,
+              "respondents": 415
+            },
+            {
+              "source_id": "openpsychometrics-swcpq",
+              "descriptor": "insecure (not confident)",
+              "mean": 90.8,
+              "scale": "1–100",
+              "rank": 8,
+              "ranked_characters": 2125,
+              "standard_deviation": 14.1,
+              "respondents": 430
+            },
+            {
+              "source_id": "openpsychometrics-swcpq",
+              "descriptor": "hesitant (not decisive)",
+              "mean": 88.7,
+              "scale": "1–100",
+              "rank": 5,
+              "ranked_characters": 2125,
+              "standard_deviation": 14.6,
+              "respondents": 364
+            },
+            {
+              "source_id": "openpsychometrics-swcpq",
+              "descriptor": "follower (not leader)",
+              "mean": 92.9,
+              "scale": "1–100",
+              "rank": 6,
+              "ranked_characters": 2125,
+              "standard_deviation": 8.9,
+              "respondents": 23
+            },
+            {
+              "source_id": "openpsychometrics-swcpq",
+              "descriptor": "obedient (not rebellious)",
+              "mean": 87.6,
+              "scale": "1–100",
+              "rank": 25,
+              "ranked_characters": 2125,
+              "standard_deviation": 15.7,
+              "respondents": 389
+            }
+          ]
+        }
+      ]
     }
   ]
 }

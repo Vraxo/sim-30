@@ -53,4 +53,12 @@ All five Extraversion levels now have an initial representative:
 4. Level 4 — Neo: Reserved
 5. Level 5 — Elliot Alderson: Reclusive
 
-The other 25 spectrums remain unassessed. This is the first completed spectrum, not a complete character catalogue.
+All five Assertiveness levels now also have an initial representative:
+
+1. Level 1 — Miranda Priestly: Forceful
+2. Level 2 — Steve Rogers (MCU): Confident
+3. Level 3 — Data: Poised (medium confidence; limited direct assertiveness sample)
+4. Level 4 — Waymond Wang: Accommodating (medium confidence)
+5. Level 5 — Milhouse Van Houten: Yielding
+
+The remaining 28 spectrums are unassessed. These are initial evidence-backed selections, not a complete character catalogue.
