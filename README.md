@@ -20,6 +20,8 @@ Each spectrum uses five descriptive levels along an activation-to-restraint axis
 
 SIM-30 is an interpretive profile framework, not a clinical or diagnostic assessment.
 
+The [curated character database](docs/characters/README.md) tracks evidence-backed representatives across all 150 spectrum-level combinations before the catalogue expands.
+
 ## 🧭 Explore a profile
 
 The repository includes a bilingual English / فارسی browser assessment. It covers all 30 spectrums, supports right-to-left Persian layout, and can export a profile chart as PNG or SVG and the scores as text. The selected language is remembered in the browser.
@@ -37,7 +39,8 @@ js/questions.js                English and Persian question content
 assets/images/                 Existing profile artwork
 assets/generated/              Local Python chart output (Git-ignored)
 docs/Personality Spectrums.md  Full framework and spectrum reference
-docs/profiles/                 Example profiles and editable template
+docs/characters/               Curated character database and coverage ledger
+docs/profiles/                 Example chart profiles and editable template
 tools/sim30_plot.py            Optional Python chart renderer
 tools/requirements.txt         Renderer dependencies
 ```
