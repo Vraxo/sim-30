@@ -73,3 +73,5 @@ for (const filePath of files) {
 }
 
 console.log(JSON.stringify({ totalRecords: files.length, downloaded, failed: failures.length, failures }, null, 2));
+
+// Retry archival after correcting the URL matcher.
