@@ -3,12 +3,12 @@
   "sources": [
     {
       "id": "openpsychometrics-swcpq",
-      "title": "Joey Tribbiani — Descriptive Personality Statistics",
-      "url": "https://www.openpsychometrics.org/tests/characters/stats/F/4/",
+      "title": "OpenPsychometrics — Statistical “Which Character” Personality Quiz",
+      "url": "https://openpsychometrics.org/tests/characters/data/",
       "dataset_url": "https://openpsychometrics.org/tests/characters/data/",
       "methodology_url": "https://openpsychometrics.org/tests/characters/documentation/",
       "license": "CC BY-NC-SA 4.0",
-      "limitations": "Crowd-sourced descriptive ratings, not a canonical or clinical assessment. Each descriptor has its own respondent count."
+      "limitations": "Crowd-sourced descriptive ratings, not a canonical or clinical assessment. Each descriptor has its own respondent count; ratings are evidence for curation, not SIM-30 scores."
     }
   ],
   "characters": [
@@ -18,6 +18,7 @@
       "work": "Friends",
       "format": "television sitcom",
       "portrayed_by": "Matt LeBlanc",
+      "source_page": "https://www.openpsychometrics.org/tests/characters/stats/F/4/",
       "assignments": [
         {
           "spectrum": "Extraversion",
@@ -53,8 +54,234 @@
               "scale": "1–100",
               "rank": 22,
               "ranked_characters": 2125,
-              "standard_deviation": 10.0,
+              "standard_deviation": 10,
               "respondents": 912
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jim-halpert",
+      "name": "Jim Halpert",
+      "work": "The Office",
+      "format": "television sitcom",
+      "portrayed_by": "John Krasinski",
+      "source_page": "https://openpsychometrics.org/tests/characters/stats/TO/3/",
+      "assignments": [
+        {
+          "spectrum": "Extraversion",
+          "level": 2,
+          "label": "Sociable",
+          "confidence": "high",
+          "rationale": "Jim leans clearly toward the social side without reaching Joey's exceptionally gregarious extreme. Crowd ratings place him at 71.5 for extroversion (544 raters), 77.0 for being social (321 raters), and 65.9 for being chatty (582 raters). This supports Level 2 Sociable rather than Level 1 Gregarious. These are curator interpretations of crowd-sourced descriptors, not official SIM-30 scores.",
+          "evidence": [
+            {
+              "source_id": "openpsychometrics-swcpq",
+              "descriptor": "extrovert (not introvert)",
+              "mean": 71.5,
+              "scale": "1–100",
+              "rank": 548,
+              "ranked_characters": 2125,
+              "standard_deviation": 25.3,
+              "respondents": 544
+            },
+            {
+              "source_id": "openpsychometrics-swcpq",
+              "descriptor": "social (not reclusive)",
+              "mean": 77,
+              "scale": "1–100",
+              "rank": 329,
+              "ranked_characters": 2125,
+              "standard_deviation": 22.4,
+              "respondents": 321
+            },
+            {
+              "source_id": "openpsychometrics-swcpq",
+              "descriptor": "chatty (not reserved)",
+              "mean": 65.9,
+              "scale": "1–100",
+              "rank": 653,
+              "ranked_characters": 2125,
+              "standard_deviation": 27.1,
+              "respondents": 582
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "samwise-gamgee",
+      "name": "Samwise Gamgee",
+      "work": "The Lord of the Rings",
+      "format": "novel and film character",
+      "portrayed_by": "Sean Astin (film adaptation)",
+      "source_page": "https://openpsychometrics.org/tests/characters/stats/LOTR/5/",
+      "assignments": [
+        {
+          "spectrum": "Extraversion",
+          "level": 3,
+          "label": "Amiable",
+          "confidence": "medium",
+          "rationale": "Sam's social-direction ratings cluster near the middle: introvert 61.4 (510 raters), social 59.1 (174 raters), and private 51.8 (498 raters). At the same time, warmth 91.4 (533 raters) and kindness 94.8 (525 raters) are strongly endorsed. That combination fits SIM-30's Level 3 Amiable: warm and approachable without a strong extraverted or reclusive extreme. The source does not rate the exact word “amiable,” so this is a reasoned curator mapping rather than a direct descriptor match.",
+          "evidence": [
+            {
+              "source_id": "openpsychometrics-swcpq",
+              "descriptor": "introvert (not extrovert)",
+              "mean": 61.4,
+              "scale": "1–100",
+              "rank": 556,
+              "ranked_characters": 2125,
+              "standard_deviation": 28.5,
+              "respondents": 510
+            },
+            {
+              "source_id": "openpsychometrics-swcpq",
+              "descriptor": "social (not reclusive)",
+              "mean": 59.1,
+              "scale": "1–100",
+              "rank": 866,
+              "ranked_characters": 2125,
+              "standard_deviation": 28.2,
+              "respondents": 174
+            },
+            {
+              "source_id": "openpsychometrics-swcpq",
+              "descriptor": "private (not gregarious)",
+              "mean": 51.8,
+              "scale": "1–100",
+              "rank": 1335,
+              "ranked_characters": 2125,
+              "standard_deviation": 28.9,
+              "respondents": 498
+            },
+            {
+              "source_id": "openpsychometrics-swcpq",
+              "descriptor": "warm (not cold)",
+              "mean": 91.4,
+              "scale": "1–100",
+              "rank": 32,
+              "ranked_characters": 2125,
+              "standard_deviation": 12.1,
+              "respondents": 533
+            },
+            {
+              "source_id": "openpsychometrics-swcpq",
+              "descriptor": "kind (not cruel)",
+              "mean": 94.8,
+              "scale": "1–100",
+              "rank": 26,
+              "ranked_characters": 2125,
+              "standard_deviation": 9.7,
+              "respondents": 525
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "neo",
+      "name": "Neo",
+      "work": "The Matrix",
+      "format": "film series",
+      "portrayed_by": "Keanu Reeves",
+      "source_page": "https://openpsychometrics.org/tests/characters/stats/M/1/",
+      "assignments": [
+        {
+          "spectrum": "Extraversion",
+          "level": 4,
+          "label": "Reserved",
+          "confidence": "high",
+          "rationale": "The exact reserved descriptor is strongly endorsed at 83.6 (490 raters), supported by an introvert rating of 78.5 (420 raters). This is a clear restrained-side profile, while the evidence is not as extreme as Elliot Alderson's Level 5 reclusive ratings. The assignment reflects communicative restraint and introversion, not an assumption that Neo is fully reclusive.",
+          "evidence": [
+            {
+              "source_id": "openpsychometrics-swcpq",
+              "descriptor": "reserved (not chatty)",
+              "mean": 83.6,
+              "scale": "1–100",
+              "rank": 141,
+              "ranked_characters": 2125,
+              "standard_deviation": 16.2,
+              "respondents": 490
+            },
+            {
+              "source_id": "openpsychometrics-swcpq",
+              "descriptor": "introvert (not extrovert)",
+              "mean": 78.5,
+              "scale": "1–100",
+              "rank": 148,
+              "ranked_characters": 2125,
+              "standard_deviation": 19.8,
+              "respondents": 420
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "elliot-alderson",
+      "name": "Elliot Alderson",
+      "work": "Mr. Robot",
+      "format": "television drama",
+      "portrayed_by": "Rami Malek",
+      "source_page": "https://www.openpsychometrics.org/tests/characters/stats/MR/1/",
+      "assignments": [
+        {
+          "spectrum": "Extraversion",
+          "level": 5,
+          "label": "Reclusive",
+          "confidence": "high",
+          "rationale": "Elliot has exceptionally strong agreement across directly relevant descriptors: introvert 97.6, private 96.6, withdrawn 96.2, reserved 95.6, and reclusive 94.3. The withdrawn descriptor has a smaller sample, but the other four ratings independently support the Level 5 pole.",
+          "evidence": [
+            {
+              "source_id": "openpsychometrics-swcpq",
+              "descriptor": "introvert (not extrovert)",
+              "mean": 97.6,
+              "scale": "1–100",
+              "rank": 1,
+              "ranked_characters": 2125,
+              "standard_deviation": 5,
+              "respondents": 58
+            },
+            {
+              "source_id": "openpsychometrics-swcpq",
+              "descriptor": "private (not gregarious)",
+              "mean": 96.6,
+              "scale": "1–100",
+              "rank": 1,
+              "ranked_characters": 2125,
+              "standard_deviation": 6.2,
+              "respondents": 51
+            },
+            {
+              "source_id": "openpsychometrics-swcpq",
+              "descriptor": "withdrawn (not outgoing)",
+              "mean": 96.2,
+              "scale": "1–100",
+              "rank": 1,
+              "ranked_characters": 2125,
+              "standard_deviation": 8.4,
+              "respondents": 17
+            },
+            {
+              "source_id": "openpsychometrics-swcpq",
+              "descriptor": "reserved (not chatty)",
+              "mean": 95.6,
+              "scale": "1–100",
+              "rank": 6,
+              "ranked_characters": 2125,
+              "standard_deviation": 7.5,
+              "respondents": 39
+            },
+            {
+              "source_id": "openpsychometrics-swcpq",
+              "descriptor": "reclusive (not social)",
+              "mean": 94.3,
+              "scale": "1–100",
+              "rank": 5,
+              "ranked_characters": 2125,
+              "standard_deviation": 10.6,
+              "respondents": 45
             }
           ]
         }
