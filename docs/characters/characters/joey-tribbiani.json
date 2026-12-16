@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "character": {
+    "id": "joey-tribbiani",
+    "name": "Joey Tribbiani",
+    "work": "Friends",
+    "format": "television sitcom",
+    "portrayed_by": "Matt LeBlanc",
+    "source_page": "https://www.openpsychometrics.org/tests/characters/stats/F/4/",
+    "name_fa": "جویی تریبیانی",
+    "source_materials": [
+      {
+        "title": "Friends",
+        "type": "television_series",
+        "creator": "David Crane and Marta Kauffman",
+        "year": 1994,
+        "role": "origin"
+      }
+    ],
+    "image": "assets/images/characters/joey-tribbiani.svg",
+    "image_credit": {
+      "type": "original",
+      "creator": "SIM-30 project",
+      "license": "CC0-1.0",
+      "notes": "Original vector portrait created for this project; not official character artwork."
+    }
+  }
+}

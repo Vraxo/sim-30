@@ -439,7 +439,7 @@
   async function loadDatabase() {
     try {
       const paths = [
-        "docs/characters/characters.json",
+        "docs/characters/index.json",
         "docs/characters/sources.json",
         "docs/characters/assignments/social.json",
         "docs/characters/assignments/internal.json",
@@ -450,17 +450,31 @@
       ));
       const failedResponse = responses.find((response) => !response.ok);
       if (failedResponse) throw new Error(`Character database request failed: ${failedResponse.status}`);
-      const [characterDatabase, sourceDatabase, ...assignmentDatabases] = await Promise.all(
+      const [characterIndex, sourceDatabase, ...assignmentDatabases] = await Promise.all(
         responses.map((response) => response.json())
       );
-      if (!Array.isArray(characterDatabase?.characters) ||
+      if (!Array.isArray(characterIndex?.characters) ||
           !Array.isArray(sourceDatabase?.sources) ||
           assignmentDatabases.length !== 3 ||
           assignmentDatabases.some((database) => !Array.isArray(database?.assignments))) {
         throw new Error("Character database has an unexpected structure.");
       }
-
-      const charactersById = new Map(characterDatabase.characters.map((character) => [character.id, character]));
+      const characterResponses = await Promise.all(characterIndex.characters.map((entry) =>
+        fetch(new URL(entry.path, document.baseURI), { cache: "no-cache" })
+      ));
+      const failedCharacter = characterResponses.find((response) => !response.ok);
+      if (failedCharacter) throw new Error(`Character record request failed: ${failedCharacter.status}`);
+      const characterRecords = await Promise.all(characterResponses.map((response) => response.json()));
+      const charactersById = new Map();
+      for (let index = 0; index < characterIndex.characters.length; index += 1) {
+        const entry = characterIndex.characters[index];
+        const character = characterRecords[index]?.character;
+        if (!entry?.id || typeof entry.path !== "string" || !character || character.id !== entry.id ||
+            charactersById.has(entry.id)) {
+          throw new Error("Character index contains duplicate, mismatched, or invalid records.");
+        }
+        charactersById.set(entry.id, character);
+      }
       for (const database of assignmentDatabases) {
         for (const entry of database.assignments) {
           const character = charactersById.get(entry.character_id);
