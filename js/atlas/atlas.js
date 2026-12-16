@@ -107,6 +107,7 @@
     }
     return value;
   };
+  const characterName = (character) => state.language === "fa" && character.name_fa ? character.name_fa : character.name;
   const sourceTypeLabel = (type) => {
     const keys = { television_series: "typeTelevisionSeries", novel: "typeNovel", film: "typeFilm", film_trilogy: "typeFilmTrilogy" };
     const key = keys[type];
@@ -243,7 +244,8 @@
 
     $("atlasCharacterGrid").innerHTML = matches.map((character) => {
       const assignments = validAssignments(character);
-      const initials = String(character.name || "?").split(/\s+/).slice(0, 2).map((part) => part[0] || "").join("").toUpperCase();
+      const displayName = characterName(character);
+      const initials = String(displayName || "?").split(/\s+/).slice(0, 2).map((part) => part[0] || "").join("").toUpperCase();
       const active = state.selectedCharacter === character.id;
       const tags = assignments.map((assignment) => {
         const question = questionFor(assignment.spectrum);
@@ -253,8 +255,7 @@
         <button class="atlas-character-card${active ? " is-selected" : ""}" type="button" data-character-id="${escapeHtml(character.id)}" aria-pressed="${active}">
           <span class="atlas-character-avatar" aria-hidden="true">${character.image ? `<img class="atlas-character-image" src="${escapeHtml(character.image)}" alt="" loading="lazy"><span class="atlas-character-initials" hidden>${escapeHtml(initials)}</span>` : escapeHtml(initials)}</span>
           <span class="atlas-character-content">
-            <strong>${escapeHtml(character.name)}</strong>
-            ${state.language === "fa" && character.name_fa ? `<span class="atlas-character-name-fa" lang="fa" dir="rtl">${escapeHtml(character.name_fa)}</span>` : ""}
+            <strong${state.language === "fa" ? ' lang="fa" dir="rtl"' : ""}>${escapeHtml(displayName)}</strong>
             <span class="atlas-character-work">${escapeHtml(character.work)}</span>
             <span class="atlas-character-tags">${tags}</span>
           </span>
@@ -333,8 +334,8 @@
     target.innerHTML = `
       <div class="atlas-detail-topline">
         <div class="atlas-detail-identity">
-          <span class="atlas-detail-avatar">${character.image ? `<img class="atlas-detail-image" src="${escapeHtml(character.image)}" alt="${escapeHtml(character.name)}" loading="lazy">` : ""}<span class="atlas-detail-initials" ${character.image ? "hidden" : ""} aria-hidden="true">${escapeHtml(String(character.name || "?").split(/\s+/).slice(0, 2).map((part) => part[0] || "").join("").toUpperCase())}</span></span>
-          <div><p class="eyebrow">${escapeHtml(t("profileFor"))}</p><h3>${escapeHtml(character.name)}</h3>${state.language === "fa" && character.name_fa ? `<p class="atlas-detail-name-fa" lang="fa" dir="rtl">${escapeHtml(character.name_fa)}</p>` : ""}</div>
+          <span class="atlas-detail-avatar">${character.image ? `<img class="atlas-detail-image" src="${escapeHtml(character.image)}" alt="${escapeHtml(characterName(character))}" loading="lazy">` : ""}<span class="atlas-detail-initials" ${character.image ? "hidden" : ""} aria-hidden="true">${escapeHtml(String(characterName(character) || "?").split(/\s+/).slice(0, 2).map((part) => part[0] || "").join("").toUpperCase())}</span></span>
+          <div><p class="eyebrow">${escapeHtml(t("profileFor"))}</p><h3${state.language === "fa" ? ' lang="fa" dir="rtl"' : ""}>${escapeHtml(characterName(character))}</h3></div>
         </div>
         <button class="atlas-close-button" type="button" id="atlasCloseCharacter">${escapeHtml(t("closeDetails"))} ×</button>
       </div>
@@ -401,7 +402,7 @@
         <article class="atlas-level-card">
           <span class="atlas-level-mark l${level}">${level}</span>
           <div class="atlas-level-name"><strong>${escapeHtml(label)}</strong><span>${escapeHtml(t("levelCovered"))}</span></div>
-          <button class="atlas-level-character" type="button" data-character-id="${escapeHtml(character.id)}"><strong>${escapeHtml(character.name)}</strong><span>${escapeHtml(character.work)}</span></button>
+          <button class="atlas-level-character" type="button" data-character-id="${escapeHtml(character.id)}"><strong${state.language === "fa" ? ' lang="fa" dir="rtl"' : ""}>${escapeHtml(characterName(character))}</strong><span>${escapeHtml(character.work)}</span></button>
           <span class="atlas-confidence confidence-${escapeHtml(assignment.confidence)}">${escapeHtml(confidenceLabel(assignment.confidence))}</span>
           ${bestEvidence ? `<small class="atlas-level-evidence">${escapeHtml(bestEvidence.descriptor)} · ${Number(bestEvidence.mean).toFixed(1)} / 100 · ${escapeHtml(t("sample", { count: Number(bestEvidence.respondents).toLocaleString() }))}</small>` : ""}
         </article>`;
