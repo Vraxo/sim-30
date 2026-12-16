@@ -36,7 +36,7 @@
       resultCount: "{count} results", browseLevel: "Explore level",
       mediumLabelShort: "Medium", coverageLabel: "Coverage",
       sourceMaterials: "Source materials", appearances: "Adaptations and appearances",
-      creator: "Creator", year: "Year", origin: "Original source", adaptation: "Adaptation"
+      creator: "Creator", year: "Year", origin: "Original source", adaptation: "Adaptation",\n      typeTelevisionSeries: "Television series", typeNovel: "Novel", typeFilm: "Film", typeFilmTrilogy: "Film trilogy"
     },
     fa: {
       assessmentNav: "ارزیابی", atlasNav: "اطلس شخصیت‌ها",
@@ -72,7 +72,7 @@
       resultCount: "{count} نتیجه", browseLevel: "مشاهدهٔ سطح",
       mediumLabelShort: "رسانه", coverageLabel: "پوشش",
       sourceMaterials: "منابع اصلی", appearances: "اقتباس‌ها و حضورها",
-      creator: "آفریننده", year: "سال", origin: "منبع اصلی", adaptation: "اقتباس"
+      creator: "آفریننده", year: "سال", origin: "منبع اصلی", adaptation: "اقتباس",\n      typeTelevisionSeries: "مجموعهٔ تلویزیونی", typeNovel: "رمان", typeFilm: "فیلم", typeFilmTrilogy: "سه‌گانهٔ سینمایی"
     }
   };
 
@@ -105,7 +105,7 @@
     }
     return value;
   };
-  const escapeHtml = (value) => String(value ?? "").replace(/[&<>"']/g, (character) => ({
+  const sourceTypeLabel = (type) => {\n    const keys = { television_series: "typeTelevisionSeries", novel: "typeNovel", film: "typeFilm", film_trilogy: "typeFilmTrilogy" };\n    const key = keys[type];\n    return key ? t(key) : String(type || "").replaceAll("_", " ");\n  };\n  const escapeHtml = (value) => String(value ?? "").replace(/[&<>"']/g, (character) => ({
     "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"
   })[character]);
   const validAssignments = (character) => (character.assignments || []).filter((assignment) =>
@@ -316,7 +316,7 @@
     const sourceMaterials = Array.isArray(character.source_materials) ? character.source_materials : [];
     const sourceMaterialsMarkup = sourceMaterials.map((item) => `
       <li><strong>${escapeHtml(item.title || "")}</strong>
-        <span>${escapeHtml(item.type || "")}</span>
+        <span>${escapeHtml(sourceTypeLabel(item.type))}</span>
         ${item.role ? `<span>${escapeHtml(t(item.role))}</span>` : ""}
         ${item.creator ? `<span>${escapeHtml(t("creator"))}: ${escapeHtml(item.creator)}</span>` : ""}
         ${item.year ? `<span>${escapeHtml(t("year"))}: ${escapeHtml(item.year)}</span>` : ""}
