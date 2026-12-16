@@ -38,11 +38,23 @@ for (const filePath of files) {
 
   const sourceUrl = character.image;
   try {
-    const response = await fetch(sourceUrl, {
+    const requestHeaders = {
+      "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+      "Referer": "https://ben10.fandom.com/",
+      "Origin": "https://ben10.fandom.com"
+    };
+    let response = await fetch(sourceUrl, {
       redirect: "follow",
       signal: AbortSignal.timeout(30000),
-      headers: { "User-Agent": "SIM-30-Character-Atlas/1.0 (local asset archival)" }
+      headers: requestHeaders
     });
+    if (!response.ok) {
+      response = await fetch("https://images.weserv.nl/?url=" + encodeURIComponent(sourceUrl), {
+        redirect: "follow",
+        signal: AbortSignal.timeout(30000),
+        headers: requestHeaders
+      });
+    }
     if (!response.ok) throw new Error("HTTP " + response.status);
     const mime = (response.headers.get("content-type") || "").split(";")[0].trim().toLowerCase();
     const extension = extensions.get(mime);
