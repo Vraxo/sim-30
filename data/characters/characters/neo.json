@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "character": {
+    "id": "neo",
+    "name": "Neo",
+    "work": "The Matrix",
+    "format": "film series",
+    "portrayed_by": "Keanu Reeves",
+    "source_page": "https://openpsychometrics.org/tests/characters/stats/M/1/",
+    "name_fa": "نئو",
+    "source_materials": [
+      {
+        "title": "The Matrix",
+        "type": "film",
+        "creator": "Lana and Lilly Wachowski",
+        "year": 1999,
+        "role": "origin"
+      }
+    ],
+    "image": "assets/images/characters/neo.svg",
+    "image_credit": {
+      "type": "original",
+      "creator": "SIM-30 project",
+      "license": "CC0-1.0",
+      "notes": "Original vector portrait created for this project; not official character artwork."
+    }
+  }
+}

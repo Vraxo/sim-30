@@ -439,17 +439,17 @@
   async function loadDatabase() {
     try {
       const paths = [
-        "docs/characters/index.json",
-        "docs/characters/sources.json",
-        "docs/characters/assignments/social.json",
-        "docs/characters/assignments/internal.json",
-        "docs/characters/assignments/mind.json"
+        "data/characters/index.json",
+        "data/characters/sources.json",
+        "data/characters/assignments/social.json",
+        "data/characters/assignments/internal.json",
+        "data/characters/assignments/mind.json"
       ];
       const responses = await Promise.all(paths.map((path) =>
         fetch(new URL(path, document.baseURI), { cache: "no-cache" })
       ));
       const failedResponse = responses.find((response) => !response.ok);
-      if (failedResponse) throw new Error(`Character database request failed: ${failedResponse.status}`);
+      if (failedResponse) throw new Error(`Character database request failed: ${failedResponse.status} (${failedResponse.url})`);
       const [characterIndex, sourceDatabase, ...assignmentDatabases] = await Promise.all(
         responses.map((response) => response.json())
       );
@@ -463,7 +463,7 @@
         fetch(new URL(entry.path, document.baseURI), { cache: "no-cache" })
       ));
       const failedCharacter = characterResponses.find((response) => !response.ok);
-      if (failedCharacter) throw new Error(`Character record request failed: ${failedCharacter.status}`);
+      if (failedCharacter) throw new Error(`Character record request failed: ${failedCharacter.status} (${failedCharacter.url})`);
       const characterRecords = await Promise.all(characterResponses.map((response) => response.json()));
       const charactersById = new Map();
       for (let index = 0; index < characterIndex.characters.length; index += 1) {

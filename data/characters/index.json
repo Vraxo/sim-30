@@ -1,0 +1,45 @@
+{
+  "schema_version": 2,
+  "characters": [
+    {
+      "id": "joey-tribbiani",
+      "path": "data/characters/characters/joey-tribbiani.json"
+    },
+    {
+      "id": "jim-halpert",
+      "path": "data/characters/characters/jim-halpert.json"
+    },
+    {
+      "id": "samwise-gamgee",
+      "path": "data/characters/characters/samwise-gamgee.json"
+    },
+    {
+      "id": "neo",
+      "path": "data/characters/characters/neo.json"
+    },
+    {
+      "id": "elliot-alderson",
+      "path": "data/characters/characters/elliot-alderson.json"
+    },
+    {
+      "id": "miranda-priestly",
+      "path": "data/characters/characters/miranda-priestly.json"
+    },
+    {
+      "id": "steve-rogers-mcu",
+      "path": "data/characters/characters/steve-rogers-mcu.json"
+    },
+    {
+      "id": "data-tng",
+      "path": "data/characters/characters/data-tng.json"
+    },
+    {
+      "id": "waymond-wang",
+      "path": "data/characters/characters/waymond-wang.json"
+    },
+    {
+      "id": "milhouse-van-houten",
+      "path": "data/characters/characters/milhouse-van-houten.json"
+    }
+  ]
+}
