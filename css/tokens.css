@@ -1,0 +1,16 @@
+:root {
+  color-scheme: dark;
+  --page: #101114;
+  --surface: #17181d;
+  --surface-raised: #1d1f25;
+  --line: #2d3038;
+  --ink: #f3f1ec;
+  --muted: #858793;
+  --purple: #b9a5ff;
+  --purple-wash: rgba(185, 165, 255, .12);
+  --red: #ff6688;
+  --orange: #f99a6a;
+  --yellow: #f5d66e;
+  --green: #a8d886;
+  --cyan: #72d2df;
+}
