@@ -1,5 +1,5 @@
 /* Bilingual SIM-30 assessment content. Stable English IDs keep scores language-independent. */
-const QUESTIONS = [
+export const QUESTIONS = [
   {
     "id": "Extraversion",
     "category": "Social",
@@ -751,3 +751,6 @@ const QUESTIONS = [
     }
   }
 ];
+
+// Keep the question catalogue available to the Atlas while exposing it as a module.
+window.QUESTIONS = QUESTIONS;
