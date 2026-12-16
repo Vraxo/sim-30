@@ -243,23 +243,15 @@
     }
 
     $("atlasCharacterGrid").innerHTML = matches.map((character) => {
-      const assignments = validAssignments(character);
       const displayName = characterName(character);
-      const initials = String(displayName || "?").split(/\s+/).slice(0, 2).map((part) => part[0] || "").join("").toUpperCase();
+      const initials = String(displayName || "?").split(/\\s+/).slice(0, 2).map((part) => part[0] || "").join("").toUpperCase();
       const active = state.selectedCharacter === character.id;
-      const tags = assignments.map((assignment) => {
-        const question = questionFor(assignment.spectrum);
-        return `<span class="atlas-trait-tag"><b>${assignment.level}</b> ${escapeHtml(question ? levelLabel(question, assignment.level) : assignment.label)}</span>`;
-      }).join("");
       return `
         <button class="atlas-character-card${active ? " is-selected" : ""}" type="button" data-character-id="${escapeHtml(character.id)}" aria-pressed="${active}">
           <span class="atlas-character-avatar" aria-hidden="true">${character.image ? `<img class="atlas-character-image" src="${escapeHtml(character.image)}" alt="" loading="lazy"><span class="atlas-character-initials" hidden>${escapeHtml(initials)}</span>` : escapeHtml(initials)}</span>
           <span class="atlas-character-content">
             <strong${state.language === "fa" ? ' lang="fa" dir="rtl"' : ""}>${escapeHtml(displayName)}</strong>
-            <span class="atlas-character-work">${escapeHtml(character.work)}</span>
-            <span class="atlas-character-tags">${tags}</span>
           </span>
-          <span class="atlas-card-arrow" aria-hidden="true">↗</span>
         </button>`;
     }).join("");
     bindImageFallbacks($("atlasCharacterGrid"));

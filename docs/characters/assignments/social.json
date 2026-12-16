@@ -861,6 +861,566 @@
           }
         ]
       }
+    },
+    {
+      "character_id": "azula",
+      "assignment": {
+        "spectrum": "Competition",
+        "level": 1,
+        "label": "Cutthroat",
+        "confidence": "high",
+        "rationale": "Azula is an unusually clear extreme competitor: the crowd dataset places her near the top of all rated characters for competitive, with equally extreme driven and overachiever ratings. Her canonical pursuit of victory and control routinely treats rivals and allies as instruments, making Cutthroat a better fit than ordinary ambition. This remains a curator mapping from crowd-sourced descriptors, not an official SIM-30 score.",
+        "evidence": [
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "competitive (not cooperative)",
+            "mean": 97.5,
+            "scale": "1–100",
+            "rank": 5,
+            "ranked_characters": 2125,
+            "standard_deviation": 6.5,
+            "respondents": 499
+          },
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "driven (not unambitious)",
+            "mean": 96.8,
+            "scale": "1–100",
+            "rank": 8,
+            "ranked_characters": 2125,
+            "standard_deviation": 8.3,
+            "respondents": 501
+          },
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "overachiever (not underachiever)",
+            "mean": 96.8,
+            "scale": "1–100",
+            "rank": 4,
+            "ranked_characters": 2125,
+            "standard_deviation": 6.5,
+            "respondents": 123
+          }
+        ]
+      }
+    },
+    {
+      "character_id": "pete-mitchell",
+      "assignment": {
+        "spectrum": "Competition",
+        "level": 2,
+        "label": "Ambitious",
+        "confidence": "high",
+        "rationale": "Pete's competitive streak is pronounced, but it is expressed primarily as personal drive, achievement, and the desire to excel rather than the ruthless exploitation that defines Azula. The dataset rates him clearly above the midpoint for ambitious and competitive, supported by a strong driven rating. His later growth toward teamwork does not erase the persistent ambition that characterizes him.",
+        "evidence": [
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "ambitious (not realistic)",
+            "mean": 82.2,
+            "scale": "1–100",
+            "rank": 193,
+            "ranked_characters": 2125,
+            "standard_deviation": 23,
+            "respondents": 89
+          },
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "competitive (not cooperative)",
+            "mean": 78.4,
+            "scale": "1–100",
+            "rank": 492,
+            "ranked_characters": 2125,
+            "standard_deviation": 24.4,
+            "respondents": 104
+          },
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "driven (not unambitious)",
+            "mean": 87.1,
+            "scale": "1–100",
+            "rank": 384,
+            "ranked_characters": 2125,
+            "standard_deviation": 19.1,
+            "respondents": 82
+          }
+        ]
+      }
+    },
+    {
+      "character_id": "angela-moss",
+      "assignment": {
+        "spectrum": "Competition",
+        "level": 3,
+        "label": "Cooperative",
+        "confidence": "medium",
+        "rationale": "Angela's competitive rating is almost exactly at the scale midpoint, and her selfishness rating is similarly close to neutral. Her characterization includes both self-advancement and meaningful cooperation with people close to her, rather than a defining drive to dominate or a consistently self-effacing approach. The direct competition sample is small and variable, so this is a provisional midpoint interpretation rather than a strong claim that she is exceptionally cooperative.",
+        "evidence": [
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "competitive (not cooperative)",
+            "mean": 52,
+            "scale": "1–100",
+            "rank": 1282,
+            "ranked_characters": 2125,
+            "standard_deviation": 33.2,
+            "respondents": 34
+          },
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "selfish (not altruistic)",
+            "mean": 52.8,
+            "scale": "1–100",
+            "rank": 849,
+            "ranked_characters": 2125,
+            "standard_deviation": 28.6,
+            "respondents": 49
+          },
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "moderate (not extreme)",
+            "mean": 52.8,
+            "scale": "1–100",
+            "rank": 698,
+            "ranked_characters": 2125,
+            "standard_deviation": 32.1,
+            "respondents": 46
+          }
+        ]
+      }
+    },
+    {
+      "character_id": "derrial-book",
+      "assignment": {
+        "spectrum": "Competition",
+        "level": 4,
+        "label": "Supportive",
+        "confidence": "medium",
+        "rationale": "Book's characteristic contribution is to support, guide, and care for the people around him rather than to compete with them. His supportive rating is reinforced by a strong cooperative score with a much larger sample, plus nurturing and giving ratings. The direct supportive sample is modest, so confidence remains medium.",
+        "evidence": [
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "supportive (not catty)",
+            "mean": 86.5,
+            "scale": "1–100",
+            "rank": 119,
+            "ranked_characters": 2125,
+            "standard_deviation": 12,
+            "respondents": 20
+          },
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "cooperative (not competitive)",
+            "mean": 86.4,
+            "scale": "1–100",
+            "rank": 33,
+            "ranked_characters": 2125,
+            "standard_deviation": 15.6,
+            "respondents": 364
+          },
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "nurturing (not poisonous)",
+            "mean": 87,
+            "scale": "1–100",
+            "rank": 98,
+            "ranked_characters": 2125,
+            "standard_deviation": 13.5,
+            "respondents": 145
+          },
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "giving (not receiving)",
+            "mean": 86.7,
+            "scale": "1–100",
+            "rank": 74,
+            "ranked_characters": 2125,
+            "standard_deviation": 15.9,
+            "respondents": 79
+          }
+        ]
+      }
+    },
+    {
+      "character_id": "janet-good-place",
+      "assignment": {
+        "spectrum": "Competition",
+        "level": 5,
+        "label": "Altruistic",
+        "confidence": "high",
+        "rationale": "Janet is a strong Level 5 representative: the dataset directly rates her highly for altruism, with substantial respondent counts, and corroborates this with giving, generosity, and cooperation. Her defining role is to help others without pursuing personal advantage, making Altruistic more precise than merely supportive.",
+        "evidence": [
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "altruistic (not selfish)",
+            "mean": 86.8,
+            "scale": "1–100",
+            "rank": 57,
+            "ranked_characters": 2125,
+            "standard_deviation": 17.1,
+            "respondents": 244
+          },
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "giving (not receiving)",
+            "mean": 92.2,
+            "scale": "1–100",
+            "rank": 6,
+            "ranked_characters": 2125,
+            "standard_deviation": 14.7,
+            "respondents": 95
+          },
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "cooperative (not competitive)",
+            "mean": 86,
+            "scale": "1–100",
+            "rank": 35,
+            "ranked_characters": 2125,
+            "standard_deviation": 21.2,
+            "respondents": 127
+          },
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "generous (not stingy)",
+            "mean": 86.2,
+            "scale": "1–100",
+            "rank": 88,
+            "ranked_characters": 2125,
+            "standard_deviation": 17.3,
+            "respondents": 138
+          }
+        ]
+      }
+    },
+    {
+      "character_id": "joffrey-baratheon",
+      "assignment": {
+        "spectrum": "Antagonism",
+        "level": 1,
+        "label": "Combative",
+        "confidence": "high",
+        "rationale": "Joffrey is an unusually clear Level 1 extreme: quarrelsomeness and cruelty both rank at the very top of the character dataset, with strong corroboration from competitive, unfriendly, and ferocious ratings. This supports Combative rather than merely difficult or antagonistic. Crowd-sourced descriptors support a curator interpretation, not an official SIM-30 score.",
+        "evidence": [
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "quarrelsome (not warm)",
+            "mean": 98.4,
+            "scale": "1–100",
+            "rank": 1,
+            "ranked_characters": 2125,
+            "standard_deviation": 5.3,
+            "respondents": 287
+          },
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "cruel (not kind)",
+            "mean": 98.6,
+            "scale": "1–100",
+            "rank": 1,
+            "ranked_characters": 2125,
+            "standard_deviation": 6.4,
+            "respondents": 268
+          },
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "competitive (not cooperative)",
+            "mean": 95.8,
+            "scale": "1–100",
+            "rank": 22,
+            "ranked_characters": 2125,
+            "standard_deviation": 10.9,
+            "respondents": 272
+          },
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "unfriendly (not friendly)",
+            "mean": 96.2,
+            "scale": "1–100",
+            "rank": 9,
+            "ranked_characters": 2125,
+            "standard_deviation": 8.7,
+            "respondents": 33
+          },
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "ferocious (not pacifist)",
+            "mean": 95.7,
+            "scale": "1–100",
+            "rank": 9,
+            "ranked_characters": 2125,
+            "standard_deviation": 11.1,
+            "respondents": 254
+          }
+        ]
+      }
+    },
+    {
+      "character_id": "gregory-house",
+      "assignment": {
+        "spectrum": "Antagonism",
+        "level": 2,
+        "label": "Antagonistic",
+        "confidence": "medium",
+        "rationale": "House consistently leans toward antagonistic interaction: quarrelsomeness, rudeness, unfriendliness, coldness, and judgmental behaviour are all strongly endorsed. The scores are elevated but do not reach Joffrey's extreme, making Level 2 the better fit. This remains a curator mapping from crowd ratings and canonical behaviour, not an official SIM-30 score.",
+        "evidence": [
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "quarrelsome (not warm)",
+            "mean": 89.8,
+            "scale": "1–100",
+            "rank": 80,
+            "ranked_characters": 2125,
+            "standard_deviation": 15.7,
+            "respondents": 60
+          },
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "unfriendly (not friendly)",
+            "mean": 88,
+            "scale": "1–100",
+            "rank": 53,
+            "ranked_characters": 2125,
+            "standard_deviation": 15.5,
+            "respondents": 21
+          },
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "rude (not respectful)",
+            "mean": 87.6,
+            "scale": "1–100",
+            "rank": 61,
+            "ranked_characters": 2125,
+            "standard_deviation": 16.4,
+            "respondents": 79
+          },
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "competitive (not cooperative)",
+            "mean": 91.7,
+            "scale": "1–100",
+            "rank": 98,
+            "ranked_characters": 2125,
+            "standard_deviation": 11.2,
+            "respondents": 68
+          },
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "cold (not warm)",
+            "mean": 87.4,
+            "scale": "1–100",
+            "rank": 81,
+            "ranked_characters": 2125,
+            "standard_deviation": 12.5,
+            "respondents": 83
+          },
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "judgemental (not accepting)",
+            "mean": 89.1,
+            "scale": "1–100",
+            "rank": 103,
+            "ranked_characters": 2125,
+            "standard_deviation": 20.3,
+            "respondents": 77
+          }
+        ]
+      }
+    },
+    {
+      "character_id": "jean-luc-picard",
+      "assignment": {
+        "spectrum": "Antagonism",
+        "level": 3,
+        "label": "Diplomatic",
+        "confidence": "medium",
+        "rationale": "Picard is a considered midpoint representative because his defining interpersonal skill is measured diplomacy: he listens, negotiates, and seeks workable resolutions between opposing parties rather than defaulting to conflict or self-sacrifice. His cooperative and patient ratings support that reading, while the direct samples are small. The level is a reasoned curator interpretation, not a direct descriptor conversion or official SIM-30 score.",
+        "evidence": [
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "cooperative (not competitive)",
+            "mean": 76.8,
+            "scale": "1–100",
+            "rank": 156,
+            "ranked_characters": 2125,
+            "standard_deviation": 19.5,
+            "respondents": 23
+          },
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "warm (not quarrelsome)",
+            "mean": 63.5,
+            "scale": "1–100",
+            "rank": 557,
+            "ranked_characters": 2125,
+            "standard_deviation": 30.4,
+            "respondents": 31
+          },
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "gracious (not feisty)",
+            "mean": 59.4,
+            "scale": "1–100",
+            "rank": 351,
+            "ranked_characters": 2125,
+            "standard_deviation": 27.5,
+            "respondents": 24
+          },
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "patient (not impatient)",
+            "mean": 75.9,
+            "scale": "1–100",
+            "rank": 145,
+            "ranked_characters": 2125,
+            "standard_deviation": 21.6,
+            "respondents": 27
+          }
+        ]
+      }
+    },
+    {
+      "character_id": "deanna-troi",
+      "assignment": {
+        "spectrum": "Antagonism",
+        "level": 4,
+        "label": "Compassion",
+        "confidence": "high",
+        "rationale": "Troi's interpersonal stance is strongly compassionate rather than combative: the empath descriptor is exceptionally high, supported by kindness, gentleness, nurturing, warmth, and cooperation. Level 4 captures her consistent compassionate orientation without collapsing it into the fully cooperative extreme represented by Samwell Tarly. These crowd ratings support a curator interpretation, not an official SIM-30 score.",
+        "evidence": [
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "empath (not psychopath)",
+            "mean": 97.1,
+            "scale": "1–100",
+            "rank": 1,
+            "ranked_characters": 2125,
+            "standard_deviation": 8.5,
+            "respondents": 100
+          },
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "kind (not cruel)",
+            "mean": 94,
+            "scale": "1–100",
+            "rank": 39,
+            "ranked_characters": 2125,
+            "standard_deviation": 9.7,
+            "respondents": 21
+          },
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "gentle (not harsh)",
+            "mean": 92.5,
+            "scale": "1–100",
+            "rank": 24,
+            "ranked_characters": 2125,
+            "standard_deviation": 7.9,
+            "respondents": 31
+          },
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "nurturing (not poisonous)",
+            "mean": 89.4,
+            "scale": "1–100",
+            "rank": 54,
+            "ranked_characters": 2125,
+            "standard_deviation": 20.6,
+            "respondents": 16
+          },
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "warm (not cold)",
+            "mean": 90,
+            "scale": "1–100",
+            "rank": 46,
+            "ranked_characters": 2125,
+            "standard_deviation": 13.8,
+            "respondents": 22
+          },
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "cooperative (not competitive)",
+            "mean": 80.6,
+            "scale": "1–100",
+            "rank": 93,
+            "ranked_characters": 2125,
+            "standard_deviation": 20.9,
+            "respondents": 16
+          }
+        ]
+      }
+    },
+    {
+      "character_id": "samwell-tarly",
+      "assignment": {
+        "spectrum": "Antagonism",
+        "level": 5,
+        "label": "Cooperation",
+        "confidence": "high",
+        "rationale": "Samwell is a strong Level 5 representative: cooperation is directly rated at 92.0, and kindness, loyalty, warmth, and supportiveness reinforce a consistently other-oriented stance. His actions repeatedly prioritize helping and protecting others over confrontation or personal advantage. The assignment is a curator interpretation of crowd-sourced descriptors, not an official SIM-30 score.",
+        "evidence": [
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "cooperative (not competitive)",
+            "mean": 92,
+            "scale": "1–100",
+            "rank": 4,
+            "ranked_characters": 2125,
+            "standard_deviation": 12.7,
+            "respondents": 254
+          },
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "kind (not cruel)",
+            "mean": 97.4,
+            "scale": "1–100",
+            "rank": 4,
+            "ranked_characters": 2125,
+            "standard_deviation": 6.2,
+            "respondents": 272
+          },
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "loyal (not traitorous)",
+            "mean": 96.8,
+            "scale": "1–100",
+            "rank": 6,
+            "ranked_characters": 2125,
+            "standard_deviation": 7.8,
+            "respondents": 270
+          },
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "warm (not cold)",
+            "mean": 92.4,
+            "scale": "1–100",
+            "rank": 28,
+            "ranked_characters": 2125,
+            "standard_deviation": 13.4,
+            "respondents": 246
+          },
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "supportive (not catty)",
+            "mean": 93,
+            "scale": "1–100",
+            "rank": 13,
+            "ranked_characters": 2125,
+            "standard_deviation": 9.8,
+            "respondents": 27
+          },
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "heroic (not villainous)",
+            "mean": 90.8,
+            "scale": "1–100",
+            "rank": 96,
+            "ranked_characters": 2125,
+            "standard_deviation": 12.5,
+            "respondents": 281
+          }
+        ]
+      }
     }
   ]
 }

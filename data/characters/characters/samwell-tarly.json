@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "character": {
+    "id": "samwell-tarly",
+    "name": "Samwell Tarly",
+    "name_fa": "سمول تارلی",
+    "work": "Game of Thrones",
+    "format": "fantasy television series character",
+    "portrayed_by": "John Bradley",
+    "source_page": "https://openpsychometrics.org/tests/characters/stats/GOT/7/",
+    "source_materials": [
+      {
+        "title": "A Song of Ice and Fire",
+        "type": "novel_series",
+        "creator": "George R. R. Martin",
+        "year": 1996,
+        "role": "origin"
+      },
+      {
+        "title": "Game of Thrones",
+        "type": "television_series",
+        "creator": "David Benioff and D. B. Weiss",
+        "year": 2011,
+        "role": "adaptation"
+      }
+    ],
+    "image": "https://images3.alphacoders.com/868/868565.jpg",
+    "image_credit": {
+      "type": "third-party-web-image",
+      "creator": "Wallpaper Abyss / Alpha Coders",
+      "source": "https://wall.alphacoders.com/big.php?i=868565",
+      "license": "Copyright status and reuse permission not verified; image remains the property of its respective rights holder.",
+      "notes": "Externally hosted editorial image for Samwell Tarly. The project does not claim ownership or a reuse license. Replace if the host removes the image or permission is required."
+    }
+  }
+}
