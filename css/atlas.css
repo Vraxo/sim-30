@@ -450,3 +450,30 @@
   .atlas-spectrum-layout { grid-template-columns: 1fr; }
   .atlas-spectrum-grid { max-height: 320px; }
 }
+
+/* Complete 30-point character profiles */
+.atlas-profile-categories { display: grid; gap: 20px; margin-top: 12px; }
+.atlas-profile-category { min-width: 0; }
+.atlas-profile-category > h4 { margin: 0 0 8px; color: var(--purple); font-size: 11px; font-weight: 800; letter-spacing: .06em; text-transform: uppercase; }
+.atlas-profile-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 245px), 1fr)); column-gap: 22px; }
+.atlas-profile-score { display: grid; grid-template-columns: minmax(0, 1fr) 28px minmax(0, .9fr); align-items: center; gap: 9px; min-width: 0; min-height: 36px; border-bottom: 1px solid rgba(130,126,145,.18); }
+.atlas-profile-dimension { overflow: hidden; color: var(--ink); font-size: 11px; font-weight: 600; text-overflow: ellipsis; white-space: nowrap; }
+.atlas-profile-dimension.is-persian, .atlas-profile-score-label.is-persian { text-align: right; }
+.atlas-profile-score-mark { display: grid; width: 25px; height: 25px; place-items: center; border-radius: 6px; color: #201e24; font-size: 10px; font-weight: 900; }
+.atlas-profile-score-mark.l1 { background: var(--red); }
+.atlas-profile-score-mark.l2 { background: var(--orange); }
+.atlas-profile-score-mark.l3 { background: var(--yellow); }
+.atlas-profile-score-mark.l4 { background: var(--green); }
+.atlas-profile-score-mark.l5 { background: var(--cyan); }
+.atlas-profile-score-label { overflow: hidden; color: #a6a2af; font-size: 10px; text-overflow: ellipsis; white-space: nowrap; }
+.atlas-profile-heading { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-top: 20px; }
+.atlas-profile-heading > span { color: var(--purple); font-size: 10px; font-weight: 800; }
+.atlas-spectrum-members { display: flex; min-width: 0; flex-wrap: wrap; gap: 5px 13px; grid-column: 3 / -1; }
+.atlas-spectrum-members .atlas-level-character { padding: 3px 0; }
+.atlas-mini-levels .atlas-mini-level { min-width: 23px; width: auto; padding: 0 2px; }
+.atlas-score-level { grid-template-columns: 29px minmax(100px, .7fr) minmax(0, 2fr); align-items: start; }
+.atlas-score-level.is-uncovered { grid-template-columns: 29px minmax(100px, .7fr) minmax(0, 2fr); }
+@media (max-width: 560px) {
+  .atlas-score-level, .atlas-score-level.is-uncovered { grid-template-columns: 29px minmax(0, 1fr); }
+  .atlas-spectrum-members { grid-column: 2 / -1; }
+}
