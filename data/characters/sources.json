@@ -9,11 +9,32 @@
       "limitations": "Script draft may differ from released film; page locators refer to this copy."
     },
     {
+      "id": "ben10-community-image-hosts",
+      "title": "Third-party Ben 10 character image hosts and aggregators",
+      "url": "https://www.pinterest.com/",
+      "license": "Mixed and unverified; individual image rights remain with their respective creators and rights holders.",
+      "limitations": "Includes selected image URLs hosted by Pinterest, PNGEgg, PNGWing, Clip Cafe, TVTropes, Ranker, MyCast, Spriters Resource, X, and other community sources. Provenance only; this record is not a license grant."
+    },
+    {
+      "id": "ben10-fandom-character-images",
+      "title": "Ben 10 Wiki and related Fandom image files",
+      "url": "https://ben10.fandom.com/wiki/Category:Characters",
+      "license": "Community wiki images; rights vary by file and underlying Cartoon Network artwork.",
+      "limitations": "Used for selected portrait files hosted on Fandom image CDNs. Fan-wiki hosting does not itself grant a general reuse license."
+    },
+    {
       "id": "ben10-franchise-character-reference",
       "title": "Wikipedia — List of Ben 10 characters",
       "url": "https://en.wikipedia.org/wiki/List_of_Ben_10_characters",
       "license": "Reference only.",
       "limitations": "Used to establish the main and recurring cast across the five television series and films. The page carries a citations-needed notice; it is a roster cross-check, not an authority for SIM-30 scores."
+    },
+    {
+      "id": "ben10-hawkdown-character-art",
+      "title": "TheHawkDown — Ben 10 character illustrations",
+      "url": "https://www.thehawkdown.com/characters-1",
+      "license": "Third-party character artwork; reuse permissions not established by this catalog.",
+      "limitations": "Used for selected Ben 10 character portrait URLs, including Rook Blonko, Professor Paradox, Tetrax Shard, Dr. Animo, Hex, and Zs'Skayr. Confirm reuse rights before redistribution."
     },
     {
       "id": "ben10-omniverse-cast-reference",
