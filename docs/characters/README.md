@@ -8,19 +8,37 @@ This database is designed to fill the **150 individual level cells** in SIM-30 (
 2. **Evidence every assignment.** Each character may cover several levels, but each spectrum assignment needs its own rationale and supporting evidence.
 3. **Do not invent completeness.** A spectrum omitted from a character record is unassessed. It is not Level 3, and it must not count toward coverage.
 4. **Distinguish evidence from interpretation.** Published or crowd-sourced character ratings can support an assignment, but translating them into a SIM-30 level remains a curatorial judgment.
-5. **Prefer converging evidence.** An exact descriptor match is strongest when supported by related descriptors or recurring canonical behaviour. Record the source, metric, sample size, and limitations.
+5. **Prefer converging evidence.** An exact descriptor match is strongest when supported by related descriptors or recurring canonical behaviour. Record the source, metric, sample size, rank, and standard deviation.
 6. **Avoid redundant additions.** A new character should fill an uncovered cell or materially improve the evidence for a weakly supported cell.
 
-## Data layout
+## Level calibration
 
-- `characters.json` is the source of truth. It stores character identity, level assignments, evidence, and source references.
-- `coverage.md` is the human-readable 30 × 5 coverage ledger. Update it whenever `characters.json` changes.
-- The existing `docs/profiles/*.txt` files are chart-generator examples. They are not counted as curated database entries until their individual ratings have been reviewed and sourced.
+- **Levels 1 and 5:** require strong evidence for an extreme descriptor, ideally supported by other relevant measures.
+- **Levels 2 and 4:** represent a clear directional lean that does not reach the corresponding extreme.
+- **Level 3:** should genuinely sit near the midpoint. For Extraversion, the SIM-30 label *Amiable* also implies warmth and approachability, so a midpoint social score should be considered alongside interpersonal descriptors.
+- There are no universal numeric cutoffs translating external scores into SIM-30 levels. Assignments are curatorial interpretations, not direct conversions.
 
 ## Confidence
 
 - **High:** a direct descriptor or very close equivalent is rated for the character, with corroborating evidence.
 - **Medium:** several relevant sources support the level, but no direct matching rating exists.
-- **Low:** the assignment is plausible but rests on limited, ambiguous, or conflicting evidence. Low-confidence assignments should not be used to claim a cell is covered.
+- **Low:** the assignment is plausible but rests on limited, ambiguous, or conflicting evidence. Low-confidence assignments do not count toward coverage.
 
-The current entry establishes the first cell: **Extraversion — Level 1 (Gregarious)**. The other 29 spectrums for that character remain unassessed.
+## Data layout
+
+- `characters.json` is the source of truth. It stores character identity, level assignments, evidence, and source references.
+- Each character's `source_page` points to their individual external statistics page. The shared source entry documents the dataset and methodology.
+- `coverage.md` is the human-readable 30 × 5 coverage ledger. Update it whenever `characters.json` changes.
+- The existing `docs/profiles/*.txt` files are chart-generator examples. They are not counted as curated database entries until their individual ratings have been reviewed and sourced.
+
+## Current state
+
+All five Extraversion levels now have an initial representative:
+
+1. Level 1 — Joey Tribbiani: Gregarious
+2. Level 2 — Jim Halpert: Sociable
+3. Level 3 — Samwise Gamgee: Amiable (medium confidence)
+4. Level 4 — Neo: Reserved
+5. Level 5 — Elliot Alderson: Reclusive
+
+The other 25 spectrums remain unassessed. This is the first completed spectrum, not a complete character catalogue.
