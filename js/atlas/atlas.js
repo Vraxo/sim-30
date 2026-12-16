@@ -519,10 +519,13 @@ import { CATEGORY_ORDER } from "../assessment/copy.js";
       const profileModel = await modelResponse.json();
       const modelDimensions = profileModel?.dimensions?.map((dimension) => dimension.id) || [];
       const questionDimensions = allQuestions().map((question) => question.id);
-      if (profileModel?.version !== 1 ||
-          modelDimensions.length !== 30 ||
+      const supportedProfileModelVersion = 2;
+      if (profileModel?.version !== supportedProfileModelVersion) {
+        throw new Error(`Unsupported profile model version: ${profileModel?.version ?? "missing"}.`);
+      }
+      if (modelDimensions.length !== 30 ||
           modelDimensions.join("|") !== questionDimensions.join("|")) {
-        throw new Error("Profile model and SIM-30 question catalogue do not match.");
+        throw new Error("Profile model dimensions and SIM-30 question catalogue do not match.");
       }
 
       const characterResponses = await Promise.all(characterIndex.characters.map((entry) =>
