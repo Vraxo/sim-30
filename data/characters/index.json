@@ -18,12 +18,20 @@
       "path": "data/characters/characters/data-tng.json"
     },
     {
+      "id": "deanna-troi",
+      "path": "data/characters/characters/deanna-troi.json"
+    },
+    {
       "id": "derrial-book",
       "path": "data/characters/characters/derrial-book.json"
     },
     {
       "id": "elliot-alderson",
       "path": "data/characters/characters/elliot-alderson.json"
+    },
+    {
+      "id": "gregory-house",
+      "path": "data/characters/characters/gregory-house.json"
     },
     {
       "id": "janet-good-place",
@@ -40,6 +48,10 @@
     {
       "id": "joey-tribbiani",
       "path": "data/characters/characters/joey-tribbiani.json"
+    },
+    {
+      "id": "joffrey-baratheon",
+      "path": "data/characters/characters/joffrey-baratheon.json"
     },
     {
       "id": "logan-roy",
@@ -64,6 +76,10 @@
     {
       "id": "professor-x",
       "path": "data/characters/characters/professor-x.json"
+    },
+    {
+      "id": "samwell-tarly",
+      "path": "data/characters/characters/samwell-tarly.json"
     },
     {
       "id": "samwise-gamgee",

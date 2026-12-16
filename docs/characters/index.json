@@ -2,64 +2,100 @@
   "schema_version": 2,
   "characters": [
     {
-      "id": "joey-tribbiani",
-      "path": "docs/characters/characters/joey-tribbiani.json"
+      "id": "angela-moss",
+      "path": "docs/characters/characters/angela-moss.json"
     },
     {
-      "id": "jim-halpert",
-      "path": "docs/characters/characters/jim-halpert.json"
+      "id": "azula",
+      "path": "docs/characters/characters/azula.json"
     },
     {
-      "id": "samwise-gamgee",
-      "path": "docs/characters/characters/samwise-gamgee.json"
-    },
-    {
-      "id": "neo",
-      "path": "docs/characters/characters/neo.json"
-    },
-    {
-      "id": "elliot-alderson",
-      "path": "docs/characters/characters/elliot-alderson.json"
-    },
-    {
-      "id": "miranda-priestly",
-      "path": "docs/characters/characters/miranda-priestly.json"
-    },
-    {
-      "id": "steve-rogers-mcu",
-      "path": "docs/characters/characters/steve-rogers-mcu.json"
+      "id": "butters-stotch",
+      "path": "docs/characters/characters/butters-stotch.json"
     },
     {
       "id": "data-tng",
       "path": "docs/characters/characters/data-tng.json"
     },
     {
-      "id": "waymond-wang",
-      "path": "docs/characters/characters/waymond-wang.json"
+      "id": "deanna-troi",
+      "path": "docs/characters/characters/deanna-troi.json"
     },
     {
-      "id": "milhouse-van-houten",
-      "path": "docs/characters/characters/milhouse-van-houten.json"
+      "id": "derrial-book",
+      "path": "docs/characters/characters/derrial-book.json"
     },
     {
-      "id": "logan-roy",
-      "path": "docs/characters/characters/logan-roy.json"
+      "id": "elliot-alderson",
+      "path": "docs/characters/characters/elliot-alderson.json"
     },
     {
-      "id": "professor-x",
-      "path": "docs/characters/characters/professor-x.json"
+      "id": "gregory-house",
+      "path": "docs/characters/characters/gregory-house.json"
+    },
+    {
+      "id": "janet-good-place",
+      "path": "docs/characters/characters/janet-good-place.json"
     },
     {
       "id": "jean-luc-picard",
       "path": "docs/characters/characters/jean-luc-picard.json"
     },
     {
+      "id": "jim-halpert",
+      "path": "docs/characters/characters/jim-halpert.json"
+    },
+    {
+      "id": "joey-tribbiani",
+      "path": "docs/characters/characters/joey-tribbiani.json"
+    },
+    {
+      "id": "joffrey-baratheon",
+      "path": "docs/characters/characters/joffrey-baratheon.json"
+    },
+    {
+      "id": "logan-roy",
+      "path": "docs/characters/characters/logan-roy.json"
+    },
+    {
+      "id": "milhouse-van-houten",
+      "path": "docs/characters/characters/milhouse-van-houten.json"
+    },
+    {
+      "id": "miranda-priestly",
+      "path": "docs/characters/characters/miranda-priestly.json"
+    },
+    {
+      "id": "neo",
+      "path": "docs/characters/characters/neo.json"
+    },
+    {
+      "id": "pete-mitchell",
+      "path": "docs/characters/characters/pete-mitchell.json"
+    },
+    {
+      "id": "professor-x",
+      "path": "docs/characters/characters/professor-x.json"
+    },
+    {
+      "id": "samwell-tarly",
+      "path": "docs/characters/characters/samwell-tarly.json"
+    },
+    {
+      "id": "samwise-gamgee",
+      "path": "docs/characters/characters/samwise-gamgee.json"
+    },
+    {
+      "id": "steve-rogers-mcu",
+      "path": "docs/characters/characters/steve-rogers-mcu.json"
+    },
+    {
       "id": "ted-lasso",
       "path": "docs/characters/characters/ted-lasso.json"
     },
     {
-      "id": "butters-stotch",
-      "path": "docs/characters/characters/butters-stotch.json"
+      "id": "waymond-wang",
+      "path": "docs/characters/characters/waymond-wang.json"
     }
   ]
 }
