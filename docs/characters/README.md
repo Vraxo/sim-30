@@ -113,7 +113,15 @@ All five Honesty levels now have an initial representative:
 4. Level 4 — Sherlock Holmes: Reserved (medium confidence)
 5. Level 5 — Petyr Baelish: Evasive (high confidence)
 
-The remaining 22 spectrums are unassessed. The database currently covers 40 / 150 level cells. These are initial evidence-backed selections, not a complete character catalogue.
+All five Trust levels now have an initial representative:
+
+1. Level 1 — Kenneth Parcell: Credulous (high confidence)
+2. Level 2 — Ned Flanders: Trusting (high confidence)
+3. Level 3 — Data: Discerning (medium confidence)
+4. Level 4 — Dr. Gregory House: Skeptical (high confidence)
+5. Level 5 — Nick Fury (MCU): Suspicious (high confidence)
+
+The remaining 21 spectrums are unassessed. The database currently covers 45 / 150 level cells. These are initial evidence-backed selections, not a complete character catalogue.
 
 ## Character records and portraits
 

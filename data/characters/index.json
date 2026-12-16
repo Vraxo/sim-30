@@ -82,6 +82,10 @@
       "path": "data/characters/characters/kaylee-frye.json"
     },
     {
+      "id": "kenneth-parcell",
+      "path": "data/characters/characters/kenneth-parcell.json"
+    },
+    {
       "id": "logan-roy",
       "path": "data/characters/characters/logan-roy.json"
     },
@@ -94,8 +98,16 @@
       "path": "data/characters/characters/miranda-priestly.json"
     },
     {
+      "id": "ned-flanders",
+      "path": "data/characters/characters/ned-flanders.json"
+    },
+    {
       "id": "neo",
       "path": "data/characters/characters/neo.json"
+    },
+    {
+      "id": "nick-fury-mcu",
+      "path": "data/characters/characters/nick-fury-mcu.json"
     },
     {
       "id": "pete-mitchell",

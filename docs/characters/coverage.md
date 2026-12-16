@@ -2,7 +2,7 @@
 
 This ledger tracks whether the character database contains an evidence-backed representative for each of the **150 SIM-30 level cells**.
 
-**Current coverage: 40 / 150 cells.**
+**Current coverage: 45 / 150 cells.**
 
 A dash means uncovered. An omitted assignment is not a midpoint or an assumed score. The source of truth is the combined character identity, shared source, and category assignment files in this directory. Only assignments with at least medium confidence count toward coverage.
 
@@ -18,7 +18,7 @@ A dash means uncovered. An omitted assignment is not a midpoint or an assumed sc
 | Bluntness | **Eric Cartman** — Brutal | **Ron Swanson** — Direct | **Dr. Spencer Reid** — Honest *(medium confidence)* | **Iroh** — Considerate | **Alfred Pennyworth** — Polite |
 | Playfulness | **Pinkie Pie** — Light-hearted | **Jake Peralta** — Fun-loving | **Harry Potter** — Engaged *(medium confidence)* | **Hermione Granger** — Responsible | **Severus Snape** — Stern |
 | Honesty | **Kaylee Frye** — Transparent | **Ron Swanson** — Candid | **Dr. Spencer Reid** — Straightforward *(medium confidence)* | **Sherlock Holmes** — Reserved *(medium confidence)* | **Petyr Baelish** — Evasive |
-| Trust | — Credulous | — Trusting | — Discerning | — Skeptical | — Suspicious |
+| Trust | **Kenneth Parcell** — Credulous | **Ned Flanders** — Trusting | **Data** — Discerning *(medium confidence)* | **Dr. Gregory House** — Skeptical | **Nick Fury** — Suspicious |
 | Arrogance | — Ego | — Pride | — Confident | — Modesty | — Self-Doubt |
 
 ## Internal
