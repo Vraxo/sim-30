@@ -1,8 +1,8 @@
 :root {
   color-scheme: dark;
   --page: #14161c;
-  --surface: #17181d;
-  --surface-raised: #1d1f25;
+  --surface: rgba(29, 31, 37, .66);
+  --surface-raised: rgba(36, 38, 46, .78);
   --line: #2d3038;
   --ink: #f3f1ec;
   --muted: #858793;

@@ -318,3 +318,25 @@
 
 .atlas-character-image[hidden],
 .atlas-character-initials[hidden] { display: none !important; }
+
+
+/* Full-width layout and softer, translucent foreground surfaces. */
+.app-shell {
+  width: calc(100% - clamp(24px, 4vw, 72px));
+  max-width: none;
+}
+.atlas-stat,
+.atlas-browser,
+.atlas-spectrum-browser {
+  background-color: rgba(29, 31, 37, .66);
+  backdrop-filter: blur(18px) saturate(115%);
+  -webkit-backdrop-filter: blur(18px) saturate(115%);
+}
+.atlas-character-detail {
+  background: linear-gradient(145deg, rgba(185,165,255,.07), transparent 55%), rgba(23,24,29,.68);
+  backdrop-filter: blur(18px) saturate(115%);
+  -webkit-backdrop-filter: blur(18px) saturate(115%);
+}
+.atlas-spectrum-detail {
+  background: rgba(19,20,25,.64);
+}
