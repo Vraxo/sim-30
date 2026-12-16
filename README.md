@@ -24,10 +24,10 @@ The [curated character database](docs/characters/README.md) tracks evidence-back
 
 ## 🧭 Explore a profile
 
-The repository includes a bilingual English / فارسی browser assessment. It covers all 30 spectrums, supports right-to-left Persian layout, and can export a profile chart as PNG or SVG and the scores as text. The selected language is remembered in the browser.
+The repository includes a bilingual English / فارسی browser assessment and a searchable **Character Atlas**. The assessment covers all 30 spectrums, supports right-to-left Persian layout, and can export a profile chart as PNG or SVG and the scores as text. The Atlas explores curated fictional-character representatives, spectrum-level coverage, and the evidence behind each selection. The selected language is remembered in the browser.
 
-- Open `index.html` locally in a browser, or
-- Enable GitHub Pages for this repository to host the assessment online. In **Settings → Pages**, select **Deploy from a branch**, then choose `main` and `/ (root)`.
+- For a local preview, run `python -m http.server 8000` from the repository root and open `http://localhost:8000` (the Atlas loads its JSON database over HTTP).
+- Enable GitHub Pages to host the site online. In **Settings → Pages**, select **Deploy from a branch**, then choose `main` and `/ (root)`.
 
 ## 📂 Repository contents
 
@@ -35,6 +35,7 @@ The repository includes a bilingual English / فارسی browser assessment. It 
 index.html                     Browser assessment entry point
 css/styles.css                 Responsive styles and RTL layout
 js/app.js                      Assessment flow, chart rendering, and exports
+js/atlas.js                    Character Atlas, filters, coverage, and evidence views
 js/questions.js                English and Persian question content
 assets/images/                 Existing profile artwork
 assets/generated/              Local Python chart output (Git-ignored)
