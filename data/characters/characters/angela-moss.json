@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "character": {
+    "id": "angela-moss",
+    "name": "Angela Moss",
+    "name_fa": "آنجلا ماس",
+    "work": "Mr. Robot",
+    "format": "television drama series character",
+    "portrayed_by": "Portia Doubleday",
+    "source_page": "https://openpsychometrics.org/tests/characters/stats/MR/5/",
+    "source_materials": [
+      {
+        "title": "Mr. Robot",
+        "type": "television_series",
+        "creator": "Sam Esmail",
+        "year": 2015,
+        "role": "origin"
+      }
+    ],
+    "image": "https://media.gq.com/photos/57e28c299c577e122a48a7bb/1%3A1/w_1745%2Ch_1745%2Cc_limit/GettyImages-600663412.jpg",
+    "image_credit": {
+      "type": "third-party-web-image",
+      "creator": "GQ / Victoria Stevens",
+      "source": "https://www.gq.com/story/mr-robot-finale-portia-doubleday",
+      "license": "Copyright status and reuse permission not verified; image remains the property of its respective rights holder.",
+      "notes": "Externally hosted editorial portrait of Portia Doubleday, who portrays Angela Moss. The project does not claim ownership or a reuse license."
+    }
+  }
+}

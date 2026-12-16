@@ -71,7 +71,15 @@ All five Leadership levels now also have an initial representative:
 4. Level 4 — Ted Lasso: Supportive (high confidence)
 5. Level 5 — Butters Stotch: Submissive (high confidence)
 
-The remaining 27 spectrums are unassessed. The database currently covers 15 / 150 level cells. These are initial evidence-backed selections, not a complete character catalogue.
+All five Competition levels now also have an initial representative:
+
+1. Level 1 — Azula: Cutthroat (high confidence)
+2. Level 2 — Pete Mitchell: Ambitious (high confidence)
+3. Level 3 — Angela Moss: Cooperative (medium confidence; near-midpoint competition rating)
+4. Level 4 — Derrial Book: Supportive (medium confidence)
+5. Level 5 — Janet: Altruistic (high confidence)
+
+The remaining 26 spectrums are unassessed. The database currently covers 20 / 150 level cells. These are initial evidence-backed selections, not a complete character catalogue.
 
 ## Character records and portraits
 
