@@ -11,6 +11,16 @@ The Character Atlas uses one canonical character database under `data/characters
 
 The Atlas loads each character record directly; its scores live in that same JSON file. There is no separate profile-score database to keep synchronized. Edit the canonical files under `data/characters/`; do not create parallel copies under `docs/characters/`.
 
+## Database validation
+
+Run the repository's validator from the project root:
+
+```sh
+node scripts/validate-character-database.mjs
+```
+
+It checks JSON parsing, index uniqueness and consistency, orphaned character files, profile-model compatibility, exact score coverage, score ranges, and local portrait references. The expected score dimensions and valid range are read from `profile-model.json`, so adding a character or evolving the model does not require maintaining a second hard-coded list. The same command runs in GitHub Actions for every pull request and every push to `main`.
+
 ## Scoring
 
 Profiles are curator-assigned ordinal interpretations of established character portrayals. Crowd-sourced character descriptions can inform a judgment when relevant, but their 1–100 averages are **not** mechanically converted into SIM-30 scores.
