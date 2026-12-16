@@ -16,7 +16,7 @@ import { CATEGORY_ORDER } from "../assessment/copy.js";
       searchPlaceholder: "Search a character, work, or trait…", mediumLabel: "Medium",
       spectrumLabel: "Spectrum", levelLabel: "Level", signatureLabel: "SIM Signature", allSignatures: "All signatures", allMedia: "All media",
       allSpectrums: "All spectrums", allLevels: "All levels", levelOption: "Level {level}",
-      loading: "Loading the character database…", noCharacters: "No characters match these filters.",
+      loading: "Loading the character database…", loadingProgress: "Loaded {loaded} of {total} characters…", noCharacters: "No characters match these filters.",
       exploreEyebrow: "EXPLORE THE FRAMEWORK", exploreTitle: "Browse the spectrums",
       social: "Social", internal: "Internal", mind: "Mind",
       coverageCount: "{count} characters", levelCovered: "Characters at this score",
@@ -53,7 +53,7 @@ import { CATEGORY_ORDER } from "../assessment/copy.js";
       searchPlaceholder: "نام شخصیت، اثر یا ویژگی را جست‌وجو کنید…", mediumLabel: "رسانه",
       spectrumLabel: "طیف", levelLabel: "سطح", signatureLabel: "امضای SIM", allSignatures: "همهٔ امضاها", allMedia: "همهٔ رسانه‌ها",
       allSpectrums: "همهٔ طیف‌ها", allLevels: "همهٔ سطوح", levelOption: "سطح {level}",
-      loading: "در حال بارگذاری پایگاه شخصیت‌ها…", noCharacters: "شخصیتی با این فیلترها پیدا نشد.",
+      loading: "در حال بارگذاری پایگاه شخصیت‌ها…", loadingProgress: "بارگذاری {loaded} از {total} شخصیت…", noCharacters: "شخصیتی با این فیلترها پیدا نشد.",
       exploreEyebrow: "کاوش در چارچوب", exploreTitle: "مرور طیف‌ها",
       social: "اجتماعی", internal: "درونی", mind: "ذهن",
       coverageCount: "{count} شخصیت", levelCovered: "شخصیت‌ها در این امتیاز",
@@ -105,6 +105,8 @@ import { CATEGORY_ORDER } from "../assessment/copy.js";
     showProfileBars: readProfileBarsPreference(),
     characters: [],
     profileModel: null,
+    characterTotal: 0,
+    databaseLoading: false,
     selectedCategory: "Social",
     selectedSpectrum: "Extraversion",
     selectedCharacter: null,
@@ -303,7 +305,7 @@ import { CATEGORY_ORDER } from "../assessment/copy.js";
     grid.classList.toggle("has-profile-bars", state.showProfileBars);
     const matches = state.characters.filter(matchesFilters);
     $("atlasResultCount").textContent = t("resultCount", { count: matches.length });
-    if (!matches.length) {
+    if (!matches.length && !state.databaseLoading) {
       $("atlasCharacterGrid").innerHTML = `<p class="atlas-empty-state">${escapeHtml(t("noCharacters"))}</p>`;
       return;
     }
@@ -323,6 +325,13 @@ import { CATEGORY_ORDER } from "../assessment/copy.js";
           </span>
         </button>`;
     }).join("");
+    if (state.databaseLoading) {
+      const progress = document.createElement("p");
+      progress.className = "atlas-loading";
+      progress.textContent = t("loadingProgress", { loaded: state.characters.length, total: state.characterTotal });
+      progress.setAttribute("role", "status");
+      grid.append(progress);
+    }
     bindImageFallbacks(grid);
   }
 
@@ -505,62 +514,69 @@ import { CATEGORY_ORDER } from "../assessment/copy.js";
   }
 
   async function loadDatabase() {
+    state.databaseLoading = true;
+    $("atlasError").hidden = true;
     try {
       const indexResponse = await fetch(new URL("data/characters/index.json", document.baseURI), { cache: "no-cache" });
-      if (!indexResponse.ok) throw new Error(`Character index request failed: ${indexResponse.status}`);
+      if (!indexResponse.ok) throw new Error("Character index request failed: " + indexResponse.status);
       const characterIndex = await indexResponse.json();
-      if (!Array.isArray(characterIndex?.characters) ||
-          typeof characterIndex.profile_model_file !== "string") {
+      if (!Array.isArray(characterIndex?.characters) || typeof characterIndex.profile_model_file !== "string") {
         throw new Error("Character index does not define the character records and profile model.");
       }
-
       const modelResponse = await fetch(new URL(characterIndex.profile_model_file, document.baseURI), { cache: "no-cache" });
-      if (!modelResponse.ok) throw new Error(`Profile model request failed: ${modelResponse.status}`);
+      if (!modelResponse.ok) throw new Error("Profile model request failed: " + modelResponse.status);
       const profileModel = await modelResponse.json();
       const modelDimensions = profileModel?.dimensions?.map((dimension) => dimension.id) || [];
       const questionDimensions = allQuestions().map((question) => question.id);
-      const supportedProfileModelVersion = 2;
-      if (profileModel?.version !== supportedProfileModelVersion) {
-        throw new Error(`Unsupported profile model version: ${profileModel?.version ?? "missing"}.`);
-      }
-      if (modelDimensions.length !== 30 ||
-          modelDimensions.join("|") !== questionDimensions.join("|")) {
+      if (profileModel?.version !== 2) throw new Error("Unsupported profile model version: " + (profileModel?.version ?? "missing") + ".");
+      if (modelDimensions.length !== 30 || modelDimensions.join("|") !== questionDimensions.join("|")) {
         throw new Error("Profile model dimensions and SIM-30 question catalogue do not match.");
       }
-
-      const characterResponses = await Promise.all(characterIndex.characters.map((entry) =>
-        fetch(new URL(entry.path, document.baseURI), { cache: "no-cache" })
-      ));
-      const failedCharacter = characterResponses.find((response) => !response.ok);
-      if (failedCharacter) throw new Error(`Character record request failed: ${failedCharacter.status} (${failedCharacter.url})`);
-      const characterRecords = await Promise.all(characterResponses.map((response) => response.json()));
-      const charactersById = new Map();
-
-      for (let index = 0; index < characterIndex.characters.length; index += 1) {
-        const entry = characterIndex.characters[index];
-        const character = characterRecords[index]?.character;
-        if (!entry?.id || typeof entry.path !== "string" || !character || character.id !== entry.id ||
-            charactersById.has(entry.id)) {
+      const entries = characterIndex.characters;
+      const seenIds = new Set();
+      for (const entry of entries) {
+        if (!entry?.id || typeof entry.path !== "string" || seenIds.has(entry.id)) {
           throw new Error("Character index contains duplicate, mismatched, or invalid records.");
         }
-        const profile = character.sim30_profile;
-        const scores = profile?.scores;
-        if (profile?.model_version !== profileModel.version ||
-            !scores || Object.keys(scores).length !== 30 ||
-            questionDimensions.some((dimension) => !Number.isInteger(scores[dimension]?.value) || scores[dimension].value < 1 || scores[dimension].value > 5 || (scores[dimension].rationale !== undefined && (typeof scores[dimension].rationale !== "string" || !scores[dimension].rationale.trim())))) {
-          throw new Error(`Invalid or incomplete 30-score profile: ${entry.id}`);
-        }
-        charactersById.set(entry.id, character);
+        seenIds.add(entry.id);
       }
-
       state.profileModel = profileModel;
-      state.characters = [...charactersById.values()];
+      state.characters = [];
+      state.characterTotal = entries.length;
       render();
+      const batchSize = 8;
+      for (let offset = 0; offset < entries.length; offset += batchSize) {
+        const batch = entries.slice(offset, offset + batchSize);
+        const records = await Promise.all(batch.map(async (entry) => {
+          const response = await fetch(new URL(entry.path, document.baseURI), { cache: "no-cache" });
+          if (!response.ok) throw new Error("Character record request failed: " + response.status + " (" + response.url + ")");
+          return response.json();
+        }));
+        for (let index = 0; index < batch.length; index += 1) {
+          const entry = batch[index];
+          const character = records[index]?.character;
+          if (!character || character.id !== entry.id) throw new Error("Character record does not match its index entry: " + entry.id);
+          const profile = character.sim30_profile;
+          const scores = profile?.scores;
+          if (profile?.model_version !== profileModel.version || !scores || Object.keys(scores).length !== 30 ||
+              questionDimensions.some((dimension) => !Number.isInteger(scores[dimension]?.value) ||
+                scores[dimension].value < 1 || scores[dimension].value > 5 ||
+                (scores[dimension].rationale !== undefined &&
+                  (typeof scores[dimension].rationale !== "string" || !scores[dimension].rationale.trim())))) {
+            throw new Error("Invalid or incomplete 30-score profile: " + entry.id);
+          }
+          state.characters.push(character);
+        }
+        render();
+      }
     } catch (error) {
       console.error("SIM-30 Character Atlas:", error);
       $("atlasError").hidden = false;
       $("atlasError").textContent = t("error");
-      $("atlasCharacterGrid").innerHTML = "";
+      if (!state.characters.length) $("atlasCharacterGrid").innerHTML = "";
+    } finally {
+      state.databaseLoading = false;
+      render();
     }
   }
 
