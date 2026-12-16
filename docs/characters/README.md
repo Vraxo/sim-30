@@ -4,13 +4,12 @@ The Character Atlas uses one canonical character database under `data/characters
 
 ## Canonical profile data
 
-- [Character index](../../data/characters/index.json) lists all character identity records and the profile/model files.
-- [Character identity records](../../data/characters/characters/) contain names, source materials, appearance details, and portrait references.
-- [Complete profiles](../../data/characters/profiles.json) contains one 30-dimensional profile for every character ID.
+- [Character index](../../data/characters/index.json) lists all character records and the shared profile model.
+- [Character records](../../data/characters/characters/) each contain identity, source materials, portrait references, and their complete `sim30_profile.scores` object.
 - [Profile model](../../data/characters/profile-model.json) defines the canonical dimensions and their five levels.
 - [Source register](../../data/characters/sources.json) records external sources used by the curated data.
 
-The Atlas loads the index at runtime and follows its paths. Edit the canonical files under `data/characters/`; do not create parallel copies under `docs/characters/`.
+The Atlas loads each character record directly; its scores live in that same JSON file. There is no separate profile-score database to keep synchronized. Edit the canonical files under `data/characters/`; do not create parallel copies under `docs/characters/`.
 
 ## Scoring
 

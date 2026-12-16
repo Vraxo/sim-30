@@ -4,7 +4,7 @@
 
 **Profile points: 1350 / 1350.**
 
-Every character has one score for each of the 30 canonical SIM-30 dimensions:
+Every character record stores its own `sim30_profile.scores` object with one score for each of the 30 canonical SIM-30 dimensions:
 
 | Category | Dimensions | Points per character |
 |---|---:|---:|

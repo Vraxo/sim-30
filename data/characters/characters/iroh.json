@@ -23,6 +23,41 @@
       "source": "https://www.nickalive.net/2021/05/tea-break-with-uncle-iroh-avatar-last.html",
       "license": "To be reviewed by the project maintainer.",
       "notes": "Animated in-character Iroh image accompanying a Nickelodeon-related feature. Externally hosted; the project does not claim ownership or reuse permission. Downloaded into the repository from the original source URL; local storage does not imply a reuse license."
+    },
+    "sim30_profile": {
+      "model_version": 1,
+      "scores": {
+        "Extraversion": 3,
+        "Assertiveness": 4,
+        "Leadership": 4,
+        "Competition": 5,
+        "Antagonism": 4,
+        "Bluntness": 4,
+        "Playfulness": 2,
+        "Honesty": 2,
+        "Trust": 4,
+        "Arrogance": 4,
+        "Emotion": 2,
+        "Neuroticism": 5,
+        "Impulsiveness": 5,
+        "Adventure": 3,
+        "Resentment": 5,
+        "Entitlement": 5,
+        "Determination": 3,
+        "Discipline": 3,
+        "Freedom": 2,
+        "Self-reliance": 1,
+        "Self-Efficacy": 1,
+        "Sensitivity": 1,
+        "Self-transcendence": 2,
+        "Optimism": 1,
+        "Intuition": 2,
+        "Perceiving": 2,
+        "Creativity": 3,
+        "Openness": 2,
+        "Self-awareness": 4,
+        "Bias": 3
+      }
     }
   }
 }

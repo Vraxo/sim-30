@@ -24,6 +24,41 @@
       "source": "https://www.imdb.com/title/tt0303461/mediaviewer/rm3687815424/",
       "license": "To be reviewed by the project maintainer.",
       "notes": "Promotional image of Jewel Staite as Kaylee Frye. Externally hosted; the project does not claim ownership or reuse permission. Downloaded into the repository from the original source URL; local storage does not imply a reuse license."
+    },
+    "sim30_profile": {
+      "model_version": 1,
+      "scores": {
+        "Extraversion": 2,
+        "Assertiveness": 3,
+        "Leadership": 4,
+        "Competition": 5,
+        "Antagonism": 3,
+        "Bluntness": 2,
+        "Playfulness": 1,
+        "Honesty": 1,
+        "Trust": 2,
+        "Arrogance": 2,
+        "Emotion": 2,
+        "Neuroticism": 2,
+        "Impulsiveness": 4,
+        "Adventure": 3,
+        "Resentment": 5,
+        "Entitlement": 3,
+        "Determination": 2,
+        "Discipline": 2,
+        "Freedom": 2,
+        "Self-reliance": 1,
+        "Self-Efficacy": 1,
+        "Sensitivity": 2,
+        "Self-transcendence": 2,
+        "Optimism": 1,
+        "Intuition": 3,
+        "Perceiving": 2,
+        "Creativity": 3,
+        "Openness": 2,
+        "Self-awareness": 2,
+        "Bias": 3
+      }
     }
   }
 }

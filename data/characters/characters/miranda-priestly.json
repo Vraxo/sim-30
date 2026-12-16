@@ -31,6 +31,41 @@
       "source": "https://www.trendencias.com/trabajo/mujeres-exito-mundo-evitan-tener-esta-actitud-trabajo-tiene-culpa-que-no-ascendamos",
       "license": "Copyright status not verified; image remains the property of its respective rights holder.",
       "notes": "Externally hosted character image selected for non-commercial editorial display. The project does not claim ownership or a reuse license. Replace if the host removes the image or permission is required. Downloaded into the repository from the original source URL; local storage does not imply a reuse license."
+    },
+    "sim30_profile": {
+      "model_version": 1,
+      "scores": {
+        "Extraversion": 1,
+        "Assertiveness": 1,
+        "Leadership": 1,
+        "Competition": 2,
+        "Antagonism": 5,
+        "Bluntness": 2,
+        "Playfulness": 5,
+        "Honesty": 4,
+        "Trust": 3,
+        "Arrogance": 2,
+        "Emotion": 3,
+        "Neuroticism": 4,
+        "Impulsiveness": 5,
+        "Adventure": 4,
+        "Resentment": 1,
+        "Entitlement": 1,
+        "Determination": 1,
+        "Discipline": 3,
+        "Freedom": 1,
+        "Self-reliance": 1,
+        "Self-Efficacy": 1,
+        "Sensitivity": 4,
+        "Self-transcendence": 3,
+        "Optimism": 2,
+        "Intuition": 3,
+        "Perceiving": 4,
+        "Creativity": 5,
+        "Openness": 4,
+        "Self-awareness": 4,
+        "Bias": 2
+      }
     }
   }
 }

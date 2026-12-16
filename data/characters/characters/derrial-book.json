@@ -24,6 +24,41 @@
       "source": "https://www.looper.com/333472/alan-tudyk-teases-more-reunions-with-the-firefly-cast-exclusive/",
       "license": "Copyright status and reuse permission not verified; image remains the property of its respective rights holder.",
       "notes": "Editorial portrait of Ron Glass as Shepherd Book. The project does not claim ownership or a reuse license. Downloaded into the repository from the original source URL; local storage does not imply a reuse license."
+    },
+    "sim30_profile": {
+      "model_version": 1,
+      "scores": {
+        "Extraversion": 3,
+        "Assertiveness": 4,
+        "Leadership": 4,
+        "Competition": 4,
+        "Antagonism": 4,
+        "Bluntness": 4,
+        "Playfulness": 4,
+        "Honesty": 2,
+        "Trust": 2,
+        "Arrogance": 2,
+        "Emotion": 3,
+        "Neuroticism": 3,
+        "Impulsiveness": 4,
+        "Adventure": 3,
+        "Resentment": 5,
+        "Entitlement": 3,
+        "Determination": 2,
+        "Discipline": 1,
+        "Freedom": 2,
+        "Self-reliance": 2,
+        "Self-Efficacy": 1,
+        "Sensitivity": 2,
+        "Self-transcendence": 1,
+        "Optimism": 2,
+        "Intuition": 2,
+        "Perceiving": 2,
+        "Creativity": 4,
+        "Openness": 3,
+        "Self-awareness": 2,
+        "Bias": 4
+      }
     }
   }
 }

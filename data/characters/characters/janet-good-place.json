@@ -24,6 +24,41 @@
       "source": "https://deecrowseer.wordpress.com/2019/09/20/not-a-girl-not-a-robot/",
       "license": "Copyright status and reuse permission not verified; image remains the property of its respective rights holder.",
       "notes": "Externally hosted promotional portrait of D'Arcy Carden as Janet. The project does not claim ownership or a reuse license. Downloaded into the repository from the original source URL; local storage does not imply a reuse license."
+    },
+    "sim30_profile": {
+      "model_version": 1,
+      "scores": {
+        "Extraversion": 3,
+        "Assertiveness": 3,
+        "Leadership": 4,
+        "Competition": 5,
+        "Antagonism": 5,
+        "Bluntness": 3,
+        "Playfulness": 1,
+        "Honesty": 3,
+        "Trust": 1,
+        "Arrogance": 3,
+        "Emotion": 3,
+        "Neuroticism": 5,
+        "Impulsiveness": 5,
+        "Adventure": 5,
+        "Resentment": 1,
+        "Entitlement": 2,
+        "Determination": 2,
+        "Discipline": 3,
+        "Freedom": 1,
+        "Self-reliance": 1,
+        "Self-Efficacy": 2,
+        "Sensitivity": 1,
+        "Self-transcendence": 2,
+        "Optimism": 2,
+        "Intuition": 2,
+        "Perceiving": 5,
+        "Creativity": 4,
+        "Openness": 2,
+        "Self-awareness": 2,
+        "Bias": 3
+      }
     }
   }
 }

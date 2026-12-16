@@ -24,6 +24,41 @@
       "source": "https://www.eonline.com/ca/news/1168901/all-of-30-rocks-best-jokes",
       "license": "To be reviewed by the project maintainer.",
       "notes": "In-character photograph of Jack McBrayer as Kenneth Parcell in his NBC page uniform. Externally hosted; the project does not claim ownership or reuse permission. Downloaded into the repository from the original source URL; local storage does not imply a reuse license."
+    },
+    "sim30_profile": {
+      "model_version": 1,
+      "scores": {
+        "Extraversion": 1,
+        "Assertiveness": 4,
+        "Leadership": 4,
+        "Competition": 5,
+        "Antagonism": 4,
+        "Bluntness": 2,
+        "Playfulness": 1,
+        "Honesty": 1,
+        "Trust": 1,
+        "Arrogance": 1,
+        "Emotion": 2,
+        "Neuroticism": 2,
+        "Impulsiveness": 2,
+        "Adventure": 4,
+        "Resentment": 5,
+        "Entitlement": 2,
+        "Determination": 4,
+        "Discipline": 4,
+        "Freedom": 4,
+        "Self-reliance": 1,
+        "Self-Efficacy": 2,
+        "Sensitivity": 2,
+        "Self-transcendence": 1,
+        "Optimism": 1,
+        "Intuition": 4,
+        "Perceiving": 5,
+        "Creativity": 2,
+        "Openness": 2,
+        "Self-awareness": 2,
+        "Bias": 4
+      }
     }
   }
 }

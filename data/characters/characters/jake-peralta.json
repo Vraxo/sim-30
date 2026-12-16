@@ -24,6 +24,41 @@
       "source": "https://www.tz.de/leben/serien/achte-staffel-brooklyn-nine-nine-streamen-vpn-netflix-ausstrahlung-deutschland-zr-91203279.html",
       "license": "To be reviewed by the project maintainer.",
       "notes": "Promotional still of Andy Samberg as Detective Jake Peralta. Externally hosted; the project does not claim ownership or reuse permission. Downloaded into the repository from the original source URL; local storage does not imply a reuse license."
+    },
+    "sim30_profile": {
+      "model_version": 1,
+      "scores": {
+        "Extraversion": 1,
+        "Assertiveness": 2,
+        "Leadership": 2,
+        "Competition": 3,
+        "Antagonism": 2,
+        "Bluntness": 2,
+        "Playfulness": 2,
+        "Honesty": 2,
+        "Trust": 1,
+        "Arrogance": 2,
+        "Emotion": 3,
+        "Neuroticism": 1,
+        "Impulsiveness": 2,
+        "Adventure": 2,
+        "Resentment": 1,
+        "Entitlement": 2,
+        "Determination": 3,
+        "Discipline": 4,
+        "Freedom": 2,
+        "Self-reliance": 2,
+        "Self-Efficacy": 2,
+        "Sensitivity": 2,
+        "Self-transcendence": 2,
+        "Optimism": 2,
+        "Intuition": 3,
+        "Perceiving": 1,
+        "Creativity": 3,
+        "Openness": 2,
+        "Self-awareness": 1,
+        "Bias": 1
+      }
     }
   }
 }

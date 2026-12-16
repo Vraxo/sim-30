@@ -24,6 +24,41 @@
       "source": "https://www.shortpedia.com/en-in/article/matt-le-blanc-popularly-known-as-joey-tribbiani-1618231489",
       "license": "Copyright status not verified; image remains the property of its respective rights holder.",
       "notes": "Externally hosted character image selected for non-commercial editorial display. The project does not claim ownership or a reuse license. Replace if the host removes the image or permission is required. Downloaded into the repository from the original source URL; local storage does not imply a reuse license."
+    },
+    "sim30_profile": {
+      "model_version": 1,
+      "scores": {
+        "Extraversion": 1,
+        "Assertiveness": 2,
+        "Leadership": 4,
+        "Competition": 3,
+        "Antagonism": 3,
+        "Bluntness": 3,
+        "Playfulness": 2,
+        "Honesty": 1,
+        "Trust": 1,
+        "Arrogance": 3,
+        "Emotion": 1,
+        "Neuroticism": 2,
+        "Impulsiveness": 3,
+        "Adventure": 2,
+        "Resentment": 5,
+        "Entitlement": 2,
+        "Determination": 4,
+        "Discipline": 3,
+        "Freedom": 2,
+        "Self-reliance": 2,
+        "Self-Efficacy": 2,
+        "Sensitivity": 2,
+        "Self-transcendence": 2,
+        "Optimism": 3,
+        "Intuition": 5,
+        "Perceiving": 4,
+        "Creativity": 1,
+        "Openness": 3,
+        "Self-awareness": 2,
+        "Bias": 2
+      }
     }
   }
 }

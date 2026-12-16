@@ -24,6 +24,41 @@
       "source": "https://www.startrek.com/series/star-trek-the-next-generation",
       "license": "To be reviewed by the project maintainer.",
       "notes": "Official Star Trek character portrait of Lieutenant Commander Data in his gold operations uniform. Hosted by StarTrek.com; maintainer is handling licensing. Downloaded into the repository from the original source URL; local storage does not imply a reuse license."
+    },
+    "sim30_profile": {
+      "model_version": 1,
+      "scores": {
+        "Extraversion": 4,
+        "Assertiveness": 3,
+        "Leadership": 3,
+        "Competition": 3,
+        "Antagonism": 3,
+        "Bluntness": 3,
+        "Playfulness": 3,
+        "Honesty": 3,
+        "Trust": 3,
+        "Arrogance": 3,
+        "Emotion": 3,
+        "Neuroticism": 3,
+        "Impulsiveness": 4,
+        "Adventure": 4,
+        "Resentment": 5,
+        "Entitlement": 5,
+        "Determination": 5,
+        "Discipline": 3,
+        "Freedom": 2,
+        "Self-reliance": 2,
+        "Self-Efficacy": 1,
+        "Sensitivity": 2,
+        "Self-transcendence": 3,
+        "Optimism": 2,
+        "Intuition": 2,
+        "Perceiving": 5,
+        "Creativity": 4,
+        "Openness": 3,
+        "Self-awareness": 2,
+        "Bias": 3
+      }
     }
   }
 }

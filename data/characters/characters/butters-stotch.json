@@ -24,6 +24,41 @@
       "source": "https://southpark.fandom.com/es/wiki/Butters_Stotch",
       "license": "Copyright status not verified; image remains the property of its respective rights holder.",
       "notes": "Externally hosted character image selected for non-commercial editorial display. The project does not claim ownership or a reuse license. Replace if the host removes the image or permission is required."
+    },
+    "sim30_profile": {
+      "model_version": 1,
+      "scores": {
+        "Extraversion": 2,
+        "Assertiveness": 5,
+        "Leadership": 5,
+        "Competition": 5,
+        "Antagonism": 4,
+        "Bluntness": 2,
+        "Playfulness": 2,
+        "Honesty": 1,
+        "Trust": 4,
+        "Arrogance": 5,
+        "Emotion": 2,
+        "Neuroticism": 1,
+        "Impulsiveness": 2,
+        "Adventure": 3,
+        "Resentment": 5,
+        "Entitlement": 5,
+        "Determination": 3,
+        "Discipline": 3,
+        "Freedom": 4,
+        "Self-reliance": 4,
+        "Self-Efficacy": 2,
+        "Sensitivity": 2,
+        "Self-transcendence": 1,
+        "Optimism": 3,
+        "Intuition": 4,
+        "Perceiving": 3,
+        "Creativity": 2,
+        "Openness": 2,
+        "Self-awareness": 3,
+        "Bias": 4
+      }
     }
   }
 }

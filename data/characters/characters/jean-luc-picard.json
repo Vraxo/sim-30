@@ -24,6 +24,41 @@
       "source": "https://www.startrek.com/series/star-trek-the-next-generation",
       "license": "Copyright status not verified; image remains the property of its respective rights holder.",
       "notes": "Externally hosted character image selected for non-commercial editorial display. The project does not claim ownership or a reuse license. Replace if the host removes the image or permission is required. Downloaded into the repository from the original source URL; local storage does not imply a reuse license."
+    },
+    "sim30_profile": {
+      "model_version": 1,
+      "scores": {
+        "Extraversion": 4,
+        "Assertiveness": 2,
+        "Leadership": 3,
+        "Competition": 3,
+        "Antagonism": 3,
+        "Bluntness": 3,
+        "Playfulness": 4,
+        "Honesty": 3,
+        "Trust": 2,
+        "Arrogance": 3,
+        "Emotion": 3,
+        "Neuroticism": 3,
+        "Impulsiveness": 4,
+        "Adventure": 4,
+        "Resentment": 5,
+        "Entitlement": 5,
+        "Determination": 2,
+        "Discipline": 3,
+        "Freedom": 2,
+        "Self-reliance": 2,
+        "Self-Efficacy": 2,
+        "Sensitivity": 2,
+        "Self-transcendence": 2,
+        "Optimism": 4,
+        "Intuition": 2,
+        "Perceiving": 4,
+        "Creativity": 2,
+        "Openness": 3,
+        "Self-awareness": 2,
+        "Bias": 3
+      }
     }
   }
 }

@@ -24,6 +24,41 @@
       "source": "https://commons.wikimedia.org/wiki/File:Azula.png",
       "license": "Creative Commons Attribution 3.0 Unported (CC BY 3.0), as documented on Wikimedia Commons.",
       "notes": "Screenshot from an official Avatar: The Last Airbender channel video released under CC BY 3.0. Attribute the source and license; additional trademark and jurisdiction-specific legal constraints may apply. Downloaded into the repository from the original source URL; local storage does not imply a reuse license."
+    },
+    "sim30_profile": {
+      "model_version": 1,
+      "scores": {
+        "Extraversion": 1,
+        "Assertiveness": 1,
+        "Leadership": 1,
+        "Competition": 1,
+        "Antagonism": 2,
+        "Bluntness": 5,
+        "Playfulness": 5,
+        "Honesty": 4,
+        "Trust": 1,
+        "Arrogance": 1,
+        "Emotion": 3,
+        "Neuroticism": 4,
+        "Impulsiveness": 2,
+        "Adventure": 2,
+        "Resentment": 1,
+        "Entitlement": 1,
+        "Determination": 1,
+        "Discipline": 3,
+        "Freedom": 3,
+        "Self-reliance": 1,
+        "Self-Efficacy": 1,
+        "Sensitivity": 5,
+        "Self-transcendence": 4,
+        "Optimism": 1,
+        "Intuition": 2,
+        "Perceiving": 5,
+        "Creativity": 3,
+        "Openness": 5,
+        "Self-awareness": 4,
+        "Bias": 1
+      }
     }
   }
 }

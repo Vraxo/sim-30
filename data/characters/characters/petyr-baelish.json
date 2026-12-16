@@ -31,6 +31,41 @@
       "source": "https://gq.com.tr/bakim/game-of-thronesun-saclariyla-ilham-veren-10-karakteri",
       "license": "To be reviewed by the project maintainer.",
       "notes": "Editorial portrait of Aidan Gillen as Petyr Baelish. Externally hosted; the project does not claim ownership or reuse permission. Downloaded into the repository from the original source URL; local storage does not imply a reuse license."
+    },
+    "sim30_profile": {
+      "model_version": 1,
+      "scores": {
+        "Extraversion": 3,
+        "Assertiveness": 2,
+        "Leadership": 1,
+        "Competition": 2,
+        "Antagonism": 5,
+        "Bluntness": 4,
+        "Playfulness": 5,
+        "Honesty": 5,
+        "Trust": 4,
+        "Arrogance": 2,
+        "Emotion": 4,
+        "Neuroticism": 3,
+        "Impulsiveness": 1,
+        "Adventure": 2,
+        "Resentment": 1,
+        "Entitlement": 1,
+        "Determination": 1,
+        "Discipline": 2,
+        "Freedom": 1,
+        "Self-reliance": 1,
+        "Self-Efficacy": 1,
+        "Sensitivity": 5,
+        "Self-transcendence": 4,
+        "Optimism": 1,
+        "Intuition": 2,
+        "Perceiving": 5,
+        "Creativity": 1,
+        "Openness": 4,
+        "Self-awareness": 2,
+        "Bias": 1
+      }
     }
   }
 }

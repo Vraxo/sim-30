@@ -31,6 +31,41 @@
       "source": "https://fandomwire.com/nothing-will-be-as-hard-as-that-emma-watson-reveals-harry-potter-filming-prepared-her-to-film-noah-after-being-forced-to-work-while-sick/",
       "license": "To be reviewed by the project maintainer.",
       "notes": "Film still of Emma Watson as Hermione Granger. Externally hosted; the project does not claim ownership or reuse permission. Downloaded into the repository from the original source URL; local storage does not imply a reuse license."
+    },
+    "sim30_profile": {
+      "model_version": 1,
+      "scores": {
+        "Extraversion": 3,
+        "Assertiveness": 2,
+        "Leadership": 2,
+        "Competition": 3,
+        "Antagonism": 4,
+        "Bluntness": 3,
+        "Playfulness": 4,
+        "Honesty": 3,
+        "Trust": 3,
+        "Arrogance": 3,
+        "Emotion": 4,
+        "Neuroticism": 4,
+        "Impulsiveness": 4,
+        "Adventure": 1,
+        "Resentment": 1,
+        "Entitlement": 1,
+        "Determination": 2,
+        "Discipline": 3,
+        "Freedom": 2,
+        "Self-reliance": 2,
+        "Self-Efficacy": 2,
+        "Sensitivity": 2,
+        "Self-transcendence": 2,
+        "Optimism": 2,
+        "Intuition": 3,
+        "Perceiving": 5,
+        "Creativity": 2,
+        "Openness": 2,
+        "Self-awareness": 2,
+        "Bias": 3
+      }
     }
   }
 }
