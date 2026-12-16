@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "character": {
+    "id": "data-tng",
+    "name": "Data",
+    "name_fa": "دیتا",
+    "work": "Star Trek: The Next Generation",
+    "format": "television science-fiction series",
+    "portrayed_by": "Brent Spiner",
+    "source_page": "https://www.openpsychometrics.org/tests/characters/stats/TNG/9/",
+    "source_materials": [
+      {
+        "title": "Star Trek: The Next Generation",
+        "type": "television_series",
+        "creator": "Gene Roddenberry",
+        "year": 1987,
+        "role": "origin"
+      }
+    ],
+    "image": "assets/images/characters/data-tng.svg",
+    "image_credit": {
+      "type": "original",
+      "creator": "SIM-30 project",
+      "license": "CC0-1.0",
+      "notes": "Original vector portrait created for this project; not official character artwork."
+    }
+  }
+}
