@@ -151,7 +151,7 @@ html[data-theme="monokai-pro"] .atlas-category-tabs,
 html[data-theme="monokai-pro"] .atlas-category-tab,
 html[data-theme="monokai-pro"] .signature-chip { border-radius: 0; }
 html[data-theme="monokai-pro"] .button-primary { color: #2d2a2e; background: var(--accent); }
-html[data-theme="monokai-pro"] .button-primary:hover { background: #bce58f; }
+html[data-theme="monokai-pro"] .button-primary:hover { background: #ffe28c; }
 html[data-theme="monokai-pro"] .button-secondary,
 html[data-theme="monokai-pro"] .atlas-close-button {
   border-color: var(--line); color: var(--ink); background: transparent;
