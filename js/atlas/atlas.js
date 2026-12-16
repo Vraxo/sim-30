@@ -465,9 +465,15 @@
       const failedCharacter = characterResponses.find((response) => !response.ok);
       if (failedCharacter) throw new Error(`Character record request failed: ${failedCharacter.status}`);
       const characterRecords = await Promise.all(characterResponses.map((response) => response.json()));
-      const charactersById = new Map(characterRecords.map((record) => [record.character?.id, record.character]));
-      if (charactersById.size !== characterIndex.characters.length || [...charactersById.keys()].some((id) => !id)) {
-        throw new Error("Character index contains duplicate or invalid records.");
+      const charactersById = new Map();
+      for (let index = 0; index < characterIndex.characters.length; index += 1) {
+        const entry = characterIndex.characters[index];
+        const character = characterRecords[index]?.character;
+        if (!entry?.id || typeof entry.path !== "string" || !character || character.id !== entry.id ||
+            charactersById.has(entry.id)) {
+          throw new Error("Character index contains duplicate, mismatched, or invalid records.");
+        }
+        charactersById.set(entry.id, character);
       }
       for (const database of assignmentDatabases) {
         for (const entry of database.assignments) {
