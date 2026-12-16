@@ -139,9 +139,9 @@ import { createChart } from "../assessment/chart.js";
   const profileScore = (character, dimensionId) => character.sim30_profile?.scores?.[dimensionId];
 
   function createAvatarBars(scores) {
-    const center = 40;
-    const innerRadius = 26;
-    const maxHeight = 9;
+    const center = 50;
+    const innerRadius = 38.5;
+    const maxHeight = 10;
     const gap = 1.8;
     const totalSlots = QUESTIONS.length + CATEGORY_ORDER.length * gap;
     const step = (Math.PI * 2) / totalSlots;
@@ -163,7 +163,7 @@ import { createChart } from "../assessment/chart.js";
       position += gap;
     }
 
-    return `<svg class="atlas-avatar-bars" viewBox="0 0 80 80" aria-hidden="true" focusable="false">${lines.join("")}</svg>`;
+    return `<svg class="atlas-avatar-bars" viewBox="0 0 100 100" aria-hidden="true" focusable="false">${lines.join("")}</svg>`;
   }
   const profileComplete = (character) => allQuestions().length === 30 &&
     allQuestions().every((question) => Number.isInteger(profileScore(character, question.id)) &&
