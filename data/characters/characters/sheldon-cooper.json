@@ -26,189 +26,97 @@
       "notes": "Promotional-style portrait of Jim Parsons as Sheldon Cooper. Externally hosted; the project does not claim ownership or reuse permission. Downloaded into the repository from the original source URL; local storage does not imply a reuse license."
     },
     "sim30_profile": {
-      "model_version": 1,
+      "model_version": 2,
       "scores": {
-        "Extraversion": 5,
-        "Assertiveness": 2,
-        "Leadership": 1,
-        "Competition": 2,
-        "Antagonism": 2,
-        "Bluntness": 5,
-        "Playfulness": 4,
-        "Honesty": 2,
-        "Trust": 4,
-        "Arrogance": 4,
-        "Emotion": 4,
-        "Neuroticism": 2,
-        "Impulsiveness": 5,
-        "Adventure": 4,
-        "Resentment": 4,
-        "Entitlement": 1,
-        "Determination": 1,
-        "Discipline": 1,
-        "Freedom": 1,
-        "Self-reliance": 1,
-        "Self-Efficacy": 4,
-        "Sensitivity": 4,
-        "Self-transcendence": 3,
-        "Optimism": 3,
-        "Intuition": 2,
-        "Perceiving": 5,
-        "Creativity": 4,
-        "Openness": 4,
-        "Self-awareness": 4,
-        "Bias": 5
-      },
-      "score_provenance": {
         "Extraversion": {
-          "method": "curator-estimate",
-          "confidence": "unassessed",
-          "evidence": []
+          "value": 5
         },
         "Assertiveness": {
-          "method": "curator-estimate",
-          "confidence": "unassessed",
-          "evidence": []
+          "value": 2
         },
         "Leadership": {
-          "method": "curator-estimate",
-          "confidence": "unassessed",
-          "evidence": []
+          "value": 1
         },
         "Competition": {
-          "method": "curator-estimate",
-          "confidence": "unassessed",
-          "evidence": []
+          "value": 2
         },
         "Antagonism": {
-          "method": "curator-estimate",
-          "confidence": "unassessed",
-          "evidence": []
+          "value": 2
         },
         "Bluntness": {
-          "method": "curator-estimate",
-          "confidence": "unassessed",
-          "evidence": []
+          "value": 5
         },
         "Playfulness": {
-          "method": "curator-estimate",
-          "confidence": "unassessed",
-          "evidence": []
+          "value": 4
         },
         "Honesty": {
-          "method": "curator-estimate",
-          "confidence": "unassessed",
-          "evidence": []
+          "value": 2
         },
         "Trust": {
-          "method": "curator-estimate",
-          "confidence": "unassessed",
-          "evidence": []
+          "value": 4
         },
         "Arrogance": {
-          "method": "curator-estimate",
-          "confidence": "unassessed",
-          "evidence": []
+          "value": 4
         },
         "Emotion": {
-          "method": "curator-estimate",
-          "confidence": "unassessed",
-          "evidence": []
+          "value": 4
         },
         "Neuroticism": {
-          "method": "curator-estimate",
-          "confidence": "unassessed",
-          "evidence": []
+          "value": 2
         },
         "Impulsiveness": {
-          "method": "curator-estimate",
-          "confidence": "unassessed",
-          "evidence": []
+          "value": 5
         },
         "Adventure": {
-          "method": "curator-estimate",
-          "confidence": "unassessed",
-          "evidence": []
+          "value": 4
         },
         "Resentment": {
-          "method": "curator-estimate",
-          "confidence": "unassessed",
-          "evidence": []
+          "value": 4
         },
         "Entitlement": {
-          "method": "curator-estimate",
-          "confidence": "unassessed",
-          "evidence": []
+          "value": 1
         },
         "Determination": {
-          "method": "curator-estimate",
-          "confidence": "unassessed",
-          "evidence": []
+          "value": 1
         },
         "Discipline": {
-          "method": "curator-estimate",
-          "confidence": "unassessed",
-          "evidence": []
+          "value": 1
         },
         "Freedom": {
-          "method": "curator-estimate",
-          "confidence": "unassessed",
-          "evidence": []
+          "value": 1
         },
         "Self-reliance": {
-          "method": "curator-estimate",
-          "confidence": "unassessed",
-          "evidence": []
+          "value": 1
         },
         "Self-Efficacy": {
-          "method": "curator-estimate",
-          "confidence": "unassessed",
-          "evidence": []
+          "value": 4
         },
         "Sensitivity": {
-          "method": "curator-estimate",
-          "confidence": "unassessed",
-          "evidence": []
+          "value": 4
         },
         "Self-transcendence": {
-          "method": "curator-estimate",
-          "confidence": "unassessed",
-          "evidence": []
+          "value": 3
         },
         "Optimism": {
-          "method": "curator-estimate",
-          "confidence": "unassessed",
-          "evidence": []
+          "value": 3
         },
         "Intuition": {
-          "method": "curator-estimate",
-          "confidence": "unassessed",
-          "evidence": []
+          "value": 2
         },
         "Perceiving": {
-          "method": "curator-estimate",
-          "confidence": "unassessed",
-          "evidence": []
+          "value": 5
         },
         "Creativity": {
-          "method": "curator-estimate",
-          "confidence": "unassessed",
-          "evidence": []
+          "value": 4
         },
         "Openness": {
-          "method": "curator-estimate",
-          "confidence": "unassessed",
-          "evidence": []
+          "value": 4
         },
         "Self-awareness": {
-          "method": "curator-estimate",
-          "confidence": "unassessed",
-          "evidence": []
+          "value": 4
         },
         "Bias": {
-          "method": "curator-estimate",
-          "confidence": "unassessed",
-          "evidence": []
+          "value": 5
         }
       }
     }

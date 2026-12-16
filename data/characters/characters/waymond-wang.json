@@ -26,189 +26,97 @@
       "notes": "Externally hosted character image selected for non-commercial editorial display. The project does not claim ownership or a reuse license. Replace if the host removes the image or permission is required. Downloaded into the repository from the original source URL; local storage does not imply a reuse license."
     },
     "sim30_profile": {
-      "model_version": 1,
+      "model_version": 2,
       "scores": {
-        "Extraversion": 2,
-        "Assertiveness": 4,
-        "Leadership": 4,
-        "Competition": 5,
-        "Antagonism": 4,
-        "Bluntness": 4,
-        "Playfulness": 1,
-        "Honesty": 2,
-        "Trust": 4,
-        "Arrogance": 2,
-        "Emotion": 2,
-        "Neuroticism": 3,
-        "Impulsiveness": 4,
-        "Adventure": 3,
-        "Resentment": 5,
-        "Entitlement": 3,
-        "Determination": 2,
-        "Discipline": 2,
-        "Freedom": 3,
-        "Self-reliance": 4,
-        "Self-Efficacy": 1,
-        "Sensitivity": 1,
-        "Self-transcendence": 2,
-        "Optimism": 1,
-        "Intuition": 4,
-        "Perceiving": 2,
-        "Creativity": 1,
-        "Openness": 2,
-        "Self-awareness": 1,
-        "Bias": 4
-      },
-      "score_provenance": {
         "Extraversion": {
-          "method": "curator-estimate",
-          "confidence": "unassessed",
-          "evidence": []
+          "value": 2
         },
         "Assertiveness": {
-          "method": "curator-estimate",
-          "confidence": "unassessed",
-          "evidence": []
+          "value": 4
         },
         "Leadership": {
-          "method": "curator-estimate",
-          "confidence": "unassessed",
-          "evidence": []
+          "value": 4
         },
         "Competition": {
-          "method": "curator-estimate",
-          "confidence": "unassessed",
-          "evidence": []
+          "value": 5
         },
         "Antagonism": {
-          "method": "curator-estimate",
-          "confidence": "unassessed",
-          "evidence": []
+          "value": 4
         },
         "Bluntness": {
-          "method": "curator-estimate",
-          "confidence": "unassessed",
-          "evidence": []
+          "value": 4
         },
         "Playfulness": {
-          "method": "curator-estimate",
-          "confidence": "unassessed",
-          "evidence": []
+          "value": 1
         },
         "Honesty": {
-          "method": "curator-estimate",
-          "confidence": "unassessed",
-          "evidence": []
+          "value": 2
         },
         "Trust": {
-          "method": "curator-estimate",
-          "confidence": "unassessed",
-          "evidence": []
+          "value": 4
         },
         "Arrogance": {
-          "method": "curator-estimate",
-          "confidence": "unassessed",
-          "evidence": []
+          "value": 2
         },
         "Emotion": {
-          "method": "curator-estimate",
-          "confidence": "unassessed",
-          "evidence": []
+          "value": 2
         },
         "Neuroticism": {
-          "method": "curator-estimate",
-          "confidence": "unassessed",
-          "evidence": []
+          "value": 3
         },
         "Impulsiveness": {
-          "method": "curator-estimate",
-          "confidence": "unassessed",
-          "evidence": []
+          "value": 4
         },
         "Adventure": {
-          "method": "curator-estimate",
-          "confidence": "unassessed",
-          "evidence": []
+          "value": 3
         },
         "Resentment": {
-          "method": "curator-estimate",
-          "confidence": "unassessed",
-          "evidence": []
+          "value": 5
         },
         "Entitlement": {
-          "method": "curator-estimate",
-          "confidence": "unassessed",
-          "evidence": []
+          "value": 3
         },
         "Determination": {
-          "method": "curator-estimate",
-          "confidence": "unassessed",
-          "evidence": []
+          "value": 2
         },
         "Discipline": {
-          "method": "curator-estimate",
-          "confidence": "unassessed",
-          "evidence": []
+          "value": 2
         },
         "Freedom": {
-          "method": "curator-estimate",
-          "confidence": "unassessed",
-          "evidence": []
+          "value": 3
         },
         "Self-reliance": {
-          "method": "curator-estimate",
-          "confidence": "unassessed",
-          "evidence": []
+          "value": 4
         },
         "Self-Efficacy": {
-          "method": "curator-estimate",
-          "confidence": "unassessed",
-          "evidence": []
+          "value": 1
         },
         "Sensitivity": {
-          "method": "curator-estimate",
-          "confidence": "unassessed",
-          "evidence": []
+          "value": 1
         },
         "Self-transcendence": {
-          "method": "curator-estimate",
-          "confidence": "unassessed",
-          "evidence": []
+          "value": 2
         },
         "Optimism": {
-          "method": "curator-estimate",
-          "confidence": "unassessed",
-          "evidence": []
+          "value": 1
         },
         "Intuition": {
-          "method": "curator-estimate",
-          "confidence": "unassessed",
-          "evidence": []
+          "value": 4
         },
         "Perceiving": {
-          "method": "curator-estimate",
-          "confidence": "unassessed",
-          "evidence": []
+          "value": 2
         },
         "Creativity": {
-          "method": "curator-estimate",
-          "confidence": "unassessed",
-          "evidence": []
+          "value": 1
         },
         "Openness": {
-          "method": "curator-estimate",
-          "confidence": "unassessed",
-          "evidence": []
+          "value": 2
         },
         "Self-awareness": {
-          "method": "curator-estimate",
-          "confidence": "unassessed",
-          "evidence": []
+          "value": 1
         },
         "Bias": {
-          "method": "curator-estimate",
-          "confidence": "unassessed",
-          "evidence": []
+          "value": 4
         }
       }
     }

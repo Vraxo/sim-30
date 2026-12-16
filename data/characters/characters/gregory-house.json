@@ -26,189 +26,97 @@
       "notes": "Externally hosted editorial image for Dr. Gregory House. The project does not claim ownership or a reuse license. Replace if the host removes the image or permission is required. Downloaded into the repository from the original source URL; local storage does not imply a reuse license."
     },
     "sim30_profile": {
-      "model_version": 1,
+      "model_version": 2,
       "scores": {
-        "Extraversion": 4,
-        "Assertiveness": 1,
-        "Leadership": 2,
-        "Competition": 2,
-        "Antagonism": 2,
-        "Bluntness": 4,
-        "Playfulness": 4,
-        "Honesty": 2,
-        "Trust": 4,
-        "Arrogance": 1,
-        "Emotion": 4,
-        "Neuroticism": 3,
-        "Impulsiveness": 2,
-        "Adventure": 1,
-        "Resentment": 4,
-        "Entitlement": 2,
-        "Determination": 1,
-        "Discipline": 1,
-        "Freedom": 1,
-        "Self-reliance": 1,
-        "Self-Efficacy": 1,
-        "Sensitivity": 3,
-        "Self-transcendence": 4,
-        "Optimism": 2,
-        "Intuition": 4,
-        "Perceiving": 3,
-        "Creativity": 1,
-        "Openness": 2,
-        "Self-awareness": 2,
-        "Bias": 1
-      },
-      "score_provenance": {
         "Extraversion": {
-          "method": "curator-estimate",
-          "confidence": "unassessed",
-          "evidence": []
+          "value": 4
         },
         "Assertiveness": {
-          "method": "curator-estimate",
-          "confidence": "unassessed",
-          "evidence": []
+          "value": 1
         },
         "Leadership": {
-          "method": "curator-estimate",
-          "confidence": "unassessed",
-          "evidence": []
+          "value": 2
         },
         "Competition": {
-          "method": "curator-estimate",
-          "confidence": "unassessed",
-          "evidence": []
+          "value": 2
         },
         "Antagonism": {
-          "method": "curator-estimate",
-          "confidence": "unassessed",
-          "evidence": []
+          "value": 2
         },
         "Bluntness": {
-          "method": "curator-estimate",
-          "confidence": "unassessed",
-          "evidence": []
+          "value": 4
         },
         "Playfulness": {
-          "method": "curator-estimate",
-          "confidence": "unassessed",
-          "evidence": []
+          "value": 4
         },
         "Honesty": {
-          "method": "curator-estimate",
-          "confidence": "unassessed",
-          "evidence": []
+          "value": 2
         },
         "Trust": {
-          "method": "curator-estimate",
-          "confidence": "unassessed",
-          "evidence": []
+          "value": 4
         },
         "Arrogance": {
-          "method": "curator-estimate",
-          "confidence": "unassessed",
-          "evidence": []
+          "value": 1
         },
         "Emotion": {
-          "method": "curator-estimate",
-          "confidence": "unassessed",
-          "evidence": []
+          "value": 4
         },
         "Neuroticism": {
-          "method": "curator-estimate",
-          "confidence": "unassessed",
-          "evidence": []
+          "value": 3
         },
         "Impulsiveness": {
-          "method": "curator-estimate",
-          "confidence": "unassessed",
-          "evidence": []
+          "value": 2
         },
         "Adventure": {
-          "method": "curator-estimate",
-          "confidence": "unassessed",
-          "evidence": []
+          "value": 1
         },
         "Resentment": {
-          "method": "curator-estimate",
-          "confidence": "unassessed",
-          "evidence": []
+          "value": 4
         },
         "Entitlement": {
-          "method": "curator-estimate",
-          "confidence": "unassessed",
-          "evidence": []
+          "value": 2
         },
         "Determination": {
-          "method": "curator-estimate",
-          "confidence": "unassessed",
-          "evidence": []
+          "value": 1
         },
         "Discipline": {
-          "method": "curator-estimate",
-          "confidence": "unassessed",
-          "evidence": []
+          "value": 1
         },
         "Freedom": {
-          "method": "curator-estimate",
-          "confidence": "unassessed",
-          "evidence": []
+          "value": 1
         },
         "Self-reliance": {
-          "method": "curator-estimate",
-          "confidence": "unassessed",
-          "evidence": []
+          "value": 1
         },
         "Self-Efficacy": {
-          "method": "curator-estimate",
-          "confidence": "unassessed",
-          "evidence": []
+          "value": 1
         },
         "Sensitivity": {
-          "method": "curator-estimate",
-          "confidence": "unassessed",
-          "evidence": []
+          "value": 3
         },
         "Self-transcendence": {
-          "method": "curator-estimate",
-          "confidence": "unassessed",
-          "evidence": []
+          "value": 4
         },
         "Optimism": {
-          "method": "curator-estimate",
-          "confidence": "unassessed",
-          "evidence": []
+          "value": 2
         },
         "Intuition": {
-          "method": "curator-estimate",
-          "confidence": "unassessed",
-          "evidence": []
+          "value": 4
         },
         "Perceiving": {
-          "method": "curator-estimate",
-          "confidence": "unassessed",
-          "evidence": []
+          "value": 3
         },
         "Creativity": {
-          "method": "curator-estimate",
-          "confidence": "unassessed",
-          "evidence": []
+          "value": 1
         },
         "Openness": {
-          "method": "curator-estimate",
-          "confidence": "unassessed",
-          "evidence": []
+          "value": 2
         },
         "Self-awareness": {
-          "method": "curator-estimate",
-          "confidence": "unassessed",
-          "evidence": []
+          "value": 2
         },
         "Bias": {
-          "method": "curator-estimate",
-          "confidence": "unassessed",
-          "evidence": []
+          "value": 1
         }
       }
     }

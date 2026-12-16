@@ -33,189 +33,97 @@
       "notes": "Photograph of Samuel L. Jackson as Nick Fury. Externally hosted; the project does not claim ownership or reuse permission. Downloaded into the repository from the original source URL; local storage does not imply a reuse license."
     },
     "sim30_profile": {
-      "model_version": 1,
+      "model_version": 2,
       "scores": {
-        "Extraversion": 4,
-        "Assertiveness": 2,
-        "Leadership": 1,
-        "Competition": 2,
-        "Antagonism": 2,
-        "Bluntness": 5,
-        "Playfulness": 5,
-        "Honesty": 5,
-        "Trust": 5,
-        "Arrogance": 4,
-        "Emotion": 4,
-        "Neuroticism": 3,
-        "Impulsiveness": 2,
-        "Adventure": 1,
-        "Resentment": 2,
-        "Entitlement": 1,
-        "Determination": 1,
-        "Discipline": 3,
-        "Freedom": 1,
-        "Self-reliance": 1,
-        "Self-Efficacy": 1,
-        "Sensitivity": 4,
-        "Self-transcendence": 5,
-        "Optimism": 1,
-        "Intuition": 2,
-        "Perceiving": 5,
-        "Creativity": 3,
-        "Openness": 5,
-        "Self-awareness": 2,
-        "Bias": 5
-      },
-      "score_provenance": {
         "Extraversion": {
-          "method": "curator-estimate",
-          "confidence": "unassessed",
-          "evidence": []
+          "value": 4
         },
         "Assertiveness": {
-          "method": "curator-estimate",
-          "confidence": "unassessed",
-          "evidence": []
+          "value": 2
         },
         "Leadership": {
-          "method": "curator-estimate",
-          "confidence": "unassessed",
-          "evidence": []
+          "value": 1
         },
         "Competition": {
-          "method": "curator-estimate",
-          "confidence": "unassessed",
-          "evidence": []
+          "value": 2
         },
         "Antagonism": {
-          "method": "curator-estimate",
-          "confidence": "unassessed",
-          "evidence": []
+          "value": 2
         },
         "Bluntness": {
-          "method": "curator-estimate",
-          "confidence": "unassessed",
-          "evidence": []
+          "value": 5
         },
         "Playfulness": {
-          "method": "curator-estimate",
-          "confidence": "unassessed",
-          "evidence": []
+          "value": 5
         },
         "Honesty": {
-          "method": "curator-estimate",
-          "confidence": "unassessed",
-          "evidence": []
+          "value": 5
         },
         "Trust": {
-          "method": "curator-estimate",
-          "confidence": "unassessed",
-          "evidence": []
+          "value": 5
         },
         "Arrogance": {
-          "method": "curator-estimate",
-          "confidence": "unassessed",
-          "evidence": []
+          "value": 4
         },
         "Emotion": {
-          "method": "curator-estimate",
-          "confidence": "unassessed",
-          "evidence": []
+          "value": 4
         },
         "Neuroticism": {
-          "method": "curator-estimate",
-          "confidence": "unassessed",
-          "evidence": []
+          "value": 3
         },
         "Impulsiveness": {
-          "method": "curator-estimate",
-          "confidence": "unassessed",
-          "evidence": []
+          "value": 2
         },
         "Adventure": {
-          "method": "curator-estimate",
-          "confidence": "unassessed",
-          "evidence": []
+          "value": 1
         },
         "Resentment": {
-          "method": "curator-estimate",
-          "confidence": "unassessed",
-          "evidence": []
+          "value": 2
         },
         "Entitlement": {
-          "method": "curator-estimate",
-          "confidence": "unassessed",
-          "evidence": []
+          "value": 1
         },
         "Determination": {
-          "method": "curator-estimate",
-          "confidence": "unassessed",
-          "evidence": []
+          "value": 1
         },
         "Discipline": {
-          "method": "curator-estimate",
-          "confidence": "unassessed",
-          "evidence": []
+          "value": 3
         },
         "Freedom": {
-          "method": "curator-estimate",
-          "confidence": "unassessed",
-          "evidence": []
+          "value": 1
         },
         "Self-reliance": {
-          "method": "curator-estimate",
-          "confidence": "unassessed",
-          "evidence": []
+          "value": 1
         },
         "Self-Efficacy": {
-          "method": "curator-estimate",
-          "confidence": "unassessed",
-          "evidence": []
+          "value": 1
         },
         "Sensitivity": {
-          "method": "curator-estimate",
-          "confidence": "unassessed",
-          "evidence": []
+          "value": 4
         },
         "Self-transcendence": {
-          "method": "curator-estimate",
-          "confidence": "unassessed",
-          "evidence": []
+          "value": 5
         },
         "Optimism": {
-          "method": "curator-estimate",
-          "confidence": "unassessed",
-          "evidence": []
+          "value": 1
         },
         "Intuition": {
-          "method": "curator-estimate",
-          "confidence": "unassessed",
-          "evidence": []
+          "value": 2
         },
         "Perceiving": {
-          "method": "curator-estimate",
-          "confidence": "unassessed",
-          "evidence": []
+          "value": 5
         },
         "Creativity": {
-          "method": "curator-estimate",
-          "confidence": "unassessed",
-          "evidence": []
+          "value": 3
         },
         "Openness": {
-          "method": "curator-estimate",
-          "confidence": "unassessed",
-          "evidence": []
+          "value": 5
         },
         "Self-awareness": {
-          "method": "curator-estimate",
-          "confidence": "unassessed",
-          "evidence": []
+          "value": 2
         },
         "Bias": {
-          "method": "curator-estimate",
-          "confidence": "unassessed",
-          "evidence": []
+          "value": 5
         }
       }
     }

@@ -135,7 +135,7 @@ import { CATEGORY_ORDER } from "../assessment/copy.js";
     ? question.fa.options[String(level)]
     : question.en.options[String(level)];
   const spectrumName = (question) => state.language === "fa" ? question.fa.id : question.id;
-  const profileScore = (character, dimensionId) => character.sim30_profile?.scores?.[dimensionId];
+  const profileScore = (character, dimensionId) => character.sim30_profile?.scores?.[dimensionId]?.value;
 
   function createAvatarBars(scores) {
     const center = 50;
@@ -151,12 +151,12 @@ import { CATEGORY_ORDER } from "../assessment/copy.js";
     for (const category of CATEGORY_ORDER) {
       for (const question of QUESTIONS.filter((item) => item.category === category)) {
         const angle = startAngle + position * step;
-        const height = (6 - scores[question.id]) * (maxHeight / 5);
+        const height = (6 - scores[question.id]?.value) * (maxHeight / 5);
         const x1 = center + innerRadius * Math.cos(angle);
         const y1 = center + innerRadius * Math.sin(angle);
         const x2 = center + (innerRadius + height) * Math.cos(angle);
         const y2 = center + (innerRadius + height) * Math.sin(angle);
-        lines.push(`<line x1="${x1.toFixed(2)}" y1="${y1.toFixed(2)}" x2="${x2.toFixed(2)}" y2="${y2.toFixed(2)}" stroke="var(--level-${scores[question.id]})" stroke-width="2.5" stroke-linecap="round"/>`);
+        lines.push(`<line x1="${x1.toFixed(2)}" y1="${y1.toFixed(2)}" x2="${x2.toFixed(2)}" y2="${y2.toFixed(2)}" stroke="var(--level-${scores[question.id]?.value})" stroke-width="2.5" stroke-linecap="round"/>`);
         position += 1;
       }
       position += gap;
@@ -207,7 +207,7 @@ import { CATEGORY_ORDER } from "../assessment/copy.js";
     if (!scores) return null;
     return CATEGORY_ORDER.map((category) => {
       const traits = QUESTIONS.filter((question) => question.category === category);
-      const values = traits.map((trait) => scores[trait.id]);
+      const values = traits.map((trait) => scores[trait.id]?.value);
       if (values.some((score) => !Number.isFinite(score))) return null;
       const average = values.reduce((sum, score) => sum + score, 0) / values.length;
       return average < 3 ? "A" : average > 3 ? "R" : "B";
@@ -349,13 +349,12 @@ import { CATEGORY_ORDER } from "../assessment/copy.js";
     const scores = character.sim30_profile.scores;
     const signature = CATEGORY_ORDER.map((category) => {
       const traits = QUESTIONS.filter((question) => question.category === category);
-      const average = traits.reduce((sum, trait) => sum + scores[trait.id], 0) / traits.length;
+      const average = traits.reduce((sum, trait) => sum + scores[trait.id].value, 0) / traits.length;
       return average < 3 ? "A" : average > 3 ? "R" : "B";
     }).join("");
     const profileChartMarkup = allQuestions().map((question) => {
       const score = profileScore(character, question.id);
-      const provenance = character.sim30_profile?.score_provenance?.[question.id];
-      const rationale = provenance?.rationale || "No rationale recorded.";
+      const rationale = character.sim30_profile?.scores?.[question.id]?.rationale || "No rationale recorded.";
       const accessibleDescription = spectrumName(question) + ": " + score + " out of 5. " + rationale;
       return `
         <button class="atlas-profile-bar-item" type="button"
@@ -545,7 +544,7 @@ import { CATEGORY_ORDER } from "../assessment/copy.js";
         const scores = profile?.scores;
         if (profile?.model_version !== profileModel.version ||
             !scores || Object.keys(scores).length !== 30 ||
-            questionDimensions.some((dimension) => !Number.isInteger(scores[dimension]) || scores[dimension] < 1 || scores[dimension] > 5)) {
+            questionDimensions.some((dimension) => !Number.isInteger(scores[dimension]?.value) || scores[dimension].value < 1 || scores[dimension].value > 5 || (scores[dimension].rationale !== undefined && (typeof scores[dimension].rationale !== "string" || !scores[dimension].rationale.trim())))) {
           throw new Error(`Invalid or incomplete 30-score profile: ${entry.id}`);
         }
         charactersById.set(entry.id, character);
