@@ -28,7 +28,7 @@
       respondents: "Respondents", rank: "Rank", sample: "n = {count}",
       notOfficial: "Crowd-sourced descriptive rating · not a SIM-30 score",
       notAssessed: "No representative has been selected for this level yet.",
-      openSource: "Open source ↗", noEvidence: "No quantitative evidence recorded.",
+      sourceCharacter: "Character ratings ↗", openSource: "Dataset & methodology ↗", noEvidence: "No quantitative evidence recorded.",
       disclaimer: "Character placements are curated interpretations supported by cited evidence, not official or clinical personality assessments. Unfilled levels remain unassessed.",
       characterCount: "{count} characters", spectrumCount: "{count} spectrums",
       assignment: "Level {level} · {label}", profileFor: "Character profile",
@@ -62,7 +62,7 @@
       respondents: "پاسخ‌دهندگان", rank: "رتبه", sample: "تعداد نمونه: {count}",
       notOfficial: "امتیاز توصیفی جمع‌سپاری‌شده · نه امتیاز SIM-30",
       notAssessed: "هنوز شخصیتی برای این سطح انتخاب نشده است.",
-      openSource: "مشاهدهٔ منبع ↗", noEvidence: "شواهد کمّی ثبت نشده است.",
+      sourceCharacter: "امتیازهای شخصیت ↗", openSource: "مجموعه‌داده و روش‌شناسی ↗", noEvidence: "شواهد کمّی ثبت نشده است.",
       disclaimer: "جایگاه شخصیت‌ها تفسیرهای گزینش‌شده بر پایهٔ شواهد ارجاع‌شده هستند، نه ارزیابی رسمی یا بالینی شخصیت. سطوح خالی همچنان ارزیابی‌نشده‌اند.",
       characterCount: "{count} شخصیت", spectrumCount: "{count} طیف",
       assignment: "سطح {level} · {label}", profileFor: "پروفایل شخصیت",
@@ -288,10 +288,13 @@
         </article>`;
     }).join("") : `<p class="atlas-empty-state">${escapeHtml(t("notAssessed"))}</p>`;
 
-    const sourceLinks = [...new Set(assignments.map((assignment) => {
-      const source = state.sources[assignment.evidence?.[0]?.source_id];
-      return source?.url || character.source_page || "";
-    }).filter(Boolean))];
+    const sourceLinks = [
+      ...(character.source_page ? [{ url: character.source_page, label: t("sourceCharacter") }] : []),
+      ...[...new Set(assignments.map((assignment) => {
+        const source = state.sources[assignment.evidence?.[0]?.source_id];
+        return source?.methodology_url || source?.dataset_url || source?.url || "";
+      }).filter(Boolean))].map((url) => ({ url, label: t("openSource") }))
+    ];
 
     target.hidden = false;
     target.innerHTML = `
@@ -299,7 +302,7 @@
       <div class="atlas-character-meta"><span>${escapeHtml(t("work"))}: ${escapeHtml(character.work)}</span><span>${escapeHtml(t("medium"))}: ${escapeHtml(media)}</span>${character.portrayed_by ? `<span>Portrayed by: ${escapeHtml(character.portrayed_by)}</span>` : ""}</div>
       <div class="atlas-detail-subheading"><h4>${escapeHtml(t("representedLevels"))}</h4></div>
       <div class="atlas-assignment-list">${assignmentMarkup}</div>
-      ${sourceLinks.length ? `<div class="atlas-source-links">${sourceLinks.map((url) => `<a href="${escapeHtml(url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(t("openSource"))}</a>`).join("")}</div>` : ""}
+      ${sourceLinks.length ? `<div class="atlas-source-links">${sourceLinks.map((source) => `<a href="${escapeHtml(source.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(source.label)}</a>`).join("")}</div>` : ""}
     `;
     $("atlasCloseCharacter").addEventListener("click", () => {
       state.selectedCharacter = null;
