@@ -244,7 +244,7 @@
 
     $("atlasCharacterGrid").innerHTML = matches.map((character) => {
       const displayName = characterName(character);
-      const initials = String(displayName || "?").split(/\\s+/).slice(0, 2).map((part) => part[0] || "").join("").toUpperCase();
+      const initials = String(displayName || "?").split(/\s+/).slice(0, 2).map((part) => part[0] || "").join("").toUpperCase();
       const active = state.selectedCharacter === character.id;
       return `
         <button class="atlas-character-card${active ? " is-selected" : ""}" type="button" data-character-id="${escapeHtml(character.id)}" aria-pressed="${active}">
