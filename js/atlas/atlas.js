@@ -363,7 +363,7 @@ import { CATEGORY_ORDER } from "../assessment/copy.js";
             .map((item) => [item.locator, item.note].filter(Boolean).join(": "))
             .filter(Boolean)
             .join(" · ");
-          const tooltip = [rationale, evidence].filter(Boolean).join("\\n\\n");
+          const tooltip = [rationale, evidence].filter(Boolean).join("\n\n");
           const accessibleDescription = spectrumName(question) + ": " + score + " out of 5. " + rationale;
           return `
             <button class="atlas-profile-bar-item" type="button"
