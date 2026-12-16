@@ -121,7 +121,7 @@
   .app-shell { width: min(100% - 32px, 1100px); }
   .atlas-overview { grid-template-columns: 1fr 1fr; }
   .atlas-stat-progress { grid-column: 1 / -1; }
-  .atlas-filters { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .atlas-filters { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .atlas-search-wrap { grid-column: 1 / -1; }
   .atlas-spectrum-layout { grid-template-columns: 1fr; }
   .atlas-spectrum-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); max-height: 280px; }
@@ -525,7 +525,7 @@
 .atlas-filters {
   display: grid;
   flex: 1 1 auto;
-  grid-template-columns: minmax(220px, 1.7fr) repeat(3, minmax(115px, .72fr));
+  grid-template-columns: minmax(190px, 1.6fr) repeat(4, minmax(105px, .72fr));
   gap: 8px;
   min-width: 0;
   margin: 0;
