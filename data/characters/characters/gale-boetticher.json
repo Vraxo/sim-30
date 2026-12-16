@@ -1,0 +1,116 @@
+{
+  "schema_version": 1,
+  "character": {
+    "id": "gale-boetticher",
+    "name": "Gale Boetticher",
+    "name_fa": "گیل بوتیچر",
+    "work": "Breaking Bad",
+    "format": "television series character",
+    "portrayed_by": "David Costabile",
+    "source_page": "https://www.tvmaze.com/shows/169/breaking-bad/characters",
+    "source_materials": [
+      {
+        "title": "Breaking Bad",
+        "type": "television_series",
+        "creator": "Vince Gilligan",
+        "year": 2008,
+        "role": "portrayal"
+      }
+    ],
+    "sim30_profile": {
+      "model_version": 2,
+      "scores": {
+        "Extraversion": {
+          "value": 2
+        },
+        "Assertiveness": {
+          "value": 4
+        },
+        "Leadership": {
+          "value": 4
+        },
+        "Competition": {
+          "value": 5
+        },
+        "Antagonism": {
+          "value": 4
+        },
+        "Bluntness": {
+          "value": 4
+        },
+        "Playfulness": {
+          "value": 2
+        },
+        "Honesty": {
+          "value": 2
+        },
+        "Trust": {
+          "value": 3
+        },
+        "Arrogance": {
+          "value": 3
+        },
+        "Emotion": {
+          "value": 1
+        },
+        "Neuroticism": {
+          "value": 2
+        },
+        "Impulsiveness": {
+          "value": 3
+        },
+        "Adventure": {
+          "value": 3
+        },
+        "Resentment": {
+          "value": 4
+        },
+        "Entitlement": {
+          "value": 4
+        },
+        "Determination": {
+          "value": 2
+        },
+        "Discipline": {
+          "value": 1
+        },
+        "Freedom": {
+          "value": 3
+        },
+        "Self-reliance": {
+          "value": 3
+        },
+        "Self-Efficacy": {
+          "value": 2
+        },
+        "Sensitivity": {
+          "value": 1
+        },
+        "Self-transcendence": {
+          "value": 2
+        },
+        "Optimism": {
+          "value": 2
+        },
+        "Intuition": {
+          "value": 1
+        },
+        "Perceiving": {
+          "value": 4
+        },
+        "Creativity": {
+          "value": 1
+        },
+        "Openness": {
+          "value": 1
+        },
+        "Self-awareness": {
+          "value": 2
+        },
+        "Bias": {
+          "value": 3
+        }
+      }
+    }
+  }
+}

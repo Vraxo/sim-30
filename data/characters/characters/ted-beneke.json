@@ -1,0 +1,117 @@
+{
+  "schema_version": 1,
+  "character": {
+    "id": "ted-beneke",
+    "name": "Ted Beneke",
+    "name_fa": "تد بنیکی",
+    "work": "Breaking Bad",
+    "format": "television series character",
+    "portrayed_by": "Christopher Cousins",
+    "source_page": "https://www.tvmaze.com/shows/169/breaking-bad/characters",
+    "source_materials": [
+      {
+        "title": "Breaking Bad",
+        "type": "television_series",
+        "creator": "Vince Gilligan",
+        "year": 2008,
+        "role": "portrayal"
+      }
+    ],
+    "image": "https://static.tvmaze.com/uploads/images/medium_portrait/0/2412.jpg",
+    "sim30_profile": {
+      "model_version": 2,
+      "scores": {
+        "Extraversion": {
+          "value": 2
+        },
+        "Assertiveness": {
+          "value": 3
+        },
+        "Leadership": {
+          "value": 3
+        },
+        "Competition": {
+          "value": 1
+        },
+        "Antagonism": {
+          "value": 5
+        },
+        "Bluntness": {
+          "value": 3
+        },
+        "Playfulness": {
+          "value": 3
+        },
+        "Honesty": {
+          "value": 2
+        },
+        "Trust": {
+          "value": 5
+        },
+        "Arrogance": {
+          "value": 1
+        },
+        "Emotion": {
+          "value": 3
+        },
+        "Neuroticism": {
+          "value": 2
+        },
+        "Impulsiveness": {
+          "value": 3
+        },
+        "Adventure": {
+          "value": 3
+        },
+        "Resentment": {
+          "value": 2
+        },
+        "Entitlement": {
+          "value": 1
+        },
+        "Determination": {
+          "value": 3
+        },
+        "Discipline": {
+          "value": 4
+        },
+        "Freedom": {
+          "value": 3
+        },
+        "Self-reliance": {
+          "value": 4
+        },
+        "Self-Efficacy": {
+          "value": 2
+        },
+        "Sensitivity": {
+          "value": 4
+        },
+        "Self-transcendence": {
+          "value": 4
+        },
+        "Optimism": {
+          "value": 3
+        },
+        "Intuition": {
+          "value": 4
+        },
+        "Perceiving": {
+          "value": 4
+        },
+        "Creativity": {
+          "value": 3
+        },
+        "Openness": {
+          "value": 3
+        },
+        "Self-awareness": {
+          "value": 4
+        },
+        "Bias": {
+          "value": 2
+        }
+      }
+    }
+  }
+}

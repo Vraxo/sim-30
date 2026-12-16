@@ -1,0 +1,124 @@
+{
+  "schema_version": 1,
+  "character": {
+    "id": "steven-gomez",
+    "name": "Steven Gomez",
+    "name_fa": "استیون گومز",
+    "work": "Breaking Bad / Better Call Saul",
+    "format": "television series character",
+    "portrayed_by": "Steven Michael Quezada",
+    "source_page": "https://www.tvmaze.com/shows/169/breaking-bad/characters",
+    "source_materials": [
+      {
+        "title": "Breaking Bad",
+        "type": "television_series",
+        "creator": "Vince Gilligan",
+        "year": 2008,
+        "role": "portrayal"
+      },
+      {
+        "title": "Better Call Saul",
+        "type": "television_series",
+        "creator": "Vince Gilligan",
+        "year": 2015,
+        "role": "portrayal"
+      }
+    ],
+    "image": "https://static.tvmaze.com/uploads/images/medium_portrait/0/2413.jpg",
+    "sim30_profile": {
+      "model_version": 2,
+      "scores": {
+        "Extraversion": {
+          "value": 2
+        },
+        "Assertiveness": {
+          "value": 3
+        },
+        "Leadership": {
+          "value": 3
+        },
+        "Competition": {
+          "value": 4
+        },
+        "Antagonism": {
+          "value": 4
+        },
+        "Bluntness": {
+          "value": 3
+        },
+        "Playfulness": {
+          "value": 2
+        },
+        "Honesty": {
+          "value": 2
+        },
+        "Trust": {
+          "value": 3
+        },
+        "Arrogance": {
+          "value": 3
+        },
+        "Emotion": {
+          "value": 2
+        },
+        "Neuroticism": {
+          "value": 2
+        },
+        "Impulsiveness": {
+          "value": 3
+        },
+        "Adventure": {
+          "value": 3
+        },
+        "Resentment": {
+          "value": 4
+        },
+        "Entitlement": {
+          "value": 3
+        },
+        "Determination": {
+          "value": 2
+        },
+        "Discipline": {
+          "value": 2
+        },
+        "Freedom": {
+          "value": 3
+        },
+        "Self-reliance": {
+          "value": 3
+        },
+        "Self-Efficacy": {
+          "value": 3
+        },
+        "Sensitivity": {
+          "value": 1
+        },
+        "Self-transcendence": {
+          "value": 2
+        },
+        "Optimism": {
+          "value": 3
+        },
+        "Intuition": {
+          "value": 3
+        },
+        "Perceiving": {
+          "value": 3
+        },
+        "Creativity": {
+          "value": 3
+        },
+        "Openness": {
+          "value": 2
+        },
+        "Self-awareness": {
+          "value": 2
+        },
+        "Bias": {
+          "value": 3
+        }
+      }
+    }
+  }
+}

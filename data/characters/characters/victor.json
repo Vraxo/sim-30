@@ -1,0 +1,123 @@
+{
+  "schema_version": 1,
+  "character": {
+    "id": "victor",
+    "name": "Victor",
+    "name_fa": "ویکتور",
+    "work": "Breaking Bad / Better Call Saul",
+    "format": "television series character",
+    "portrayed_by": "Jeremiah Bitsui",
+    "source_page": "https://www.tvmaze.com/shows/169/breaking-bad/characters",
+    "source_materials": [
+      {
+        "title": "Breaking Bad",
+        "type": "television_series",
+        "creator": "Vince Gilligan",
+        "year": 2008,
+        "role": "portrayal"
+      },
+      {
+        "title": "Better Call Saul",
+        "type": "television_series",
+        "creator": "Vince Gilligan",
+        "year": 2015,
+        "role": "portrayal"
+      }
+    ],
+    "sim30_profile": {
+      "model_version": 2,
+      "scores": {
+        "Extraversion": {
+          "value": 5
+        },
+        "Assertiveness": {
+          "value": 1
+        },
+        "Leadership": {
+          "value": 2
+        },
+        "Competition": {
+          "value": 1
+        },
+        "Antagonism": {
+          "value": 1
+        },
+        "Bluntness": {
+          "value": 1
+        },
+        "Playfulness": {
+          "value": 5
+        },
+        "Honesty": {
+          "value": 5
+        },
+        "Trust": {
+          "value": 5
+        },
+        "Arrogance": {
+          "value": 2
+        },
+        "Emotion": {
+          "value": 5
+        },
+        "Neuroticism": {
+          "value": 4
+        },
+        "Impulsiveness": {
+          "value": 4
+        },
+        "Adventure": {
+          "value": 2
+        },
+        "Resentment": {
+          "value": 1
+        },
+        "Entitlement": {
+          "value": 1
+        },
+        "Determination": {
+          "value": 1
+        },
+        "Discipline": {
+          "value": 1
+        },
+        "Freedom": {
+          "value": 1
+        },
+        "Self-reliance": {
+          "value": 3
+        },
+        "Self-Efficacy": {
+          "value": 1
+        },
+        "Sensitivity": {
+          "value": 5
+        },
+        "Self-transcendence": {
+          "value": 5
+        },
+        "Optimism": {
+          "value": 4
+        },
+        "Intuition": {
+          "value": 4
+        },
+        "Perceiving": {
+          "value": 5
+        },
+        "Creativity": {
+          "value": 3
+        },
+        "Openness": {
+          "value": 4
+        },
+        "Self-awareness": {
+          "value": 5
+        },
+        "Bias": {
+          "value": 1
+        }
+      }
+    }
+  }
+}

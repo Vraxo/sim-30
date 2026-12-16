@@ -1,0 +1,124 @@
+{
+  "schema_version": 1,
+  "character": {
+    "id": "tyrus-kitt",
+    "name": "Tyrus Kitt",
+    "name_fa": "تایروس کیت",
+    "work": "Breaking Bad / Better Call Saul",
+    "format": "television series character",
+    "portrayed_by": "Ray Campbell",
+    "source_page": "https://www.tvmaze.com/shows/169/breaking-bad/characters",
+    "source_materials": [
+      {
+        "title": "Breaking Bad",
+        "type": "television_series",
+        "creator": "Vince Gilligan",
+        "year": 2008,
+        "role": "portrayal"
+      },
+      {
+        "title": "Better Call Saul",
+        "type": "television_series",
+        "creator": "Vince Gilligan",
+        "year": 2015,
+        "role": "portrayal"
+      }
+    ],
+    "image": "https://static.tvmaze.com/uploads/images/medium_portrait/167/418301.jpg",
+    "sim30_profile": {
+      "model_version": 2,
+      "scores": {
+        "Extraversion": {
+          "value": 5
+        },
+        "Assertiveness": {
+          "value": 2
+        },
+        "Leadership": {
+          "value": 3
+        },
+        "Competition": {
+          "value": 2
+        },
+        "Antagonism": {
+          "value": 2
+        },
+        "Bluntness": {
+          "value": 2
+        },
+        "Playfulness": {
+          "value": 5
+        },
+        "Honesty": {
+          "value": 5
+        },
+        "Trust": {
+          "value": 2
+        },
+        "Arrogance": {
+          "value": 2
+        },
+        "Emotion": {
+          "value": 4
+        },
+        "Neuroticism": {
+          "value": 4
+        },
+        "Impulsiveness": {
+          "value": 4
+        },
+        "Adventure": {
+          "value": 2
+        },
+        "Resentment": {
+          "value": 2
+        },
+        "Entitlement": {
+          "value": 2
+        },
+        "Determination": {
+          "value": 2
+        },
+        "Discipline": {
+          "value": 2
+        },
+        "Freedom": {
+          "value": 3
+        },
+        "Self-reliance": {
+          "value": 1
+        },
+        "Self-Efficacy": {
+          "value": 2
+        },
+        "Sensitivity": {
+          "value": 2
+        },
+        "Self-transcendence": {
+          "value": 5
+        },
+        "Optimism": {
+          "value": 4
+        },
+        "Intuition": {
+          "value": 4
+        },
+        "Perceiving": {
+          "value": 5
+        },
+        "Creativity": {
+          "value": 3
+        },
+        "Openness": {
+          "value": 4
+        },
+        "Self-awareness": {
+          "value": 5
+        },
+        "Bias": {
+          "value": 2
+        }
+      }
+    }
+  }
+}

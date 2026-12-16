@@ -1,0 +1,116 @@
+{
+  "schema_version": 1,
+  "character": {
+    "id": "gretchen-schwartz",
+    "name": "Gretchen Schwartz",
+    "name_fa": "گرتچن شوارتز",
+    "work": "Breaking Bad",
+    "format": "television series character",
+    "portrayed_by": "Jessica Hecht",
+    "source_page": "https://www.tvmaze.com/shows/169/breaking-bad/characters",
+    "source_materials": [
+      {
+        "title": "Breaking Bad",
+        "type": "television_series",
+        "creator": "Vince Gilligan",
+        "year": 2008,
+        "role": "portrayal"
+      }
+    ],
+    "sim30_profile": {
+      "model_version": 2,
+      "scores": {
+        "Extraversion": {
+          "value": 2
+        },
+        "Assertiveness": {
+          "value": 2
+        },
+        "Leadership": {
+          "value": 3
+        },
+        "Competition": {
+          "value": 3
+        },
+        "Antagonism": {
+          "value": 3
+        },
+        "Bluntness": {
+          "value": 4
+        },
+        "Playfulness": {
+          "value": 3
+        },
+        "Honesty": {
+          "value": 2
+        },
+        "Trust": {
+          "value": 2
+        },
+        "Arrogance": {
+          "value": 3
+        },
+        "Emotion": {
+          "value": 2
+        },
+        "Neuroticism": {
+          "value": 3
+        },
+        "Impulsiveness": {
+          "value": 3
+        },
+        "Adventure": {
+          "value": 3
+        },
+        "Resentment": {
+          "value": 4
+        },
+        "Entitlement": {
+          "value": 4
+        },
+        "Determination": {
+          "value": 3
+        },
+        "Discipline": {
+          "value": 2
+        },
+        "Freedom": {
+          "value": 4
+        },
+        "Self-reliance": {
+          "value": 3
+        },
+        "Self-Efficacy": {
+          "value": 3
+        },
+        "Sensitivity": {
+          "value": 2
+        },
+        "Self-transcendence": {
+          "value": 2
+        },
+        "Optimism": {
+          "value": 2
+        },
+        "Intuition": {
+          "value": 2
+        },
+        "Perceiving": {
+          "value": 3
+        },
+        "Creativity": {
+          "value": 2
+        },
+        "Openness": {
+          "value": 2
+        },
+        "Self-awareness": {
+          "value": 2
+        },
+        "Bias": {
+          "value": 3
+        }
+      }
+    }
+  }
+}

@@ -37,6 +37,27 @@
       "url": "https://www.tvmaze.com/shows/161/dexter/characters",
       "license": "Cast and character metadata reference; character imagery remains the property of its respective rights holders.",
       "limitations": "Used to cross-check series characters and performer credits; SIM-30 scores are independent editorial interpretations."
+    },
+    {
+      "id": "tvmaze-breaking-bad-character-catalog",
+      "title": "TVmaze — Breaking Bad cast and characters",
+      "url": "https://www.tvmaze.com/shows/169/breaking-bad/characters",
+      "license": "Cast and character metadata reference; portrait images remain the property of their respective rights holders.",
+      "limitations": "Used to cross-check cast names, performer credits, and portrait links. SIM-30 scores are independent editorial interpretations."
+    },
+    {
+      "id": "tvmaze-better-call-saul-character-catalog",
+      "title": "TVmaze — Better Call Saul cast and characters",
+      "url": "https://www.tvmaze.com/shows/618/better-call-saul/characters",
+      "license": "Cast and character metadata reference; portrait images remain the property of their respective rights holders.",
+      "limitations": "Used to cross-check cast names, performer credits, and portrait links. SIM-30 scores are independent editorial interpretations."
+    },
+    {
+      "id": "breaking-bad-franchise-character-reference",
+      "title": "List of characters in the Breaking Bad franchise",
+      "url": "https://en.wikipedia.org/wiki/List_of_characters_in_the_Breaking_Bad_franchise",
+      "license": "Reference only.",
+      "limitations": "Used as a cross-show continuity and supporting-character cross-check; not a source of SIM-30 scores."
     }
   ]
 }
