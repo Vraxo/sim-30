@@ -3,7 +3,7 @@ name: Archive character portraits
 on:
   push:
     branches:
-      - assets/local-character-portraits
+      - assets/retry-blocked-portraits
     paths:
       - ".github/workflows/archive-character-portraits.yml"
       - "scripts/archive-character-portraits.mjs"
@@ -18,7 +18,7 @@ jobs:
       - name: Check out repository
         uses: actions/checkout@v4
         with:
-          ref: assets/local-character-portraits
+          ref: ${{ github.ref }}
       - name: Set up Node.js
         uses: actions/setup-node@v4
         with:
