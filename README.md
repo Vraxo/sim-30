@@ -20,7 +20,7 @@ Each spectrum uses five descriptive levels along an activation-to-restraint axis
 
 SIM-30 is an interpretive profile framework, not a clinical or diagnostic assessment.
 
-The [Character Atlas documentation](docs/characters/README.md) explains the canonical database in `data/characters/`, which stores one complete 30-dimensional profile for every character. The Atlas can filter and compare characters across any spectrum and score.
+The [Character Atlas documentation](docs/characters/README.md) explains the canonical database in `data/characters/`, where each character JSON stores its own complete 30-dimensional profile alongside its identity and source metadata. The Atlas can filter and compare characters across any spectrum and score.
 
 ## 🧭 Explore a profile
 

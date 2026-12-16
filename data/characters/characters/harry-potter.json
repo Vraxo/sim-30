@@ -31,6 +31,41 @@
       "source": "https://www.estrelando.com.br/foto/2017/07/23/ficou-marcado-para-sempre-confira-tudo-o-que-daniel-radcliffe-ja-falou-sobre-harry-potter-depois-do-fim-da-saga-217620",
       "license": "To be reviewed by the project maintainer.",
       "notes": "Film still of Daniel Radcliffe as Harry Potter. Externally hosted; the project does not claim ownership or reuse permission. Downloaded into the repository from the original source URL; local storage does not imply a reuse license."
+    },
+    "sim30_profile": {
+      "model_version": 1,
+      "scores": {
+        "Extraversion": 3,
+        "Assertiveness": 2,
+        "Leadership": 2,
+        "Competition": 3,
+        "Antagonism": 3,
+        "Bluntness": 2,
+        "Playfulness": 3,
+        "Honesty": 2,
+        "Trust": 2,
+        "Arrogance": 3,
+        "Emotion": 1,
+        "Neuroticism": 2,
+        "Impulsiveness": 1,
+        "Adventure": 2,
+        "Resentment": 1,
+        "Entitlement": 4,
+        "Determination": 2,
+        "Discipline": 1,
+        "Freedom": 2,
+        "Self-reliance": 2,
+        "Self-Efficacy": 1,
+        "Sensitivity": 1,
+        "Self-transcendence": 2,
+        "Optimism": 2,
+        "Intuition": 1,
+        "Perceiving": 2,
+        "Creativity": 2,
+        "Openness": 3,
+        "Self-awareness": 2,
+        "Bias": 3
+      }
     }
   }
 }

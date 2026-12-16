@@ -24,6 +24,41 @@
       "source": "https://www.nbc.com/nbc-insider/jim-halpert-wife-girlfriends-best-friends-the-office",
       "license": "Copyright status not verified; image remains the property of its respective rights holder.",
       "notes": "Externally hosted character image selected for non-commercial editorial display. The project does not claim ownership or a reuse license. Replace if the host removes the image or permission is required. Downloaded into the repository from the original source URL; local storage does not imply a reuse license."
+    },
+    "sim30_profile": {
+      "model_version": 1,
+      "scores": {
+        "Extraversion": 2,
+        "Assertiveness": 3,
+        "Leadership": 4,
+        "Competition": 4,
+        "Antagonism": 3,
+        "Bluntness": 3,
+        "Playfulness": 2,
+        "Honesty": 2,
+        "Trust": 3,
+        "Arrogance": 4,
+        "Emotion": 3,
+        "Neuroticism": 3,
+        "Impulsiveness": 5,
+        "Adventure": 3,
+        "Resentment": 2,
+        "Entitlement": 3,
+        "Determination": 2,
+        "Discipline": 3,
+        "Freedom": 2,
+        "Self-reliance": 2,
+        "Self-Efficacy": 2,
+        "Sensitivity": 2,
+        "Self-transcendence": 2,
+        "Optimism": 2,
+        "Intuition": 3,
+        "Perceiving": 1,
+        "Creativity": 2,
+        "Openness": 2,
+        "Self-awareness": 2,
+        "Bias": 3
+      }
     }
   }
 }

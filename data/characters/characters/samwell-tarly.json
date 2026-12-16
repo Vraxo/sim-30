@@ -31,6 +31,41 @@
       "source": "https://wall.alphacoders.com/big.php?i=868565",
       "license": "Copyright status and reuse permission not verified; image remains the property of its respective rights holder.",
       "notes": "Externally hosted editorial image for Samwell Tarly. The project does not claim ownership or a reuse license. Replace if the host removes the image or permission is required. Downloaded into the repository from the original source URL; local storage does not imply a reuse license."
+    },
+    "sim30_profile": {
+      "model_version": 1,
+      "scores": {
+        "Extraversion": 4,
+        "Assertiveness": 4,
+        "Leadership": 4,
+        "Competition": 5,
+        "Antagonism": 5,
+        "Bluntness": 3,
+        "Playfulness": 2,
+        "Honesty": 2,
+        "Trust": 2,
+        "Arrogance": 2,
+        "Emotion": 1,
+        "Neuroticism": 2,
+        "Impulsiveness": 4,
+        "Adventure": 3,
+        "Resentment": 5,
+        "Entitlement": 3,
+        "Determination": 3,
+        "Discipline": 2,
+        "Freedom": 4,
+        "Self-reliance": 2,
+        "Self-Efficacy": 1,
+        "Sensitivity": 1,
+        "Self-transcendence": 2,
+        "Optimism": 1,
+        "Intuition": 4,
+        "Perceiving": 2,
+        "Creativity": 3,
+        "Openness": 4,
+        "Self-awareness": 3,
+        "Bias": 4
+      }
     }
   }
 }

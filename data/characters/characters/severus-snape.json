@@ -31,6 +31,41 @@
       "source": "https://www.elle.com/culture/celebrities/news/a33266/alan-rickman-best-snape-harry-potter/",
       "license": "To be reviewed by the project maintainer.",
       "notes": "Film still of Alan Rickman as Severus Snape. Externally hosted; the project does not claim ownership or reuse permission. Downloaded into the repository from the original source URL; local storage does not imply a reuse license."
+    },
+    "sim30_profile": {
+      "model_version": 1,
+      "scores": {
+        "Extraversion": 5,
+        "Assertiveness": 2,
+        "Leadership": 2,
+        "Competition": 2,
+        "Antagonism": 1,
+        "Bluntness": 5,
+        "Playfulness": 5,
+        "Honesty": 4,
+        "Trust": 2,
+        "Arrogance": 5,
+        "Emotion": 4,
+        "Neuroticism": 2,
+        "Impulsiveness": 2,
+        "Adventure": 2,
+        "Resentment": 1,
+        "Entitlement": 1,
+        "Determination": 1,
+        "Discipline": 5,
+        "Freedom": 1,
+        "Self-reliance": 2,
+        "Self-Efficacy": 2,
+        "Sensitivity": 1,
+        "Self-transcendence": 4,
+        "Optimism": 1,
+        "Intuition": 2,
+        "Perceiving": 5,
+        "Creativity": 4,
+        "Openness": 4,
+        "Self-awareness": 2,
+        "Bias": 2
+      }
     }
   }
 }

@@ -24,6 +24,41 @@
       "source": "https://daily.afisha.ru/culture/27684-ot-doktora-hausa-k-tedu-lasso-kak-pop-kultura-sozdaet-obraz-novogo-bossa/",
       "license": "Copyright status not verified; image remains the property of its respective rights holder.",
       "notes": "Externally hosted character image selected for non-commercial editorial display. The project does not claim ownership or a reuse license. Replace if the host removes the image or permission is required. Downloaded into the repository from the original source URL; local storage does not imply a reuse license."
+    },
+    "sim30_profile": {
+      "model_version": 1,
+      "scores": {
+        "Extraversion": 1,
+        "Assertiveness": 4,
+        "Leadership": 4,
+        "Competition": 5,
+        "Antagonism": 4,
+        "Bluntness": 1,
+        "Playfulness": 1,
+        "Honesty": 2,
+        "Trust": 1,
+        "Arrogance": 2,
+        "Emotion": 2,
+        "Neuroticism": 1,
+        "Impulsiveness": 2,
+        "Adventure": 3,
+        "Resentment": 5,
+        "Entitlement": 3,
+        "Determination": 2,
+        "Discipline": 3,
+        "Freedom": 2,
+        "Self-reliance": 2,
+        "Self-Efficacy": 1,
+        "Sensitivity": 1,
+        "Self-transcendence": 1,
+        "Optimism": 1,
+        "Intuition": 3,
+        "Perceiving": 2,
+        "Creativity": 1,
+        "Openness": 2,
+        "Self-awareness": 2,
+        "Bias": 4
+      }
     }
   }
 }

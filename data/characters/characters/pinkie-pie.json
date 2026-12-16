@@ -23,6 +23,41 @@
       "source": "https://www.pngmart.com/image/755213",
       "license": "To be reviewed by the project maintainer.",
       "notes": "Pinkie Pie character artwork with transparent background. Externally hosted; the project does not claim ownership or reuse permission. Downloaded into the repository from the original source URL; local storage does not imply a reuse license."
+    },
+    "sim30_profile": {
+      "model_version": 1,
+      "scores": {
+        "Extraversion": 1,
+        "Assertiveness": 2,
+        "Leadership": 4,
+        "Competition": 3,
+        "Antagonism": 2,
+        "Bluntness": 1,
+        "Playfulness": 1,
+        "Honesty": 2,
+        "Trust": 1,
+        "Arrogance": 1,
+        "Emotion": 2,
+        "Neuroticism": 1,
+        "Impulsiveness": 5,
+        "Adventure": 1,
+        "Resentment": 1,
+        "Entitlement": 4,
+        "Determination": 4,
+        "Discipline": 1,
+        "Freedom": 2,
+        "Self-reliance": 2,
+        "Self-Efficacy": 1,
+        "Sensitivity": 2,
+        "Self-transcendence": 1,
+        "Optimism": 1,
+        "Intuition": 4,
+        "Perceiving": 1,
+        "Creativity": 1,
+        "Openness": 1,
+        "Self-awareness": 2,
+        "Bias": 1
+      }
     }
   }
 }

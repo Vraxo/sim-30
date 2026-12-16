@@ -24,6 +24,41 @@
       "source": "https://commons.wikimedia.org/wiki/File:Mr_robot_photo.jpg",
       "license": "To be reviewed by the project maintainer.",
       "notes": "Actual season 2 promotional portrait of Rami Malek as Elliot Alderson. Image hosted on Wikimedia Commons; maintainer is handling licensing. Downloaded into the repository from the original source URL; local storage does not imply a reuse license."
+    },
+    "sim30_profile": {
+      "model_version": 1,
+      "scores": {
+        "Extraversion": 5,
+        "Assertiveness": 3,
+        "Leadership": 3,
+        "Competition": 3,
+        "Antagonism": 5,
+        "Bluntness": 4,
+        "Playfulness": 5,
+        "Honesty": 5,
+        "Trust": 4,
+        "Arrogance": 5,
+        "Emotion": 4,
+        "Neuroticism": 1,
+        "Impulsiveness": 2,
+        "Adventure": 2,
+        "Resentment": 1,
+        "Entitlement": 1,
+        "Determination": 2,
+        "Discipline": 1,
+        "Freedom": 1,
+        "Self-reliance": 1,
+        "Self-Efficacy": 2,
+        "Sensitivity": 2,
+        "Self-transcendence": 4,
+        "Optimism": 1,
+        "Intuition": 1,
+        "Perceiving": 1,
+        "Creativity": 2,
+        "Openness": 1,
+        "Self-awareness": 3,
+        "Bias": 1
+      }
     }
   }
 }

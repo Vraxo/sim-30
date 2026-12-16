@@ -505,31 +505,19 @@ import { createChart } from "../assessment/chart.js";
       if (!indexResponse.ok) throw new Error(`Character index request failed: ${indexResponse.status}`);
       const characterIndex = await indexResponse.json();
       if (!Array.isArray(characterIndex?.characters) ||
-          typeof characterIndex.profile_file !== "string" ||
           typeof characterIndex.profile_model_file !== "string") {
-        throw new Error("Character index does not define the complete-profile data files.");
+        throw new Error("Character index does not define the character records and profile model.");
       }
 
-      const [profileResponse, modelResponse] = await Promise.all([
-        fetch(new URL(characterIndex.profile_file, document.baseURI), { cache: "no-cache" }),
-        fetch(new URL(characterIndex.profile_model_file, document.baseURI), { cache: "no-cache" })
-      ]);
-      if (!profileResponse.ok) throw new Error(`Profile database request failed: ${profileResponse.status}`);
+      const modelResponse = await fetch(new URL(characterIndex.profile_model_file, document.baseURI), { cache: "no-cache" });
       if (!modelResponse.ok) throw new Error(`Profile model request failed: ${modelResponse.status}`);
-
-      const [profileDatabase, profileModel] = await Promise.all([
-        profileResponse.json(),
-        modelResponse.json()
-      ]);
+      const profileModel = await modelResponse.json();
       const modelDimensions = profileModel?.dimensions?.map((dimension) => dimension.id) || [];
       const questionDimensions = allQuestions().map((question) => question.id);
-      if (profileDatabase?.schema_version !== 1 ||
-          profileModel?.version !== 1 ||
-          !Array.isArray(profileDatabase?.profiles) ||
+      if (profileModel?.version !== 1 ||
           modelDimensions.length !== 30 ||
-          modelDimensions.join("|") !== questionDimensions.join("|") ||
-          profileDatabase.dimension_order?.join("|") !== questionDimensions.join("|")) {
-        throw new Error("Profile database and SIM-30 question catalogue do not match.");
+          modelDimensions.join("|") !== questionDimensions.join("|")) {
+        throw new Error("Profile model and SIM-30 question catalogue do not match.");
       }
 
       const characterResponses = await Promise.all(characterIndex.characters.map((entry) =>
@@ -547,29 +535,14 @@ import { createChart } from "../assessment/chart.js";
             charactersById.has(entry.id)) {
           throw new Error("Character index contains duplicate, mismatched, or invalid records.");
         }
-        charactersById.set(entry.id, character);
-      }
-
-      const profilesById = new Map();
-      for (const profile of profileDatabase.profiles) {
-        if (!profile?.character_id || profilesById.has(profile.character_id)) {
-          throw new Error("Profile database contains a duplicate or invalid character ID.");
-        }
-        const scores = profile.scores;
-        if (!scores || Object.keys(scores).length !== 30 ||
+        const profile = character.sim30_profile;
+        const scores = profile?.scores;
+        if (profile?.model_version !== profileModel.version ||
+            !scores || Object.keys(scores).length !== 30 ||
             questionDimensions.some((dimension) => !Number.isInteger(scores[dimension]) || scores[dimension] < 1 || scores[dimension] > 5)) {
-          throw new Error(`Invalid or incomplete 30-score profile: ${profile.character_id}`);
+          throw new Error(`Invalid or incomplete 30-score profile: ${entry.id}`);
         }
-        profilesById.set(profile.character_id, scores);
-      }
-
-      if (profilesById.size !== charactersById.size) {
-        throw new Error("Profile count does not match the character count.");
-      }
-      for (const [id, character] of charactersById) {
-        const scores = profilesById.get(id);
-        if (!scores) throw new Error(`Missing full SIM-30 profile for character: ${id}`);
-        character.sim30_profile = { scores };
+        charactersById.set(entry.id, character);
       }
 
       state.profileModel = profileModel;

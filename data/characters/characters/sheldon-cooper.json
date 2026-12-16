@@ -24,6 +24,41 @@
       "source": "https://www.larazon.es/tecnologia-consumo/sheldon-cooper-pudo-resolver-esto-pero-fisicos-expertos-puede-desbloquear-fusion-nuclear_202512266949315422f0db7daffadf33.html",
       "license": "To be reviewed by the project maintainer.",
       "notes": "Promotional-style portrait of Jim Parsons as Sheldon Cooper. Externally hosted; the project does not claim ownership or reuse permission. Downloaded into the repository from the original source URL; local storage does not imply a reuse license."
+    },
+    "sim30_profile": {
+      "model_version": 1,
+      "scores": {
+        "Extraversion": 5,
+        "Assertiveness": 2,
+        "Leadership": 1,
+        "Competition": 2,
+        "Antagonism": 2,
+        "Bluntness": 5,
+        "Playfulness": 4,
+        "Honesty": 2,
+        "Trust": 4,
+        "Arrogance": 4,
+        "Emotion": 4,
+        "Neuroticism": 2,
+        "Impulsiveness": 5,
+        "Adventure": 4,
+        "Resentment": 4,
+        "Entitlement": 1,
+        "Determination": 1,
+        "Discipline": 1,
+        "Freedom": 1,
+        "Self-reliance": 1,
+        "Self-Efficacy": 4,
+        "Sensitivity": 4,
+        "Self-transcendence": 3,
+        "Optimism": 3,
+        "Intuition": 2,
+        "Perceiving": 5,
+        "Creativity": 4,
+        "Openness": 4,
+        "Self-awareness": 4,
+        "Bias": 5
+      }
     }
   }
 }
