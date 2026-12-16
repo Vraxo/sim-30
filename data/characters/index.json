@@ -40,6 +40,26 @@
     {
       "id": "milhouse-van-houten",
       "path": "data/characters/characters/milhouse-van-houten.json"
+    },
+    {
+      "id": "logan-roy",
+      "path": "data/characters/characters/logan-roy.json"
+    },
+    {
+      "id": "professor-x",
+      "path": "data/characters/characters/professor-x.json"
+    },
+    {
+      "id": "jean-luc-picard",
+      "path": "data/characters/characters/jean-luc-picard.json"
+    },
+    {
+      "id": "ted-lasso",
+      "path": "data/characters/characters/ted-lasso.json"
+    },
+    {
+      "id": "butters-stotch",
+      "path": "data/characters/characters/butters-stotch.json"
     }
   ]
 }
