@@ -13,7 +13,8 @@ html[data-theme="monokai-pro"] {
   --orange: #fc9867;
   --yellow: #ffd866;
   --green: #a9dc76;
-  --accent: #ffd866;
+  --accent: #ab9df2;
+  --accent-secondary: #ffd866;
   --cyan: #78dce8;
   --chart-bg: #2d2a2e;
   --chart-grid: #77727a;
@@ -151,7 +152,7 @@ html[data-theme="monokai-pro"] .atlas-category-tabs,
 html[data-theme="monokai-pro"] .atlas-category-tab,
 html[data-theme="monokai-pro"] .signature-chip { border-radius: 0; }
 html[data-theme="monokai-pro"] .button-primary { color: #2d2a2e; background: var(--accent); }
-html[data-theme="monokai-pro"] .button-primary:hover { background: #ffe28c; }
+html[data-theme="monokai-pro"] .button-primary:hover { background: #bcb0f5; }
 html[data-theme="monokai-pro"] .button-secondary,
 html[data-theme="monokai-pro"] .atlas-close-button {
   border-color: var(--line); color: var(--ink); background: transparent;
