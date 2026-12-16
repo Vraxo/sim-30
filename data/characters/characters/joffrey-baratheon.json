@@ -33,189 +33,97 @@
       "notes": "Externally hosted editorial image for Joffrey Baratheon. The project does not claim ownership or a reuse license. Replace if the host removes the image or permission is required. Downloaded into the repository from the original source URL; local storage does not imply a reuse license."
     },
     "sim30_profile": {
-      "model_version": 1,
+      "model_version": 2,
       "scores": {
-        "Extraversion": 1,
-        "Assertiveness": 1,
-        "Leadership": 1,
-        "Competition": 1,
-        "Antagonism": 1,
-        "Bluntness": 5,
-        "Playfulness": 5,
-        "Honesty": 5,
-        "Trust": 1,
-        "Arrogance": 1,
-        "Emotion": 1,
-        "Neuroticism": 1,
-        "Impulsiveness": 1,
-        "Adventure": 2,
-        "Resentment": 1,
-        "Entitlement": 1,
-        "Determination": 1,
-        "Discipline": 4,
-        "Freedom": 1,
-        "Self-reliance": 1,
-        "Self-Efficacy": 1,
-        "Sensitivity": 5,
-        "Self-transcendence": 5,
-        "Optimism": 1,
-        "Intuition": 4,
-        "Perceiving": 5,
-        "Creativity": 3,
-        "Openness": 5,
-        "Self-awareness": 4,
-        "Bias": 1
-      },
-      "score_provenance": {
         "Extraversion": {
-          "method": "curator-estimate",
-          "confidence": "unassessed",
-          "evidence": []
+          "value": 1
         },
         "Assertiveness": {
-          "method": "curator-estimate",
-          "confidence": "unassessed",
-          "evidence": []
+          "value": 1
         },
         "Leadership": {
-          "method": "curator-estimate",
-          "confidence": "unassessed",
-          "evidence": []
+          "value": 1
         },
         "Competition": {
-          "method": "curator-estimate",
-          "confidence": "unassessed",
-          "evidence": []
+          "value": 1
         },
         "Antagonism": {
-          "method": "curator-estimate",
-          "confidence": "unassessed",
-          "evidence": []
+          "value": 1
         },
         "Bluntness": {
-          "method": "curator-estimate",
-          "confidence": "unassessed",
-          "evidence": []
+          "value": 5
         },
         "Playfulness": {
-          "method": "curator-estimate",
-          "confidence": "unassessed",
-          "evidence": []
+          "value": 5
         },
         "Honesty": {
-          "method": "curator-estimate",
-          "confidence": "unassessed",
-          "evidence": []
+          "value": 5
         },
         "Trust": {
-          "method": "curator-estimate",
-          "confidence": "unassessed",
-          "evidence": []
+          "value": 1
         },
         "Arrogance": {
-          "method": "curator-estimate",
-          "confidence": "unassessed",
-          "evidence": []
+          "value": 1
         },
         "Emotion": {
-          "method": "curator-estimate",
-          "confidence": "unassessed",
-          "evidence": []
+          "value": 1
         },
         "Neuroticism": {
-          "method": "curator-estimate",
-          "confidence": "unassessed",
-          "evidence": []
+          "value": 1
         },
         "Impulsiveness": {
-          "method": "curator-estimate",
-          "confidence": "unassessed",
-          "evidence": []
+          "value": 1
         },
         "Adventure": {
-          "method": "curator-estimate",
-          "confidence": "unassessed",
-          "evidence": []
+          "value": 2
         },
         "Resentment": {
-          "method": "curator-estimate",
-          "confidence": "unassessed",
-          "evidence": []
+          "value": 1
         },
         "Entitlement": {
-          "method": "curator-estimate",
-          "confidence": "unassessed",
-          "evidence": []
+          "value": 1
         },
         "Determination": {
-          "method": "curator-estimate",
-          "confidence": "unassessed",
-          "evidence": []
+          "value": 1
         },
         "Discipline": {
-          "method": "curator-estimate",
-          "confidence": "unassessed",
-          "evidence": []
+          "value": 4
         },
         "Freedom": {
-          "method": "curator-estimate",
-          "confidence": "unassessed",
-          "evidence": []
+          "value": 1
         },
         "Self-reliance": {
-          "method": "curator-estimate",
-          "confidence": "unassessed",
-          "evidence": []
+          "value": 1
         },
         "Self-Efficacy": {
-          "method": "curator-estimate",
-          "confidence": "unassessed",
-          "evidence": []
+          "value": 1
         },
         "Sensitivity": {
-          "method": "curator-estimate",
-          "confidence": "unassessed",
-          "evidence": []
+          "value": 5
         },
         "Self-transcendence": {
-          "method": "curator-estimate",
-          "confidence": "unassessed",
-          "evidence": []
+          "value": 5
         },
         "Optimism": {
-          "method": "curator-estimate",
-          "confidence": "unassessed",
-          "evidence": []
+          "value": 1
         },
         "Intuition": {
-          "method": "curator-estimate",
-          "confidence": "unassessed",
-          "evidence": []
+          "value": 4
         },
         "Perceiving": {
-          "method": "curator-estimate",
-          "confidence": "unassessed",
-          "evidence": []
+          "value": 5
         },
         "Creativity": {
-          "method": "curator-estimate",
-          "confidence": "unassessed",
-          "evidence": []
+          "value": 3
         },
         "Openness": {
-          "method": "curator-estimate",
-          "confidence": "unassessed",
-          "evidence": []
+          "value": 5
         },
         "Self-awareness": {
-          "method": "curator-estimate",
-          "confidence": "unassessed",
-          "evidence": []
+          "value": 4
         },
         "Bias": {
-          "method": "curator-estimate",
-          "confidence": "unassessed",
-          "evidence": []
+          "value": 1
         }
       }
     }

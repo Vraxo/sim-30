@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "version": 1,
+  "version": 2,
   "id": "sim30-curated-profile",
   "scale": {
     "minimum": 1,
@@ -340,13 +340,5 @@
       }
     }
   ],
-  "assessment_method": "Curated ordinal profiles based on established character portrayals, with external descriptive ratings used as supporting context when available. The 1–100 crowd ratings are not mechanically converted into SIM-30 scores.",
-  "limitations": "SIM-30 character profiles are interpretive curation, not official, clinical, or independently validated psychometric measurements. A value of 3 is a deliberate midpoint judgment, not a fallback for missing data.",
-  "source_context": {
-    "id": "openpsychometrics-swcpq",
-    "title": "Statistical Which Character Personality Quiz — aggregated character descriptions",
-    "dataset_url": "https://openpsychometrics.org/tests/characters/data/",
-    "methodology_url": "https://openpsychometrics.org/tests/characters/documentation/",
-    "use": "Supplementary crowd-sourced descriptors only; not SIM-30 scores."
-  }
+  "limitations": "SIM-30 character profiles are interpretive curation, not official, clinical, or independently validated psychometric measurements. A value of 3 is a deliberate midpoint judgment, not a fallback for missing data."
 }
