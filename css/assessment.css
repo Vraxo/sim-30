@@ -142,3 +142,12 @@ body { font-family: 'Space Grotesk', 'Vazirmatn', sans-serif; background: radial
 @media (max-width: 560px) {
   .quiz-card { padding: 22px 0; }
 }
+
+
+/* Compact, high-legibility UI typography. */
+body { font-family: 'Inter', 'Vazirmatn', sans-serif; }
+[dir="rtl"] body { font-family: 'Vazirmatn', sans-serif; }
+.brand, .intro h1, .section-heading h2, .result-heading h2, .question-title,
+.step-index, .progress-copy, .signature-chip { font-family: 'Inter', 'Vazirmatn', sans-serif; }
+[dir="rtl"] .intro h1, [dir="rtl"] .section-heading h2, [dir="rtl"] .result-heading h2,
+[dir="rtl"] .question-title { font-family: 'Vazirmatn', sans-serif; }

@@ -6,9 +6,17 @@
   <meta name="theme-color" content="#14161c">
   <meta name="description" content="Explore complete 30-dimension SIM-30 profiles for fictional characters.">
   <title>SIM-30 — Social–Internal–Mind Framework</title>
+  <script>
+    try {
+      const savedTheme = localStorage.getItem("sim30-theme");
+      if (savedTheme === "monokai-pro" || savedTheme === "midnight") {
+        document.documentElement.dataset.theme = savedTheme;
+      }
+    } catch { /* Use the default theme when storage is unavailable. */ }
+  </script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/tokens.css">
   <link rel="stylesheet" href="css/assessment.css">
   <link rel="stylesheet" href="css/atlas.css">
@@ -75,16 +83,10 @@
       </div>
     </section>
 
-    <section class="intro atlas-intro" id="atlasIntro" aria-labelledby="atlasTitle" hidden>
-      <p class="eyebrow" data-atlas-copy="atlasEyebrow">THE SIM-30 CHARACTER INDEX</p>
-      <h1 id="atlasTitle" data-atlas-copy="atlasTitle">Character Atlas</h1>
-      <p class="intro-copy" data-atlas-copy="atlasSubtitle">Browse complete 30-score profiles for every character across the Social, Internal, and Mind dimensions.</p>
-    </section>
-
     <section class="atlas-view" id="atlasView" hidden aria-labelledby="atlasTitle">
       <section class="atlas-browser" aria-labelledby="browserTitle">
         <div class="atlas-section-heading">
-          <div><p class="eyebrow" data-atlas-copy="directoryEyebrow">THE DATABASE</p><h2 id="browserTitle" data-atlas-copy="directoryTitle">Find a character</h2></div>
+          <h2 id="browserTitle" data-atlas-copy="directoryTitle">Characters</h2>
           <span class="atlas-result-count" id="atlasResultCount">—</span>
         </div>
         <div class="atlas-toolbar">
