@@ -46,6 +46,7 @@ function applyLanguage(nextLanguage) {
   localStorage.setItem('sim30-language', language);
   document.documentElement.lang = language;
   document.documentElement.dir = language === 'fa' ? 'rtl' : 'ltr';
+  document.dispatchEvent(new CustomEvent('sim30:languagechange', { detail: { language } }));
   document.querySelectorAll('[data-i18n]').forEach((node) => {
     const value = COPY[language][node.dataset.i18n];
     if (value) node.textContent = value;
