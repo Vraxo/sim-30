@@ -1,5 +1,7 @@
 export function createDownloadHandlers(context) {
-  const { $, getSignature, getFilename, ui, language, profileName, COPY, CATEGORY_ORDER, QUESTIONS, scores } = context;
+  const { $, getSignature, getFilename, ui, COPY, CATEGORY_ORDER, QUESTIONS, scores } = context;
+  let language = context.getLanguage();
+  let profileName = context.getProfileName();
 
 function downloadBlob(blob, filename) {
   const url = URL.createObjectURL(blob);
@@ -47,5 +49,9 @@ function downloadTXT() {
   downloadBlob(new Blob([`\uFEFF${lines.join('\n')}`], { type: 'text/plain;charset=utf-8' }), getFilename('txt'));
 }
 
-  return { downloadPNG, downloadSVG, downloadTXT };
+  return {
+    downloadPNG: () => { language = context.getLanguage(); profileName = context.getProfileName(); downloadPNG(); },
+    downloadSVG: () => { language = context.getLanguage(); profileName = context.getProfileName(); downloadSVG(); },
+    downloadTXT: () => { language = context.getLanguage(); profileName = context.getProfileName(); downloadTXT(); }
+  };
 }
