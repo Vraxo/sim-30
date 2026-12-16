@@ -17,7 +17,7 @@
         "role": "origin"
       }
     ],
-    "image": "https://images.prismic.io/star-trek-untold/e99d3812-731c-4c11-8da5-b3701ff198c0_TNG_Data1.png?auto=compress%2Cformat%26width=810",
+    "image": "https://images.prismic.io/star-trek-untold/e99d3812-731c-4c11-8da5-b3701ff198c0_TNG_Data1.png?auto=compress%2Cformat&width=810",
     "image_credit": {
       "type": "third-party-web-image",
       "creator": "StarTrek.com / Paramount",
