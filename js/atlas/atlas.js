@@ -353,15 +353,36 @@ import { createChart } from "../assessment/chart.js";
       const average = traits.reduce((sum, trait) => sum + scores[trait.id], 0) / traits.length;
       return average < 3 ? "A" : average > 3 ? "R" : "B";
     }).join("");
-    const chartSvg = createChart(signature, {
-      language: state.language,
-      profileName: characterName(character),
-      scores,
-      QUESTIONS,
-      CATEGORY_ORDER,
-      SCORE_COLORS,
-      COPY: CHART_COPY
-    });
+    const profileChartMarkup = ["Social", "Internal", "Mind"].map((category) => {
+      const dimensions = allQuestions()
+        .filter((question) => question.category === category)
+        .map((question) => {
+          const score = profileScore(character, question.id);
+          const provenance = character.sim30_profile?.score_provenance?.[question.id];
+          const rationale = provenance?.rationale || "No rationale recorded.";
+          const evidence = (provenance?.evidence || [])
+            .map((item) => [item.locator, item.note].filter(Boolean).join(": "))
+            .filter(Boolean)
+            .join(" · ");
+          const tooltip = [rationale, evidence].filter(Boolean).join("\\n\\n");
+          const accessibleDescription = spectrumName(question) + ": " + score + " out of 5. " + rationale;
+          return `
+            <button class="atlas-profile-bar-item" type="button"
+              title="${escapeHtml(tooltip)}"
+              aria-label="${escapeHtml(accessibleDescription)}">
+              <span class="atlas-profile-bar-score l${score}">${score}</span>
+              <span class="atlas-profile-bar-track" aria-hidden="true">
+                <span class="atlas-profile-bar-fill l${score}" style="height: ${score * 20}%"></span>
+              </span>
+              <span class="atlas-profile-bar-label${state.language === "fa" ? " is-persian" : ""}">${escapeHtml(spectrumName(question))}</span>
+            </button>`;
+        }).join("");
+      return `
+        <section class="atlas-profile-chart-category">
+          <h4>${escapeHtml(categoryName(category))}</h4>
+          <div class="atlas-profile-chart-grid">${dimensions}</div>
+        </section>`;
+    }).join("");
     const profileMarkup = ["Social", "Internal", "Mind"].map((category) => {
       const rows = allQuestions()
         .filter((question) => question.category === category)
@@ -408,9 +429,9 @@ import { createChart } from "../assessment/chart.js";
         <button class="atlas-close-button" type="button" id="atlasCloseCharacter">${escapeHtml(t("closeDetails"))} ×</button>
       </div>
       <div class="atlas-character-meta"><span>${escapeHtml(t("work"))}: ${escapeHtml(character.work)}</span><span>${escapeHtml(t("medium"))}: ${escapeHtml(media)}</span>${character.portrayed_by ? `<span>Portrayed by: ${escapeHtml(character.portrayed_by)}</span>` : ""}</div>
-      <section class="atlas-character-chart" aria-label="${escapeHtml(t("chartLabel"))}">
+      <section class="atlas-character-chart atlas-character-chart-flat" aria-label="${escapeHtml(t("chartLabel"))}">
         <div class="atlas-character-chart-heading"><h4>${escapeHtml(t("chartLabel"))}</h4><span>${escapeHtml(signature.split("").join("—"))}</span></div>
-        <div class="atlas-character-chart-frame">${chartSvg}</div>
+        <div class="atlas-profile-chart">${profileChartMarkup}</div>
       </section>
       ${sourceMaterialsMarkup ? `<section class="atlas-source-materials"><h4>${escapeHtml(t("sourceMaterials"))}</h4><ul>${sourceMaterialsMarkup}</ul></section>` : ""}
       ${appearances.length ? `<section class="atlas-source-materials"><h4>${escapeHtml(t("appearances"))}</h4><ul>${appearances.map((item) => `<li><strong>${escapeHtml(item.title || "")}</strong><span>${escapeHtml(item.type || "")}</span>${item.year ? `<span>${escapeHtml(t("year"))}: ${escapeHtml(item.year)}</span>` : ""}</li>`).join("")}</ul></section>` : ""}

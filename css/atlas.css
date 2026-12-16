@@ -678,3 +678,24 @@
     filter: none;
   }
 }
+
+/* Compact vertical score bars in character Details. */
+.atlas-character-chart-flat { margin: 18px 0 24px; }
+.atlas-profile-chart { display: grid; grid-template-columns: minmax(0, 1fr); gap: 13px; }
+.atlas-profile-chart-category { min-width: 0; }
+.atlas-profile-chart-category > h4 { margin: 0 0 7px; color: var(--purple); font-size: 10px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; }
+.atlas-profile-chart-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(42px, 1fr)); align-items: end; gap: 5px; }
+.atlas-profile-bar-item { display: grid; min-width: 0; grid-template-rows: 13px 58px auto; justify-items: center; align-items: end; gap: 4px; padding: 2px 1px 5px; border: 0; border-radius: 3px; color: var(--ink); background: transparent; cursor: help; }
+.atlas-profile-bar-item:hover, .atlas-profile-bar-item:focus-visible { background: var(--purple-wash); outline: none; }
+.atlas-profile-bar-item:focus-visible { box-shadow: 0 0 0 1px var(--purple); }
+.atlas-profile-bar-score { font-size: 9px; font-weight: 800; font-variant-numeric: tabular-nums; }
+.atlas-profile-bar-track { display: flex; width: 9px; height: 58px; align-items: flex-end; overflow: hidden; border-radius: 2px; background: rgba(130,126,145,.17); }
+.atlas-profile-bar-fill { display: block; width: 100%; min-height: 12%; border-radius: 2px 2px 0 0; }
+.atlas-profile-bar-fill.l1 { background: var(--red); } .atlas-profile-bar-score.l1 { color: var(--red); }
+.atlas-profile-bar-fill.l2 { background: var(--orange); } .atlas-profile-bar-score.l2 { color: var(--orange); }
+.atlas-profile-bar-fill.l3 { background: var(--yellow); } .atlas-profile-bar-score.l3 { color: var(--yellow); }
+.atlas-profile-bar-fill.l4 { background: var(--green); } .atlas-profile-bar-score.l4 { color: var(--green); }
+.atlas-profile-bar-fill.l5 { background: var(--cyan); } .atlas-profile-bar-score.l5 { color: var(--cyan); }
+.atlas-profile-bar-label { width: 100%; min-height: 25px; overflow-wrap: anywhere; color: var(--muted); font-size: 8px; line-height: 1.25; text-align: center; }
+.atlas-profile-bar-label.is-persian { direction: rtl; font-size: 9px; }
+@media (max-width: 560px) { .atlas-profile-chart-grid { grid-template-columns: repeat(auto-fit, minmax(34px, 1fr)); gap: 2px; } .atlas-profile-bar-item { grid-template-rows: 12px 48px auto; } .atlas-profile-bar-track { height: 48px; } .atlas-profile-bar-label { font-size: 7px; } }
