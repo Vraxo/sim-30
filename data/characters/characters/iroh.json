@@ -57,6 +57,158 @@
         "Openness": 2,
         "Self-awareness": 4,
         "Bias": 3
+      },
+      "score_provenance": {
+        "Extraversion": {
+          "method": "curator-estimate",
+          "confidence": "unassessed",
+          "evidence": []
+        },
+        "Assertiveness": {
+          "method": "curator-estimate",
+          "confidence": "unassessed",
+          "evidence": []
+        },
+        "Leadership": {
+          "method": "curator-estimate",
+          "confidence": "unassessed",
+          "evidence": []
+        },
+        "Competition": {
+          "method": "curator-estimate",
+          "confidence": "unassessed",
+          "evidence": []
+        },
+        "Antagonism": {
+          "method": "curator-estimate",
+          "confidence": "unassessed",
+          "evidence": []
+        },
+        "Bluntness": {
+          "method": "curator-estimate",
+          "confidence": "unassessed",
+          "evidence": []
+        },
+        "Playfulness": {
+          "method": "curator-estimate",
+          "confidence": "unassessed",
+          "evidence": []
+        },
+        "Honesty": {
+          "method": "curator-estimate",
+          "confidence": "unassessed",
+          "evidence": []
+        },
+        "Trust": {
+          "method": "curator-estimate",
+          "confidence": "unassessed",
+          "evidence": []
+        },
+        "Arrogance": {
+          "method": "curator-estimate",
+          "confidence": "unassessed",
+          "evidence": []
+        },
+        "Emotion": {
+          "method": "curator-estimate",
+          "confidence": "unassessed",
+          "evidence": []
+        },
+        "Neuroticism": {
+          "method": "curator-estimate",
+          "confidence": "unassessed",
+          "evidence": []
+        },
+        "Impulsiveness": {
+          "method": "curator-estimate",
+          "confidence": "unassessed",
+          "evidence": []
+        },
+        "Adventure": {
+          "method": "curator-estimate",
+          "confidence": "unassessed",
+          "evidence": []
+        },
+        "Resentment": {
+          "method": "curator-estimate",
+          "confidence": "unassessed",
+          "evidence": []
+        },
+        "Entitlement": {
+          "method": "curator-estimate",
+          "confidence": "unassessed",
+          "evidence": []
+        },
+        "Determination": {
+          "method": "curator-estimate",
+          "confidence": "unassessed",
+          "evidence": []
+        },
+        "Discipline": {
+          "method": "curator-estimate",
+          "confidence": "unassessed",
+          "evidence": []
+        },
+        "Freedom": {
+          "method": "curator-estimate",
+          "confidence": "unassessed",
+          "evidence": []
+        },
+        "Self-reliance": {
+          "method": "curator-estimate",
+          "confidence": "unassessed",
+          "evidence": []
+        },
+        "Self-Efficacy": {
+          "method": "curator-estimate",
+          "confidence": "unassessed",
+          "evidence": []
+        },
+        "Sensitivity": {
+          "method": "curator-estimate",
+          "confidence": "unassessed",
+          "evidence": []
+        },
+        "Self-transcendence": {
+          "method": "curator-estimate",
+          "confidence": "unassessed",
+          "evidence": []
+        },
+        "Optimism": {
+          "method": "curator-estimate",
+          "confidence": "unassessed",
+          "evidence": []
+        },
+        "Intuition": {
+          "method": "curator-estimate",
+          "confidence": "unassessed",
+          "evidence": []
+        },
+        "Perceiving": {
+          "method": "curator-estimate",
+          "confidence": "unassessed",
+          "evidence": []
+        },
+        "Creativity": {
+          "method": "curator-estimate",
+          "confidence": "unassessed",
+          "evidence": []
+        },
+        "Openness": {
+          "method": "curator-estimate",
+          "confidence": "unassessed",
+          "evidence": []
+        },
+        "Self-awareness": {
+          "method": "curator-estimate",
+          "confidence": "unassessed",
+          "evidence": []
+        },
+        "Bias": {
+          "method": "curator-estimate",
+          "confidence": "unassessed",
+          "evidence": []
+        }
       }
     }
   }
