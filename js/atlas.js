@@ -108,7 +108,7 @@
     Number.isInteger(assignment.level) && assignment.level >= 1 && assignment.level <= 5 &&
     assignment.confidence !== "low"
   );
-  const allQuestions = () => window.QUESTIONS || [];
+  const allQuestions = () => typeof QUESTIONS !== "undefined" ? QUESTIONS : [];
   const questionFor = (id) => allQuestions().find((question) => question.id === id);
   const categoryName = (category) => t(category.toLowerCase());
   const levelLabel = (question, level) => state.language === "fa"
