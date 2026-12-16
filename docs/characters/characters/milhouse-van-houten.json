@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "character": {
+    "id": "milhouse-van-houten",
+    "name": "Milhouse Van Houten",
+    "name_fa": "میلهاوس ون هاوتن",
+    "work": "The Simpsons",
+    "format": "animated television sitcom",
+    "portrayed_by": "Pamela Hayden (original voice)",
+    "source_page": "https://openpsychometrics.org/tests/characters/stats/S/8/",
+    "source_materials": [
+      {
+        "title": "The Simpsons",
+        "type": "animated_television_series",
+        "creator": "Matt Groening",
+        "year": 1989,
+        "role": "origin"
+      }
+    ],
+    "image": "assets/images/characters/milhouse-van-houten.svg",
+    "image_credit": {
+      "type": "original",
+      "creator": "SIM-30 project",
+      "license": "CC0-1.0",
+      "notes": "Original vector portrait created for this project; not official character artwork."
+    }
+  }
+}
