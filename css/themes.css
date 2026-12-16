@@ -192,7 +192,7 @@ html[data-theme="monokai-pro"] .atlas-detail-image {
 }
 html[data-theme="monokai-pro"] .atlas-character-initials,
 html[data-theme="monokai-pro"] .atlas-detail-initials {
-  color: var(--accent); background: #383538;
+  color: var(--accent); background: #221f22;
 }
 html[data-theme="monokai-pro"] .atlas-error { border-color: var(--red); color: var(--red); }
 html[data-theme="monokai-pro"] .theme-toggle { color: var(--accent); background: transparent; }
@@ -219,9 +219,9 @@ html[data-theme="midnight"] {
   color: var(--ink); background: transparent; cursor: pointer;
   font: 600 10px 'Space Grotesk', 'Vazirmatn', sans-serif; white-space: nowrap;
 }
-.theme-toggle:hover { border-color: var(--purple); }
-.theme-toggle:focus-visible { outline: 2px solid var(--purple); outline-offset: 3px; }
-.theme-toggle-indicator { width: 7px; height: 7px; border-radius: 50%; background: var(--purple); }
+.theme-toggle:hover { border-color: var(--accent); }
+.theme-toggle:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+.theme-toggle-indicator { width: 7px; height: 7px; border-radius: 50%; background: var(--accent); }
 @media (max-width: 700px) {
   .topbar { flex-wrap: wrap; gap: 10px; }
   .primary-nav { order: 3; width: 100%; justify-content: center; }
