@@ -20,11 +20,11 @@ Each spectrum uses five descriptive levels along an activation-to-restraint axis
 
 SIM-30 is an interpretive profile framework, not a clinical or diagnostic assessment.
 
-The [curated character database](docs/characters/README.md) tracks evidence-backed representatives across all 150 spectrum-level combinations before the catalogue expands.
+The [curated character database](docs/characters/README.md) stores a complete 30-dimensional profile for every character. The Atlas can filter and compare characters across any spectrum and score.
 
 ## 🧭 Explore a profile
 
-The repository includes a bilingual English / فارسی browser assessment and a searchable **Character Atlas**. The assessment covers all 30 spectrums, supports right-to-left Persian layout, and can export a profile chart as PNG or SVG and the scores as text. The Atlas explores curated fictional-character representatives, spectrum-level coverage, and the evidence behind each selection. The selected language is remembered in the browser.
+The repository includes a bilingual English / فارسی browser assessment and a searchable **Character Atlas**. The assessment covers all 30 spectrums, supports right-to-left Persian layout, and can export a profile chart as PNG or SVG and the scores as text. The Atlas explores complete 30-point profiles for fictional characters, with filters and score distributions across all dimensions. The selected language is remembered in the browser.
 
 - For a local preview, run `python -m http.server 8000` from the repository root and open `http://localhost:8000` (the Atlas loads its JSON database over HTTP).
 - Enable GitHub Pages to host the site online. In **Settings → Pages**, select **Deploy from a branch**, then choose `main` and `/ (root)`.

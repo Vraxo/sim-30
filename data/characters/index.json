@@ -18,6 +18,10 @@
       "path": "data/characters/characters/butters-stotch.json"
     },
     {
+      "id": "charlie-brown",
+      "path": "data/characters/characters/charlie-brown.json"
+    },
+    {
       "id": "data-tng",
       "path": "data/characters/characters/data-tng.json"
     },
