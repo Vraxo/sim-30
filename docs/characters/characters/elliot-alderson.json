@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "character": {
+    "id": "elliot-alderson",
+    "name": "Elliot Alderson",
+    "work": "Mr. Robot",
+    "format": "television drama",
+    "portrayed_by": "Rami Malek",
+    "source_page": "https://www.openpsychometrics.org/tests/characters/stats/MR/1/",
+    "name_fa": "الیوت آلدرسون",
+    "source_materials": [
+      {
+        "title": "Mr. Robot",
+        "type": "television_series",
+        "creator": "Sam Esmail",
+        "year": 2015,
+        "role": "origin"
+      }
+    ],
+    "image": "assets/images/characters/elliot-alderson.svg",
+    "image_credit": {
+      "type": "original",
+      "creator": "SIM-30 project",
+      "license": "CC0-1.0",
+      "notes": "Original vector portrait created for this project; not official character artwork."
+    }
+  }
+}
