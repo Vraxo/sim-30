@@ -16,13 +16,6 @@
         "year": 2015,
         "role": "origin"
       }
-    ],
-    "image": "assets/images/characters/elliot-alderson.svg",
-    "image_credit": {
-      "type": "original",
-      "creator": "SIM-30 project",
-      "license": "CC0-1.0",
-      "notes": "Original vector portrait created for this project; not official character artwork."
-    }
+    ]
   }
 }
