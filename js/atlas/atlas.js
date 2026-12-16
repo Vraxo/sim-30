@@ -317,6 +317,7 @@
     const sourceMaterialsMarkup = sourceMaterials.map((item) => `
       <li><strong>${escapeHtml(item.title || "")}</strong>
         <span>${escapeHtml(item.type || "")}</span>
+        ${item.role ? `<span>${escapeHtml(t(item.role))}</span>` : ""}
         ${item.creator ? `<span>${escapeHtml(t("creator"))}: ${escapeHtml(item.creator)}</span>` : ""}
         ${item.year ? `<span>${escapeHtml(t("year"))}: ${escapeHtml(item.year)}</span>` : ""}
         ${item.url ? `<a href="${escapeHtml(item.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(t("openSource"))}</a>` : ""}
