@@ -17,13 +17,13 @@
         "role": "origin"
       }
     ],
-    "image": "https://www.looper.com/img/gallery/the-untold-truth-of-eric-cartman/intro-1605652805.jpg",
+    "image": "assets/characters/eric-cartman.jpg",
     "image_credit": {
       "type": "third-party-web-image",
       "creator": "Looper",
       "source": "https://www.looper.com/280717/the-untold-truth-of-eric-cartman/",
       "license": "To be reviewed by the project maintainer.",
-      "notes": "Editorial image depicting Eric Cartman. Externally hosted; the project does not claim ownership or reuse permission."
+      "notes": "Editorial image depicting Eric Cartman. Externally hosted; the project does not claim ownership or reuse permission. Downloaded into the repository from the original source URL; local storage does not imply a reuse license."
     }
   }
 }

@@ -17,13 +17,13 @@
         "role": "origin"
       }
     ],
-    "image": "https://img05.rl0.ru/afisha/e1200x1200i/daily.afisha.ru/uploads/images/c/42/c42ba3e96be3fac7a1c8dece04eb7033.jpg",
+    "image": "assets/characters/ted-lasso.jpg",
     "image_credit": {
       "type": "third-party-web-image",
       "creator": "Afisha Daily",
       "source": "https://daily.afisha.ru/culture/27684-ot-doktora-hausa-k-tedu-lasso-kak-pop-kultura-sozdaet-obraz-novogo-bossa/",
       "license": "Copyright status not verified; image remains the property of its respective rights holder.",
-      "notes": "Externally hosted character image selected for non-commercial editorial display. The project does not claim ownership or a reuse license. Replace if the host removes the image or permission is required."
+      "notes": "Externally hosted character image selected for non-commercial editorial display. The project does not claim ownership or a reuse license. Replace if the host removes the image or permission is required. Downloaded into the repository from the original source URL; local storage does not imply a reuse license."
     }
   }
 }

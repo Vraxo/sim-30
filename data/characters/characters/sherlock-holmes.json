@@ -24,13 +24,13 @@
         "role": "adaptation"
       }
     ],
-    "image": "https://img.goodfon.com/original/1920x1920/c/c2/sherlock-serial-sherlock-bbc-sherlock-holmes-sherlock-she-28.jpg",
+    "image": "assets/characters/sherlock-holmes.jpg",
     "image_credit": {
       "type": "third-party-web-image",
       "creator": "GoodFon",
       "source": "https://www.goodfon.com/films/wallpaper-sherlock-serial-sherlock-bbc-sherlock-holmes-sherlock-she-28.html",
       "license": "To be reviewed by the project maintainer.",
-      "notes": "Portrait of Benedict Cumberbatch as Sherlock Holmes. Externally hosted; the project does not claim ownership or reuse permission."
+      "notes": "Portrait of Benedict Cumberbatch as Sherlock Holmes. Externally hosted; the project does not claim ownership or reuse permission. Downloaded into the repository from the original source URL; local storage does not imply a reuse license."
     }
   }
 }

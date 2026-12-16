@@ -24,13 +24,13 @@
         "role": "adaptation"
       }
     ],
-    "image": "https://iagq.tmgrup.com.tr/img/photo_gallery_photos/19-04/13/petyr-baelish.jpg",
+    "image": "assets/characters/petyr-baelish.jpg",
     "image_credit": {
       "type": "third-party-web-image",
       "creator": "GQ Türkiye",
       "source": "https://gq.com.tr/bakim/game-of-thronesun-saclariyla-ilham-veren-10-karakteri",
       "license": "To be reviewed by the project maintainer.",
-      "notes": "Editorial portrait of Aidan Gillen as Petyr Baelish. Externally hosted; the project does not claim ownership or reuse permission."
+      "notes": "Editorial portrait of Aidan Gillen as Petyr Baelish. Externally hosted; the project does not claim ownership or reuse permission. Downloaded into the repository from the original source URL; local storage does not imply a reuse license."
     }
   }
 }

@@ -17,13 +17,13 @@
         "role": "origin"
       }
     ],
-    "image": "https://assets.vogue.com/photos/589172988c64075803ad04c5/16%3A9/w_1280%2Cc_limit/yael-stone-orange-is-the-new-black.jpg?mbid=social_retweet",
+    "image": "assets/characters/lorna-morello.jpg",
     "image_credit": {
       "type": "third-party-web-image",
       "creator": "Jessica Miglio / Netflix (via Vogue)",
       "source": "https://www.vogue.com/article/orange-is-the-new-black-yael-stone",
       "license": "To be reviewed by the project maintainer.",
-      "notes": "In-character photograph of Yael Stone as Lorna Morello, credited to Netflix in Vogue's feature. Externally hosted; the project does not claim ownership or reuse permission."
+      "notes": "In-character photograph of Yael Stone as Lorna Morello, credited to Netflix in Vogue's feature. Externally hosted; the project does not claim ownership or reuse permission. Downloaded into the repository from the original source URL; local storage does not imply a reuse license."
     }
   }
 }

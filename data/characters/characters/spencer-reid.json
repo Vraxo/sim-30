@@ -17,13 +17,13 @@
         "role": "origin"
       }
     ],
-    "image": "https://ca-times.brightspotcdn.com/dims4/default/bb4856d/2147483647/strip/true/crop/2000x1540%2B0%2B0/resize/1247x960%21/quality/75/?url=https%3A%2F%2Fcalifornia-times-brightspot.s3.amazonaws.com%2Fb6%2F25%2Fdf95885a54ade29f8fa099d17872%2Fgnp-0720-criminalminds-pg-008",
+    "image": "assets/characters/spencer-reid.jpg",
     "image_credit": {
       "type": "third-party-web-image",
       "creator": "Tim Berger / Los Angeles Times",
       "source": "https://www.latimes.com/socal/glendale-news-press/photos/gnp-0720-criminalminds-pg-photogallery.html",
       "license": "To be reviewed by the project maintainer.",
-      "notes": "On-location photograph of Matthew Gray Gubler as Spencer Reid on the Criminal Minds set. Externally hosted; the project does not claim ownership or reuse permission."
+      "notes": "On-location photograph of Matthew Gray Gubler as Spencer Reid on the Criminal Minds set. Externally hosted; the project does not claim ownership or reuse permission. Downloaded into the repository from the original source URL; local storage does not imply a reuse license."
     }
   }
 }

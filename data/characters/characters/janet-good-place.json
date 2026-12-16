@@ -17,13 +17,13 @@
         "role": "origin"
       }
     ],
-    "image": "https://deecrowseer.wordpress.com/wp-content/uploads/2019/09/goody-dc01.jpg",
+    "image": "assets/characters/janet-good-place.jpg",
     "image_credit": {
       "type": "third-party-web-image",
       "creator": "Unknown promotional photographer / The Good Place",
       "source": "https://deecrowseer.wordpress.com/2019/09/20/not-a-girl-not-a-robot/",
       "license": "Copyright status and reuse permission not verified; image remains the property of its respective rights holder.",
-      "notes": "Externally hosted promotional portrait of D'Arcy Carden as Janet. The project does not claim ownership or a reuse license."
+      "notes": "Externally hosted promotional portrait of D'Arcy Carden as Janet. The project does not claim ownership or a reuse license. Downloaded into the repository from the original source URL; local storage does not imply a reuse license."
     }
   }
 }

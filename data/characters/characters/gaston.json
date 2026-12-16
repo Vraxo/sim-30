@@ -17,13 +17,13 @@
         "role": "origin"
       }
     ],
-    "image": "https://lumiere-a.akamaihd.net/v1/images/open-uri20150422-20810-avlsbv_8aa689ec.jpeg",
+    "image": "assets/characters/gaston.jpg",
     "image_credit": {
       "type": "third-party-web-image",
       "creator": "Disney / Walt Disney Animation Studios",
       "source": "https://movies.disney.com/beauty-and-the-beast",
       "license": "To be reviewed by the project maintainer.",
-      "notes": "Character image surfaced on the official Disney Movies page for Beauty and the Beast. Externally hosted; the project does not claim ownership or reuse permission."
+      "notes": "Character image surfaced on the official Disney Movies page for Beauty and the Beast. Externally hosted; the project does not claim ownership or reuse permission. Downloaded into the repository from the original source URL; local storage does not imply a reuse license."
     }
   }
 }

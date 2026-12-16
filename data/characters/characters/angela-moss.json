@@ -17,13 +17,13 @@
         "role": "origin"
       }
     ],
-    "image": "https://media.gq.com/photos/57e28c299c577e122a48a7bb/1%3A1/w_1745%2Ch_1745%2Cc_limit/GettyImages-600663412.jpg",
+    "image": "assets/characters/angela-moss.jpg",
     "image_credit": {
       "type": "third-party-web-image",
       "creator": "GQ / Victoria Stevens",
       "source": "https://www.gq.com/story/mr-robot-finale-portia-doubleday",
       "license": "Copyright status and reuse permission not verified; image remains the property of its respective rights holder.",
-      "notes": "Externally hosted editorial portrait of Portia Doubleday, who portrays Angela Moss. The project does not claim ownership or a reuse license."
+      "notes": "Externally hosted editorial portrait of Portia Doubleday, who portrays Angela Moss. The project does not claim ownership or a reuse license. Downloaded into the repository from the original source URL; local storage does not imply a reuse license."
     }
   }
 }

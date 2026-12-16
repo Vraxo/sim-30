@@ -17,13 +17,13 @@
         "role": "origin"
       }
     ],
-    "image": "https://m.media-amazon.com/images/M/MV5BOTgyMjEyMTk3N15BMl5BanBnXkFtZTgwOTMwODAzMDI%40._V1_.jpg",
+    "image": "assets/characters/the-operative-serenity.jpg",
     "image_credit": {
       "type": "third-party-web-image",
       "creator": "IMDb / Universal Pictures",
       "source": "https://www.imdb.com/title/tt0379786/mediaviewer/rm872683520/",
       "license": "To be reviewed by the project maintainer.",
-      "notes": "Film still showing Chiwetel Ejiofor as The Operative in Serenity. Externally hosted; the project does not claim ownership or reuse permission."
+      "notes": "Film still showing Chiwetel Ejiofor as The Operative in Serenity. Externally hosted; the project does not claim ownership or reuse permission. Downloaded into the repository from the original source URL; local storage does not imply a reuse license."
     }
   }
 }

@@ -24,13 +24,13 @@
         "role": "adaptation"
       }
     ],
-    "image": "https://www.estrelando.com.br/uploads/2017/07/20/daniel-radcliffe-9-1500569019.jpg",
+    "image": "assets/characters/harry-potter.jpg",
     "image_credit": {
       "type": "third-party-web-image",
       "creator": "Estrelando",
       "source": "https://www.estrelando.com.br/foto/2017/07/23/ficou-marcado-para-sempre-confira-tudo-o-que-daniel-radcliffe-ja-falou-sobre-harry-potter-depois-do-fim-da-saga-217620",
       "license": "To be reviewed by the project maintainer.",
-      "notes": "Film still of Daniel Radcliffe as Harry Potter. Externally hosted; the project does not claim ownership or reuse permission."
+      "notes": "Film still of Daniel Radcliffe as Harry Potter. Externally hosted; the project does not claim ownership or reuse permission. Downloaded into the repository from the original source URL; local storage does not imply a reuse license."
     }
   }
 }
