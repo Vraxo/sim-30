@@ -4,6 +4,7 @@ import { fileURLToPath } from "node:url";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const indexPath = "data/characters/index.json";
+const sourceRegisterPath = "data/characters/sources.json";
 const errors = [];
 
 function fail(message) {
@@ -63,8 +64,22 @@ async function main() {
   }
 
   const model = await readJson(index.profile_model_file, "Profile model");
-  if (!isRecord(model)) {
+  const sourceRegister = await readJson(sourceRegisterPath, "Source register");
+  if (!isRecord(model) || !isRecord(sourceRegister) || !Array.isArray(sourceRegister.sources)) {
+    fail("Source register: sources must be an array.");
     return;
+  }
+
+  const sourceIds = new Set();
+  for (const source of sourceRegister.sources) {
+    if (!isRecord(source) || typeof source.id !== "string" || !source.id.trim()) {
+      fail("Source register: every source must have a non-empty id.");
+      continue;
+    }
+    if (sourceIds.has(source.id)) {
+      fail(`Source register: duplicate source id "${source.id}".`);
+    }
+    sourceIds.add(source.id);
   }
 
   if (!Number.isInteger(model.version) || model.version < 1) {
@@ -200,6 +215,58 @@ async function main() {
           }
         }
       }
+
+      const provenance = profile.score_provenance;
+      if (!isRecord(provenance)) {
+        fail(`Character "${entry.id}": missing score_provenance object.`);
+      } else {
+        for (const dimensionId of dimensions) {
+          if (!Object.hasOwn(provenance, dimensionId)) {
+            fail(`Character "${entry.id}": missing provenance for "${dimensionId}".`);
+          }
+        }
+
+        for (const [dimensionId, record] of Object.entries(provenance)) {
+          if (!dimensions.has(dimensionId)) {
+            fail(`Character "${entry.id}": unknown provenance dimension "${dimensionId}".`);
+            continue;
+          }
+          if (!isRecord(record)) {
+            fail(`Character "${entry.id}": provenance for "${dimensionId}" must be an object.`);
+            continue;
+          }
+
+          if (!["curator-estimate", "source-derived", "mixed"].includes(record.method)) {
+            fail(`Character "${entry.id}": invalid provenance method for "${dimensionId}".`);
+          }
+          if (!["unassessed", "low", "medium", "high"].includes(record.confidence)) {
+            fail(`Character "${entry.id}": invalid confidence for "${dimensionId}".`);
+          }
+          if (!Array.isArray(record.evidence)) {
+            fail(`Character "${entry.id}": evidence for "${dimensionId}" must be an array.`);
+            continue;
+          }
+
+          if (record.confidence !== "unassessed" && (record.evidence.length === 0 || typeof record.rationale !== "string" || !record.rationale.trim())) {
+            fail(`Character "${entry.id}": assessed confidence for "${dimensionId}" requires evidence and a concise rationale.`);
+          }
+          if (["source-derived", "mixed"].includes(record.method) && record.evidence.length === 0) {
+            fail(`Character "${entry.id}": ${record.method} provenance for "${dimensionId}" requires evidence.`);
+          }
+
+          for (const evidence of record.evidence) {
+            if (!isRecord(evidence) ||
+                typeof evidence.source_id !== "string" ||
+                !sourceIds.has(evidence.source_id) ||
+                typeof evidence.locator !== "string" ||
+                !evidence.locator.trim() ||
+                typeof evidence.note !== "string" ||
+                !evidence.note.trim()) {
+              fail(`Character "${entry.id}": evidence for "${dimensionId}" must reference a registered source and include locator and note.`);
+            }
+          }
+        }
+      }
     }
 
     if (character.image !== undefined && character.image !== null) {
@@ -240,6 +307,7 @@ async function main() {
   console.log(`Characters: ${ids.size}`);
   console.log(`Dimensions: ${dimensions.size}`);
   console.log(`Scores checked: ${ids.size * dimensions.size}`);
+  console.log(`Score provenance records checked: ${ids.size * dimensions.size}`);
 }
 
 await main();
