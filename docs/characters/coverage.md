@@ -16,8 +16,6 @@ A dash means uncovered. An omitted assignment is not a midpoint or an assumed sc
 | Competition | **Azula** — Cutthroat | **Pete Mitchell** — Ambitious | **Angela Moss** — Cooperative *(medium confidence)* | **Derrial Book** — Supportive *(medium confidence)* | **Janet** — Altruistic |
 | Antagonism | **Joffrey Baratheon** — Combative | **Dr. Gregory House** — Antagonistic *(medium confidence)* | **Jean-Luc Picard** — Diplomatic *(medium confidence)* | **Deanna Troi** — Compassion | **Samwell Tarly** — Cooperation |
 | Bluntness | **Eric Cartman** — Brutal | **Ron Swanson** — Direct | **Dr. Spencer Reid** — Honest *(medium confidence)* | **Iroh** — Considerate | **Alfred Pennyworth** — Polite |
-
-| Bluntness | — Brutal | — Direct | — Honest | — Considerate | — Polite |
 | Playfulness | — Light-hearted | — Fun-loving | — Engaged | — Responsible | — Stern |
 | Honesty | — Transparent | — Candid | — Straightforward | — Reserved | — Evasive |
 | Trust | — Credulous | — Trusting | — Discerning | — Skeptical | — Suspicious |
