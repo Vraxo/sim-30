@@ -579,3 +579,16 @@
   .atlas-character-card, .atlas-character-image, .atlas-character-avatar-wrap { transition: none; }
   .atlas-character-card:hover, .atlas-character-card:focus-visible { transform: none; }
 }
+
+
+/* Use a compact, legible UI face instead of the display font at small sizes. */
+.atlas-section-heading h2, .atlas-detail-topline h3, .atlas-spectrum-detail-heading h3,
+.atlas-character-chart-heading > span, .atlas-profile-bars-toggle { font-family: 'Inter', 'Vazirmatn', sans-serif; }
+[dir="rtl"] .atlas-section-heading h2, [dir="rtl"] .atlas-detail-topline h3,
+[dir="rtl"] .atlas-spectrum-detail-heading h3 { font-family: 'Vazirmatn', sans-serif; }
+.atlas-view { gap: clamp(22px, 2.5vw, 34px); }
+.atlas-intro { display: none; }
+.atlas-browser { padding-top: 18px; }
+.atlas-browser > .atlas-section-heading { margin-bottom: 12px; }
+.atlas-browser > .atlas-section-heading h2 { font-size: 16px; font-weight: 600; letter-spacing: -.015em; }
+.atlas-toolbar { margin-bottom: 18px; padding-block: 8px; }
