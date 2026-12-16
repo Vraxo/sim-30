@@ -1,0 +1,116 @@
+{
+  "schema_version": 1,
+  "character": {
+    "id": "combo-ortega",
+    "name": "Christian “Combo” Ortega",
+    "name_fa": "کریستین «کامبو» اورتگا",
+    "work": "Breaking Bad",
+    "format": "television series character",
+    "portrayed_by": "Rodney Rush",
+    "source_page": "https://www.tvmaze.com/shows/169/breaking-bad/characters",
+    "source_materials": [
+      {
+        "title": "Breaking Bad",
+        "type": "television_series",
+        "creator": "Vince Gilligan",
+        "year": 2008,
+        "role": "portrayal"
+      }
+    ],
+    "sim30_profile": {
+      "model_version": 2,
+      "scores": {
+        "Extraversion": {
+          "value": 1
+        },
+        "Assertiveness": {
+          "value": 2
+        },
+        "Leadership": {
+          "value": 3
+        },
+        "Competition": {
+          "value": 2
+        },
+        "Antagonism": {
+          "value": 3
+        },
+        "Bluntness": {
+          "value": 2
+        },
+        "Playfulness": {
+          "value": 1
+        },
+        "Honesty": {
+          "value": 3
+        },
+        "Trust": {
+          "value": 2
+        },
+        "Arrogance": {
+          "value": 3
+        },
+        "Emotion": {
+          "value": 1
+        },
+        "Neuroticism": {
+          "value": 2
+        },
+        "Impulsiveness": {
+          "value": 2
+        },
+        "Adventure": {
+          "value": 1
+        },
+        "Resentment": {
+          "value": 3
+        },
+        "Entitlement": {
+          "value": 3
+        },
+        "Determination": {
+          "value": 2
+        },
+        "Discipline": {
+          "value": 3
+        },
+        "Freedom": {
+          "value": 2
+        },
+        "Self-reliance": {
+          "value": 2
+        },
+        "Self-Efficacy": {
+          "value": 3
+        },
+        "Sensitivity": {
+          "value": 2
+        },
+        "Self-transcendence": {
+          "value": 2
+        },
+        "Optimism": {
+          "value": 3
+        },
+        "Intuition": {
+          "value": 4
+        },
+        "Perceiving": {
+          "value": 2
+        },
+        "Creativity": {
+          "value": 3
+        },
+        "Openness": {
+          "value": 1
+        },
+        "Self-awareness": {
+          "value": 2
+        },
+        "Bias": {
+          "value": 3
+        }
+      }
+    }
+  }
+}

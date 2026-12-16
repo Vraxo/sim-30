@@ -1,0 +1,116 @@
+{
+  "schema_version": 1,
+  "character": {
+    "id": "irene-landry",
+    "name": "Irene Landry",
+    "name_fa": "آیرین لندری",
+    "work": "Better Call Saul",
+    "format": "television series character",
+    "portrayed_by": "Jean Effron",
+    "source_page": "https://www.tvmaze.com/shows/618/better-call-saul/characters",
+    "source_materials": [
+      {
+        "title": "Better Call Saul",
+        "type": "television_series",
+        "creator": "Vince Gilligan",
+        "year": 2015,
+        "role": "portrayal"
+      }
+    ],
+    "sim30_profile": {
+      "model_version": 2,
+      "scores": {
+        "Extraversion": {
+          "value": 2
+        },
+        "Assertiveness": {
+          "value": 4
+        },
+        "Leadership": {
+          "value": 5
+        },
+        "Competition": {
+          "value": 5
+        },
+        "Antagonism": {
+          "value": 5
+        },
+        "Bluntness": {
+          "value": 4
+        },
+        "Playfulness": {
+          "value": 1
+        },
+        "Honesty": {
+          "value": 1
+        },
+        "Trust": {
+          "value": 4
+        },
+        "Arrogance": {
+          "value": 4
+        },
+        "Emotion": {
+          "value": 1
+        },
+        "Neuroticism": {
+          "value": 2
+        },
+        "Impulsiveness": {
+          "value": 3
+        },
+        "Adventure": {
+          "value": 4
+        },
+        "Resentment": {
+          "value": 4
+        },
+        "Entitlement": {
+          "value": 5
+        },
+        "Determination": {
+          "value": 2
+        },
+        "Discipline": {
+          "value": 4
+        },
+        "Freedom": {
+          "value": 3
+        },
+        "Self-reliance": {
+          "value": 5
+        },
+        "Self-Efficacy": {
+          "value": 3
+        },
+        "Sensitivity": {
+          "value": 3
+        },
+        "Self-transcendence": {
+          "value": 1
+        },
+        "Optimism": {
+          "value": 2
+        },
+        "Intuition": {
+          "value": 4
+        },
+        "Perceiving": {
+          "value": 3
+        },
+        "Creativity": {
+          "value": 3
+        },
+        "Openness": {
+          "value": 1
+        },
+        "Self-awareness": {
+          "value": 2
+        },
+        "Bias": {
+          "value": 3
+        }
+      }
+    }
+  }
+}

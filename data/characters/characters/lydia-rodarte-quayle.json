@@ -1,0 +1,117 @@
+{
+  "schema_version": 1,
+  "character": {
+    "id": "lydia-rodarte-quayle",
+    "name": "Lydia Rodarte-Quayle",
+    "name_fa": "لیدیا رودارت-کوئایل",
+    "work": "Breaking Bad",
+    "format": "television series character",
+    "portrayed_by": "Laura Fraser",
+    "source_page": "https://www.tvmaze.com/shows/169/breaking-bad/characters",
+    "source_materials": [
+      {
+        "title": "Breaking Bad",
+        "type": "television_series",
+        "creator": "Vince Gilligan",
+        "year": 2008,
+        "role": "portrayal"
+      }
+    ],
+    "image": "https://static.tvmaze.com/uploads/images/medium_portrait/0/2410.jpg",
+    "sim30_profile": {
+      "model_version": 2,
+      "scores": {
+        "Extraversion": {
+          "value": 4
+        },
+        "Assertiveness": {
+          "value": 2
+        },
+        "Leadership": {
+          "value": 3
+        },
+        "Competition": {
+          "value": 1
+        },
+        "Antagonism": {
+          "value": 4
+        },
+        "Bluntness": {
+          "value": 5
+        },
+        "Playfulness": {
+          "value": 4
+        },
+        "Honesty": {
+          "value": 5
+        },
+        "Trust": {
+          "value": 5
+        },
+        "Arrogance": {
+          "value": 2
+        },
+        "Emotion": {
+          "value": 4
+        },
+        "Neuroticism": {
+          "value": 2
+        },
+        "Impulsiveness": {
+          "value": 4
+        },
+        "Adventure": {
+          "value": 3
+        },
+        "Resentment": {
+          "value": 2
+        },
+        "Entitlement": {
+          "value": 1
+        },
+        "Determination": {
+          "value": 1
+        },
+        "Discipline": {
+          "value": 1
+        },
+        "Freedom": {
+          "value": 3
+        },
+        "Self-reliance": {
+          "value": 2
+        },
+        "Self-Efficacy": {
+          "value": 1
+        },
+        "Sensitivity": {
+          "value": 5
+        },
+        "Self-transcendence": {
+          "value": 5
+        },
+        "Optimism": {
+          "value": 4
+        },
+        "Intuition": {
+          "value": 4
+        },
+        "Perceiving": {
+          "value": 5
+        },
+        "Creativity": {
+          "value": 3
+        },
+        "Openness": {
+          "value": 4
+        },
+        "Self-awareness": {
+          "value": 4
+        },
+        "Bias": {
+          "value": 2
+        }
+      }
+    }
+  }
+}

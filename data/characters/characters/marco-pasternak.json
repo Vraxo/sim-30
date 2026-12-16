@@ -1,0 +1,116 @@
+{
+  "schema_version": 1,
+  "character": {
+    "id": "marco-pasternak",
+    "name": "Marco Pasternak",
+    "name_fa": "مارکو پاسترناک",
+    "work": "Better Call Saul",
+    "format": "television series character",
+    "portrayed_by": "Mel Rodriguez",
+    "source_page": "https://www.tvmaze.com/shows/618/better-call-saul/characters",
+    "source_materials": [
+      {
+        "title": "Better Call Saul",
+        "type": "television_series",
+        "creator": "Vince Gilligan",
+        "year": 2015,
+        "role": "portrayal"
+      }
+    ],
+    "sim30_profile": {
+      "model_version": 2,
+      "scores": {
+        "Extraversion": {
+          "value": 1
+        },
+        "Assertiveness": {
+          "value": 1
+        },
+        "Leadership": {
+          "value": 2
+        },
+        "Competition": {
+          "value": 3
+        },
+        "Antagonism": {
+          "value": 2
+        },
+        "Bluntness": {
+          "value": 1
+        },
+        "Playfulness": {
+          "value": 1
+        },
+        "Honesty": {
+          "value": 1
+        },
+        "Trust": {
+          "value": 3
+        },
+        "Arrogance": {
+          "value": 3
+        },
+        "Emotion": {
+          "value": 1
+        },
+        "Neuroticism": {
+          "value": 2
+        },
+        "Impulsiveness": {
+          "value": 2
+        },
+        "Adventure": {
+          "value": 1
+        },
+        "Resentment": {
+          "value": 2
+        },
+        "Entitlement": {
+          "value": 3
+        },
+        "Determination": {
+          "value": 2
+        },
+        "Discipline": {
+          "value": 3
+        },
+        "Freedom": {
+          "value": 1
+        },
+        "Self-reliance": {
+          "value": 1
+        },
+        "Self-Efficacy": {
+          "value": 2
+        },
+        "Sensitivity": {
+          "value": 1
+        },
+        "Self-transcendence": {
+          "value": 1
+        },
+        "Optimism": {
+          "value": 2
+        },
+        "Intuition": {
+          "value": 4
+        },
+        "Perceiving": {
+          "value": 1
+        },
+        "Creativity": {
+          "value": 3
+        },
+        "Openness": {
+          "value": 1
+        },
+        "Self-awareness": {
+          "value": 1
+        },
+        "Bias": {
+          "value": 2
+        }
+      }
+    }
+  }
+}

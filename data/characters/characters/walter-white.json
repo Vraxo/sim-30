@@ -1,0 +1,117 @@
+{
+  "schema_version": 1,
+  "character": {
+    "id": "walter-white",
+    "name": "Walter White",
+    "name_fa": "والتر وایت",
+    "work": "Breaking Bad",
+    "format": "television series character",
+    "portrayed_by": "Bryan Cranston",
+    "source_page": "https://www.tvmaze.com/shows/169/breaking-bad/characters",
+    "source_materials": [
+      {
+        "title": "Breaking Bad",
+        "type": "television_series",
+        "creator": "Vince Gilligan",
+        "year": 2008,
+        "role": "portrayal"
+      }
+    ],
+    "image": "https://static.tvmaze.com/uploads/images/medium_portrait/0/2404.jpg",
+    "sim30_profile": {
+      "model_version": 2,
+      "scores": {
+        "Extraversion": {
+          "value": 5
+        },
+        "Assertiveness": {
+          "value": 1
+        },
+        "Leadership": {
+          "value": 1
+        },
+        "Competition": {
+          "value": 1
+        },
+        "Antagonism": {
+          "value": 1
+        },
+        "Bluntness": {
+          "value": 5
+        },
+        "Playfulness": {
+          "value": 5
+        },
+        "Honesty": {
+          "value": 5
+        },
+        "Trust": {
+          "value": 5
+        },
+        "Arrogance": {
+          "value": 1
+        },
+        "Emotion": {
+          "value": 2
+        },
+        "Neuroticism": {
+          "value": 2
+        },
+        "Impulsiveness": {
+          "value": 2
+        },
+        "Adventure": {
+          "value": 1
+        },
+        "Resentment": {
+          "value": 1
+        },
+        "Entitlement": {
+          "value": 1
+        },
+        "Determination": {
+          "value": 1
+        },
+        "Discipline": {
+          "value": 1
+        },
+        "Freedom": {
+          "value": 1
+        },
+        "Self-reliance": {
+          "value": 1
+        },
+        "Self-Efficacy": {
+          "value": 1
+        },
+        "Sensitivity": {
+          "value": 5
+        },
+        "Self-transcendence": {
+          "value": 5
+        },
+        "Optimism": {
+          "value": 4
+        },
+        "Intuition": {
+          "value": 2
+        },
+        "Perceiving": {
+          "value": 4
+        },
+        "Creativity": {
+          "value": 1
+        },
+        "Openness": {
+          "value": 2
+        },
+        "Self-awareness": {
+          "value": 5
+        },
+        "Bias": {
+          "value": 1
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,116 @@
+{
+  "schema_version": 1,
+  "character": {
+    "id": "kaylee-ehrmantraut",
+    "name": "Kaylee Ehrmantraut",
+    "name_fa": "کیلی ارمنترات",
+    "work": "Better Call Saul",
+    "format": "television series character",
+    "portrayed_by": "Faith Healey / Abigail Zoe Lewis / Juliet Donenfeld",
+    "source_page": "https://www.tvmaze.com/shows/618/better-call-saul/characters",
+    "source_materials": [
+      {
+        "title": "Better Call Saul",
+        "type": "television_series",
+        "creator": "Vince Gilligan",
+        "year": 2015,
+        "role": "portrayal"
+      }
+    ],
+    "sim30_profile": {
+      "model_version": 2,
+      "scores": {
+        "Extraversion": {
+          "value": 2
+        },
+        "Assertiveness": {
+          "value": 4
+        },
+        "Leadership": {
+          "value": 5
+        },
+        "Competition": {
+          "value": 5
+        },
+        "Antagonism": {
+          "value": 4
+        },
+        "Bluntness": {
+          "value": 4
+        },
+        "Playfulness": {
+          "value": 1
+        },
+        "Honesty": {
+          "value": 1
+        },
+        "Trust": {
+          "value": 3
+        },
+        "Arrogance": {
+          "value": 3
+        },
+        "Emotion": {
+          "value": 1
+        },
+        "Neuroticism": {
+          "value": 2
+        },
+        "Impulsiveness": {
+          "value": 2
+        },
+        "Adventure": {
+          "value": 1
+        },
+        "Resentment": {
+          "value": 3
+        },
+        "Entitlement": {
+          "value": 4
+        },
+        "Determination": {
+          "value": 2
+        },
+        "Discipline": {
+          "value": 3
+        },
+        "Freedom": {
+          "value": 4
+        },
+        "Self-reliance": {
+          "value": 5
+        },
+        "Self-Efficacy": {
+          "value": 1
+        },
+        "Sensitivity": {
+          "value": 3
+        },
+        "Self-transcendence": {
+          "value": 1
+        },
+        "Optimism": {
+          "value": 3
+        },
+        "Intuition": {
+          "value": 4
+        },
+        "Perceiving": {
+          "value": 2
+        },
+        "Creativity": {
+          "value": 3
+        },
+        "Openness": {
+          "value": 1
+        },
+        "Self-awareness": {
+          "value": 2
+        },
+        "Bias": {
+          "value": 3
+        }
+      }
+    }
+  }
+}

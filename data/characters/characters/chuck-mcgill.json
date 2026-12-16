@@ -1,0 +1,117 @@
+{
+  "schema_version": 1,
+  "character": {
+    "id": "chuck-mcgill",
+    "name": "Chuck McGill",
+    "name_fa": "چاک مک‌گیل",
+    "work": "Better Call Saul",
+    "format": "television series character",
+    "portrayed_by": "Michael McKean",
+    "source_page": "https://www.tvmaze.com/shows/618/better-call-saul/characters",
+    "source_materials": [
+      {
+        "title": "Better Call Saul",
+        "type": "television_series",
+        "creator": "Vince Gilligan",
+        "year": 2015,
+        "role": "portrayal"
+      }
+    ],
+    "image": "https://static.tvmaze.com/uploads/images/medium_portrait/418/1046602.jpg",
+    "sim30_profile": {
+      "model_version": 2,
+      "scores": {
+        "Extraversion": {
+          "value": 5
+        },
+        "Assertiveness": {
+          "value": 1
+        },
+        "Leadership": {
+          "value": 1
+        },
+        "Competition": {
+          "value": 1
+        },
+        "Antagonism": {
+          "value": 2
+        },
+        "Bluntness": {
+          "value": 5
+        },
+        "Playfulness": {
+          "value": 5
+        },
+        "Honesty": {
+          "value": 5
+        },
+        "Trust": {
+          "value": 5
+        },
+        "Arrogance": {
+          "value": 1
+        },
+        "Emotion": {
+          "value": 3
+        },
+        "Neuroticism": {
+          "value": 2
+        },
+        "Impulsiveness": {
+          "value": 4
+        },
+        "Adventure": {
+          "value": 4
+        },
+        "Resentment": {
+          "value": 2
+        },
+        "Entitlement": {
+          "value": 1
+        },
+        "Determination": {
+          "value": 1
+        },
+        "Discipline": {
+          "value": 1
+        },
+        "Freedom": {
+          "value": 5
+        },
+        "Self-reliance": {
+          "value": 1
+        },
+        "Self-Efficacy": {
+          "value": 2
+        },
+        "Sensitivity": {
+          "value": 5
+        },
+        "Self-transcendence": {
+          "value": 5
+        },
+        "Optimism": {
+          "value": 4
+        },
+        "Intuition": {
+          "value": 3
+        },
+        "Perceiving": {
+          "value": 5
+        },
+        "Creativity": {
+          "value": 4
+        },
+        "Openness": {
+          "value": 4
+        },
+        "Self-awareness": {
+          "value": 4
+        },
+        "Bias": {
+          "value": 2
+        }
+      }
+    }
+  }
+}

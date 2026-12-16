@@ -1,0 +1,117 @@
+{
+  "schema_version": 1,
+  "character": {
+    "id": "badger-mayhew",
+    "name": "Brandon “Badger” Mayhew",
+    "name_fa": "برندون «بدجر» میهو",
+    "work": "Breaking Bad",
+    "format": "television series character",
+    "portrayed_by": "Matt L. Jones",
+    "source_page": "https://www.tvmaze.com/shows/169/breaking-bad/characters",
+    "source_materials": [
+      {
+        "title": "Breaking Bad",
+        "type": "television_series",
+        "creator": "Vince Gilligan",
+        "year": 2008,
+        "role": "portrayal"
+      }
+    ],
+    "image": "https://static.tvmaze.com/uploads/images/medium_portrait/1/4181.jpg",
+    "sim30_profile": {
+      "model_version": 2,
+      "scores": {
+        "Extraversion": {
+          "value": 1
+        },
+        "Assertiveness": {
+          "value": 3
+        },
+        "Leadership": {
+          "value": 4
+        },
+        "Competition": {
+          "value": 5
+        },
+        "Antagonism": {
+          "value": 4
+        },
+        "Bluntness": {
+          "value": 3
+        },
+        "Playfulness": {
+          "value": 1
+        },
+        "Honesty": {
+          "value": 2
+        },
+        "Trust": {
+          "value": 2
+        },
+        "Arrogance": {
+          "value": 3
+        },
+        "Emotion": {
+          "value": 1
+        },
+        "Neuroticism": {
+          "value": 2
+        },
+        "Impulsiveness": {
+          "value": 2
+        },
+        "Adventure": {
+          "value": 1
+        },
+        "Resentment": {
+          "value": 3
+        },
+        "Entitlement": {
+          "value": 3
+        },
+        "Determination": {
+          "value": 3
+        },
+        "Discipline": {
+          "value": 4
+        },
+        "Freedom": {
+          "value": 2
+        },
+        "Self-reliance": {
+          "value": 3
+        },
+        "Self-Efficacy": {
+          "value": 3
+        },
+        "Sensitivity": {
+          "value": 2
+        },
+        "Self-transcendence": {
+          "value": 3
+        },
+        "Optimism": {
+          "value": 3
+        },
+        "Intuition": {
+          "value": 4
+        },
+        "Perceiving": {
+          "value": 2
+        },
+        "Creativity": {
+          "value": 3
+        },
+        "Openness": {
+          "value": 1
+        },
+        "Self-awareness": {
+          "value": 2
+        },
+        "Bias": {
+          "value": 3
+        }
+      }
+    }
+  }
+}

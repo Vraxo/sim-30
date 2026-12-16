@@ -1,0 +1,124 @@
+{
+  "schema_version": 1,
+  "character": {
+    "id": "huell-babineaux",
+    "name": "Huell Babineaux",
+    "name_fa": "هول بابینو",
+    "work": "Breaking Bad / Better Call Saul",
+    "format": "television series character",
+    "portrayed_by": "Lavell Crawford",
+    "source_page": "https://www.tvmaze.com/shows/169/breaking-bad/characters",
+    "source_materials": [
+      {
+        "title": "Breaking Bad",
+        "type": "television_series",
+        "creator": "Vince Gilligan",
+        "year": 2008,
+        "role": "portrayal"
+      },
+      {
+        "title": "Better Call Saul",
+        "type": "television_series",
+        "creator": "Vince Gilligan",
+        "year": 2015,
+        "role": "portrayal"
+      }
+    ],
+    "image": "https://static.tvmaze.com/uploads/images/medium_portrait/520/1302005.jpg",
+    "sim30_profile": {
+      "model_version": 2,
+      "scores": {
+        "Extraversion": {
+          "value": 5
+        },
+        "Assertiveness": {
+          "value": 3
+        },
+        "Leadership": {
+          "value": 5
+        },
+        "Competition": {
+          "value": 4
+        },
+        "Antagonism": {
+          "value": 4
+        },
+        "Bluntness": {
+          "value": 3
+        },
+        "Playfulness": {
+          "value": 4
+        },
+        "Honesty": {
+          "value": 3
+        },
+        "Trust": {
+          "value": 3
+        },
+        "Arrogance": {
+          "value": 4
+        },
+        "Emotion": {
+          "value": 2
+        },
+        "Neuroticism": {
+          "value": 4
+        },
+        "Impulsiveness": {
+          "value": 4
+        },
+        "Adventure": {
+          "value": 3
+        },
+        "Resentment": {
+          "value": 4
+        },
+        "Entitlement": {
+          "value": 4
+        },
+        "Determination": {
+          "value": 3
+        },
+        "Discipline": {
+          "value": 3
+        },
+        "Freedom": {
+          "value": 3
+        },
+        "Self-reliance": {
+          "value": 4
+        },
+        "Self-Efficacy": {
+          "value": 3
+        },
+        "Sensitivity": {
+          "value": 3
+        },
+        "Self-transcendence": {
+          "value": 3
+        },
+        "Optimism": {
+          "value": 3
+        },
+        "Intuition": {
+          "value": 4
+        },
+        "Perceiving": {
+          "value": 4
+        },
+        "Creativity": {
+          "value": 3
+        },
+        "Openness": {
+          "value": 3
+        },
+        "Self-awareness": {
+          "value": 3
+        },
+        "Bias": {
+          "value": 3
+        }
+      }
+    }
+  }
+}
