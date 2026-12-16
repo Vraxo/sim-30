@@ -2,25 +2,26 @@
 html[data-theme="monokai-pro"] {
   color-scheme: dark;
   --page: #2d2a2e;
-  --surface: #343136;
-  --surface-raised: #403c41;
-  --line: #514c52;
+  --surface: #221f22;
+  --surface-raised: #383538;
+  --line: #5b595c;
   --ink: #fcfcfa;
-  --muted: #a6a6a0;
-  --purple: #a9dc76;
-  --purple-wash: rgba(169, 220, 118, .12);
+  --muted: #908e8f;
+  --purple: #ab9df2;
+  --purple-wash: rgba(171, 157, 242, .12);
   --red: #ff6188;
   --orange: #fc9867;
   --yellow: #ffd866;
   --green: #a9dc76;
+  --accent: #ffd866;
   --cyan: #78dce8;
   --chart-bg: #2d2a2e;
   --chart-grid: #77727a;
   --chart-label: #fcfcfa;
   --chart-category: #ab9df2;
-  --chart-center: #343136;
-  --chart-center-border: #625c63;
-  --chart-signature: #a9dc76;
+  --chart-center: #221f22;
+  --chart-center-border: #5b595c;
+  --chart-signature: #ffd866;
   --level-1: #ff6188;
   --level-2: #fc9867;
   --level-3: #ffd866;
@@ -41,10 +42,10 @@ html[data-theme="monokai-pro"] .language-button,
 html[data-theme="monokai-pro"] .theme-toggle { border-radius: 0; }
 html[data-theme="monokai-pro"] .primary-nav-button.is-active,
 html[data-theme="monokai-pro"] .language-button.is-selected {
-  color: #2d2a2e; background: var(--green);
+  color: #2d2a2e; background: var(--accent);
 }
 html[data-theme="monokai-pro"] .brand-mark {
-  border-color: var(--green); border-radius: 0; color: var(--green); background: transparent;
+  border-color: var(--accent); border-radius: 0; color: var(--accent); background: transparent;
 }
 html[data-theme="monokai-pro"] .brand-dash,
 html[data-theme="monokai-pro"] .eyebrow,
@@ -52,7 +53,7 @@ html[data-theme="monokai-pro"] #resultName,
 html[data-theme="monokai-pro"] .atlas-progress-heading strong,
 html[data-theme="monokai-pro"] .atlas-category-tab.is-active,
 html[data-theme="monokai-pro"] .atlas-spectrum-card.is-selected .atlas-spectrum-card-top strong,
-html[data-theme="monokai-pro"] .atlas-level-character strong { color: var(--green); }
+html[data-theme="monokai-pro"] .atlas-level-character strong { color: var(--accent); }
 html[data-theme="monokai-pro"] .intro-copy,
 html[data-theme="monokai-pro"] .field-label,
 html[data-theme="monokai-pro"] .progress-copy,
@@ -122,8 +123,8 @@ html[data-theme="monokai-pro"] .atlas-source-links a,
 html[data-theme="monokai-pro"] .atlas-trait-tag b { color: var(--cyan); }
 html[data-theme="monokai-pro"] .atlas-result-count,
 html[data-theme="monokai-pro"] .atlas-spectrum-coverage {
-  border: 0; border-bottom: 1px solid var(--green); border-radius: 0;
-  color: var(--green); background: transparent;
+  border: 0; border-bottom: 1px solid var(--accent); border-radius: 0;
+  color: var(--accent); background: transparent;
 }
 html[data-theme="monokai-pro"] .atlas-search-wrap,
 html[data-theme="monokai-pro"] .atlas-filter-control select,
@@ -131,25 +132,25 @@ html[data-theme="monokai-pro"] .name-input,
 html[data-theme="monokai-pro"] .option-btn,
 html[data-theme="monokai-pro"] .chart-frame {
   border: 1px solid var(--line); border-radius: 0; color: var(--ink);
-  background: #242226; box-shadow: none;
+  background: #221f22; box-shadow: none;
 }
 html[data-theme="monokai-pro"] .atlas-search-wrap:focus-within,
 html[data-theme="monokai-pro"] .name-input:focus,
 html[data-theme="monokai-pro"] .atlas-filter-control select:focus {
-  border-color: var(--green); box-shadow: none;
+  border-color: var(--accent); box-shadow: none;
 }
 html[data-theme="monokai-pro"] .atlas-search-wrap input,
 html[data-theme="monokai-pro"] .atlas-filter-control select,
 html[data-theme="monokai-pro"] .name-input { color: var(--ink); }
 html[data-theme="monokai-pro"] .option-btn:hover {
-  border-color: var(--green); background: #343136; transform: none;
+  border-color: var(--accent); background: #221f22; transform: none;
 }
 html[data-theme="monokai-pro"] .button,
 html[data-theme="monokai-pro"] .atlas-close-button,
 html[data-theme="monokai-pro"] .atlas-category-tabs,
 html[data-theme="monokai-pro"] .atlas-category-tab,
 html[data-theme="monokai-pro"] .signature-chip { border-radius: 0; }
-html[data-theme="monokai-pro"] .button-primary { color: #2d2a2e; background: var(--green); }
+html[data-theme="monokai-pro"] .button-primary { color: #2d2a2e; background: var(--accent); }
 html[data-theme="monokai-pro"] .button-primary:hover { background: #bce58f; }
 html[data-theme="monokai-pro"] .button-secondary,
 html[data-theme="monokai-pro"] .atlas-close-button {
@@ -157,16 +158,16 @@ html[data-theme="monokai-pro"] .atlas-close-button {
 }
 html[data-theme="monokai-pro"] .button-secondary:hover,
 html[data-theme="monokai-pro"] .atlas-close-button:hover {
-  border-color: var(--green); background: transparent;
+  border-color: var(--accent); background: transparent;
 }
 html[data-theme="monokai-pro"] .button-quiet { color: var(--muted); }
 html[data-theme="monokai-pro"] .atlas-category-tabs {
   border-bottom: 1px solid var(--line); background: transparent;
 }
 html[data-theme="monokai-pro"] .atlas-category-tab { color: var(--muted); background: transparent; }
-html[data-theme="monokai-pro"] .atlas-category-tab.is-active { box-shadow: inset 0 -2px var(--green); }
+html[data-theme="monokai-pro"] .atlas-category-tab.is-active { box-shadow: inset 0 -2px var(--accent); }
 html[data-theme="monokai-pro"] .atlas-category-tab.is-active > span:last-child {
-  color: var(--green); background: transparent;
+  color: var(--accent); background: transparent;
 }
 html[data-theme="monokai-pro"] .atlas-level-mark,
 html[data-theme="monokai-pro"] .atlas-mini-level { color: #2d2a2e; }
@@ -181,21 +182,21 @@ html[data-theme="monokai-pro"] .atlas-mini-level.l4 { background: var(--level-4)
 html[data-theme="monokai-pro"] .atlas-level-mark.l5,
 html[data-theme="monokai-pro"] .atlas-mini-level.l5 { background: var(--level-5); }
 html[data-theme="monokai-pro"] .progress-track,
-html[data-theme="monokai-pro"] .atlas-progress-track { background: #514c52; }
+html[data-theme="monokai-pro"] .atlas-progress-track { background: #5b595c; }
 html[data-theme="monokai-pro"] .progress-fill,
-html[data-theme="monokai-pro"] .atlas-progress-fill { background: var(--green); }
+html[data-theme="monokai-pro"] .atlas-progress-fill { background: var(--accent); }
 html[data-theme="monokai-pro"] .atlas-character-avatar,
 html[data-theme="monokai-pro"] .atlas-detail-avatar,
 html[data-theme="monokai-pro"] .atlas-detail-image {
-  border-color: var(--line); background: #343136;
+  border-color: var(--line); background: #221f22;
 }
 html[data-theme="monokai-pro"] .atlas-character-initials,
 html[data-theme="monokai-pro"] .atlas-detail-initials {
-  color: var(--green); background: #343136;
+  color: var(--accent); background: #383538;
 }
 html[data-theme="monokai-pro"] .atlas-error { border-color: var(--red); color: var(--red); }
-html[data-theme="monokai-pro"] .theme-toggle { color: var(--green); background: transparent; }
-html[data-theme="monokai-pro"] .theme-toggle-indicator { background: var(--green); }
+html[data-theme="monokai-pro"] .theme-toggle { color: var(--accent); background: transparent; }
+html[data-theme="monokai-pro"] .theme-toggle-indicator { background: var(--accent); }
 
 html[data-theme="midnight"] {
   --chart-bg: #111216;
