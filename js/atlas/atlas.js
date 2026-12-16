@@ -322,7 +322,7 @@
     target.innerHTML = `
       <div class="atlas-detail-topline">
         <div class="atlas-detail-identity">
-          <span class="atlas-detail-avatar">${character.image ? `<img class="atlas-detail-image" src="${escapeHtml(character.image)}" alt="${escapeHtml(characterName(character))}" loading="lazy">` : ""}<span class="atlas-detail-initials" ${character.image ? "hidden" : ""} aria-hidden="true">${escapeHtml(String(characterName(character) || "?").split(/\\s+/).slice(0, 2).map((part) => part[0] || "").join("").toUpperCase())}</span></span>
+          <span class="atlas-detail-avatar">${character.image ? `<img class="atlas-detail-image" src="${escapeHtml(character.image)}" alt="${escapeHtml(characterName(character))}" loading="lazy">` : ""}<span class="atlas-detail-initials" ${character.image ? "hidden" : ""} aria-hidden="true">${escapeHtml(String(characterName(character) || "?").split(/\s+/).slice(0, 2).map((part) => part[0] || "").join("").toUpperCase())}</span></span>
           <div><p class="eyebrow">${escapeHtml(t("profileFor"))}</p><h3${state.language === "fa" ? ' lang="fa" dir="rtl"' : ""}>${escapeHtml(characterName(character))}</h3></div>
         </div>
         <button class="atlas-close-button" type="button" id="atlasCloseCharacter">${escapeHtml(t("closeDetails"))} ×</button>
