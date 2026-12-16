@@ -72,7 +72,7 @@
       error: "بارگذاری پایگاه شخصیت‌ها ناموفق بود. لطفاً صفحه را دوباره بارگذاری کنید.",
       resultCount: "{count} نتیجه", browseLevel: "مشاهدهٔ سطح",
       mediumLabelShort: "رسانه", coverageLabel: "پوشش",
-      sourceMaterials: "منابع اصلی", appearances: "اقتباس‌ها و حضورها",
+      sourceMaterials: "آثار و منابع", appearances: "اقتباس‌ها و حضورها",
       creator: "آفریننده", year: "سال", origin: "منبع اصلی", adaptation: "اقتباس",
       typeTelevisionSeries: "مجموعهٔ تلویزیونی", typeNovel: "رمان", typeFilm: "فیلم", typeFilmTrilogy: "سه‌گانهٔ سینمایی"
     }
@@ -333,7 +333,7 @@
     target.innerHTML = `
       <div class="atlas-detail-topline">
         <div class="atlas-detail-identity">
-          ${character.image ? `<span class="atlas-detail-avatar"><img class="atlas-detail-image" src="${escapeHtml(character.image)}" alt="${escapeHtml(character.name)}" loading="lazy"><span class="atlas-detail-initials" hidden aria-hidden="true">${escapeHtml(String(character.name || "?").split(/\s+/).slice(0, 2).map((part) => part[0] || "").join("").toUpperCase())}</span></span>` : ""}
+          <span class="atlas-detail-avatar">${character.image ? `<img class="atlas-detail-image" src="${escapeHtml(character.image)}" alt="${escapeHtml(character.name)}" loading="lazy">` : ""}<span class="atlas-detail-initials" ${character.image ? "hidden" : ""} aria-hidden="true">${escapeHtml(String(character.name || "?").split(/\s+/).slice(0, 2).map((part) => part[0] || "").join("").toUpperCase())}</span></span>
           <div><p class="eyebrow">${escapeHtml(t("profileFor"))}</p><h3>${escapeHtml(character.name)}</h3>${character.name_fa ? `<p class="atlas-detail-name-fa" lang="fa" dir="rtl">${escapeHtml(character.name_fa)}</p>` : ""}</div>
         </div>
         <button class="atlas-close-button" type="button" id="atlasCloseCharacter">${escapeHtml(t("closeDetails"))} ×</button>
