@@ -24,12 +24,13 @@
         "role": "adaptation"
       }
     ],
-    "image": "assets/images/characters/steve-rogers-mcu.svg",
+    "image": "https://i.pinimg.com/originals/2e/0f/f5/2e0ff5faf9ee22b54a58fd2523c4015e.jpg",
     "image_credit": {
-      "type": "original",
-      "creator": "SIM-30 project",
-      "license": "CC0-1.0",
-      "notes": "Original vector portrait created for this project; not official character artwork."
+      "type": "third-party-web-image",
+      "creator": "Pinterest",
+      "source": "https://www.pinterest.com/pin/843580573934650316/",
+      "license": "Copyright status not verified; image remains the property of its respective rights holder.",
+      "notes": "Externally hosted character image selected for non-commercial editorial display. The project does not claim ownership or a reuse license. Replace if the host removes the image or permission is required."
     }
   }
 }

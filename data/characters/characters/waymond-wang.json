@@ -17,12 +17,13 @@
         "role": "origin"
       }
     ],
-    "image": "assets/images/characters/waymond-wang.svg",
+    "image": "https://i.pinimg.com/736x/91/8f/a6/918fa64151fdb4bfb57df1333918a1ca.jpg",
     "image_credit": {
-      "type": "original",
-      "creator": "SIM-30 project",
-      "license": "CC0-1.0",
-      "notes": "Original vector portrait created for this project; not official character artwork."
+      "type": "third-party-web-image",
+      "creator": "Pinterest",
+      "source": "https://in.pinterest.com/pin/42291683992702867/",
+      "license": "Copyright status not verified; image remains the property of its respective rights holder.",
+      "notes": "Externally hosted character image selected for non-commercial editorial display. The project does not claim ownership or a reuse license. Replace if the host removes the image or permission is required."
     }
   }
 }

@@ -17,12 +17,13 @@
         "role": "origin"
       }
     ],
-    "image": "assets/images/characters/elliot-alderson.svg",
+    "image": "https://bi.im-g.pl/im/ec/6b/13/z20363500AMP%2CMr--Robot--Rami-Malek-jako-Elliot-Alderson.jpg",
     "image_credit": {
-      "type": "original",
-      "creator": "SIM-30 project",
-      "license": "CC0-1.0",
-      "notes": "Original vector portrait created for this project; not official character artwork."
+      "type": "third-party-web-image",
+      "creator": "Wyborcza",
+      "source": "https://wyborcza.pl/7%2C90535%2C20363383%2Cmr-robot-demokracja-zostala-zhakowana-prywatnosc-to-mit.html",
+      "license": "Copyright status not verified; image remains the property of its respective rights holder.",
+      "notes": "Externally hosted character image selected for non-commercial editorial display. The project does not claim ownership or a reuse license. Replace if the host removes the image or permission is required."
     }
   }
 }

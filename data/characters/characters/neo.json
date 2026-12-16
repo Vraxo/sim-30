@@ -17,12 +17,13 @@
         "role": "origin"
       }
     ],
-    "image": "assets/images/characters/neo.svg",
+    "image": "https://img.mensxp.com/media/content/2021/Sep/Keanu-Reeves-Gave-Millions-Of-Dollars-From-His-Pocket-To-The-Matrix-Crew-3_6139e0c399309.jpeg",
     "image_credit": {
-      "type": "original",
-      "creator": "SIM-30 project",
-      "license": "CC0-1.0",
-      "notes": "Original vector portrait created for this project; not official character artwork."
+      "type": "third-party-web-image",
+      "creator": "MensXP",
+      "source": "https://www.mensxp.com/entertainment/celebrities/93235-keanu-reeves-gave-millions-of-dollars-to-the-matrix-crew-vfx.html",
+      "license": "Copyright status not verified; image remains the property of its respective rights holder.",
+      "notes": "Externally hosted character image selected for non-commercial editorial display. The project does not claim ownership or a reuse license. Replace if the host removes the image or permission is required."
     }
   }
 }
