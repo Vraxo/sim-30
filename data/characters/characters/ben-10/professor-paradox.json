@@ -1,0 +1,130 @@
+{
+  "schema_version": 1,
+  "character": {
+    "id": "professor-paradox",
+    "name": "Professor Paradox",
+    "name_fa": "پروفسور پارادوکس",
+    "work": "Ben 10 franchise",
+    "format": "animated television franchise character",
+    "portrayed_by": "David McCallum",
+    "source_page": "https://en.wikipedia.org/wiki/List_of_Ben_10_characters",
+    "source_materials": [
+      {
+        "title": "Ben 10: Alien Force",
+        "type": "television_series",
+        "creator": "Man of Action",
+        "year": 2008,
+        "role": "portrayal"
+      },
+      {
+        "title": "Ben 10: Ultimate Alien",
+        "type": "television_series",
+        "creator": "Man of Action",
+        "year": 2010,
+        "role": "portrayal"
+      },
+      {
+        "title": "Ben 10: Omniverse",
+        "type": "television_series",
+        "creator": "Man of Action",
+        "year": 2012,
+        "role": "portrayal"
+      }
+    ],
+    "sim30_profile": {
+      "model_version": 2,
+      "scores": {
+        "Extraversion": {
+          "value": 5
+        },
+        "Assertiveness": {
+          "value": 2
+        },
+        "Leadership": {
+          "value": 3
+        },
+        "Competition": {
+          "value": 3
+        },
+        "Antagonism": {
+          "value": 4
+        },
+        "Bluntness": {
+          "value": 4
+        },
+        "Playfulness": {
+          "value": 5
+        },
+        "Honesty": {
+          "value": 3
+        },
+        "Trust": {
+          "value": 4
+        },
+        "Arrogance": {
+          "value": 4
+        },
+        "Emotion": {
+          "value": 5
+        },
+        "Neuroticism": {
+          "value": 5
+        },
+        "Impulsiveness": {
+          "value": 5
+        },
+        "Adventure": {
+          "value": 4
+        },
+        "Resentment": {
+          "value": 5
+        },
+        "Entitlement": {
+          "value": 5
+        },
+        "Determination": {
+          "value": 2
+        },
+        "Discipline": {
+          "value": 2
+        },
+        "Freedom": {
+          "value": 4
+        },
+        "Self-reliance": {
+          "value": 2
+        },
+        "Self-Efficacy": {
+          "value": 2
+        },
+        "Sensitivity": {
+          "value": 4
+        },
+        "Self-transcendence": {
+          "value": 3
+        },
+        "Optimism": {
+          "value": 3
+        },
+        "Intuition": {
+          "value": 1
+        },
+        "Perceiving": {
+          "value": 4
+        },
+        "Creativity": {
+          "value": 2
+        },
+        "Openness": {
+          "value": 1
+        },
+        "Self-awareness": {
+          "value": 2
+        },
+        "Bias": {
+          "value": 5
+        }
+      }
+    }
+  }
+}

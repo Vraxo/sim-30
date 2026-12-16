@@ -1,0 +1,123 @@
+{
+  "schema_version": 1,
+  "character": {
+    "id": "ken-tennyson",
+    "name": "Ken Tennyson",
+    "name_fa": "کن تنیسون",
+    "work": "Ben 10 franchise",
+    "format": "animated television franchise character",
+    "portrayed_by": "Scott Menville",
+    "source_page": "https://en.wikipedia.org/wiki/List_of_Ben_10_characters",
+    "source_materials": [
+      {
+        "title": "Ben 10",
+        "type": "television_series",
+        "creator": "Man of Action",
+        "year": 2005,
+        "role": "portrayal"
+      },
+      {
+        "title": "Ben 10: Omniverse",
+        "type": "television_series",
+        "creator": "Man of Action",
+        "year": 2012,
+        "role": "portrayal"
+      }
+    ],
+    "sim30_profile": {
+      "model_version": 2,
+      "scores": {
+        "Extraversion": {
+          "value": 3
+        },
+        "Assertiveness": {
+          "value": 2
+        },
+        "Leadership": {
+          "value": 2
+        },
+        "Competition": {
+          "value": 3
+        },
+        "Antagonism": {
+          "value": 2
+        },
+        "Bluntness": {
+          "value": 2
+        },
+        "Playfulness": {
+          "value": 3
+        },
+        "Honesty": {
+          "value": 2
+        },
+        "Trust": {
+          "value": 3
+        },
+        "Arrogance": {
+          "value": 3
+        },
+        "Emotion": {
+          "value": 2
+        },
+        "Neuroticism": {
+          "value": 3
+        },
+        "Impulsiveness": {
+          "value": 3
+        },
+        "Adventure": {
+          "value": 2
+        },
+        "Resentment": {
+          "value": 3
+        },
+        "Entitlement": {
+          "value": 3
+        },
+        "Determination": {
+          "value": 2
+        },
+        "Discipline": {
+          "value": 2
+        },
+        "Freedom": {
+          "value": 2
+        },
+        "Self-reliance": {
+          "value": 2
+        },
+        "Self-Efficacy": {
+          "value": 2
+        },
+        "Sensitivity": {
+          "value": 2
+        },
+        "Self-transcendence": {
+          "value": 2
+        },
+        "Optimism": {
+          "value": 2
+        },
+        "Intuition": {
+          "value": 3
+        },
+        "Perceiving": {
+          "value": 3
+        },
+        "Creativity": {
+          "value": 3
+        },
+        "Openness": {
+          "value": 2
+        },
+        "Self-awareness": {
+          "value": 2
+        },
+        "Bias": {
+          "value": 3
+        }
+      }
+    }
+  }
+}

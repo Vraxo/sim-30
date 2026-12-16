@@ -1,0 +1,144 @@
+{
+  "schema_version": 1,
+  "character": {
+    "id": "charmcaster",
+    "name": "Charmcaster",
+    "name_fa": "چارمکستر",
+    "work": "Ben 10 franchise",
+    "format": "animated television franchise character",
+    "portrayed_by": "Kari Wahlgren / Tara Strong",
+    "source_page": "https://en.wikipedia.org/wiki/List_of_Ben_10_characters",
+    "source_materials": [
+      {
+        "title": "Ben 10",
+        "type": "television_series",
+        "creator": "Man of Action",
+        "year": 2005,
+        "role": "portrayal"
+      },
+      {
+        "title": "Ben 10: Alien Force",
+        "type": "television_series",
+        "creator": "Man of Action",
+        "year": 2008,
+        "role": "portrayal"
+      },
+      {
+        "title": "Ben 10: Ultimate Alien",
+        "type": "television_series",
+        "creator": "Man of Action",
+        "year": 2010,
+        "role": "portrayal"
+      },
+      {
+        "title": "Ben 10: Omniverse",
+        "type": "television_series",
+        "creator": "Man of Action",
+        "year": 2012,
+        "role": "portrayal"
+      },
+      {
+        "title": "Ben 10",
+        "type": "television_series",
+        "creator": "Man of Action",
+        "year": 2016,
+        "role": "portrayal"
+      }
+    ],
+    "sim30_profile": {
+      "model_version": 2,
+      "scores": {
+        "Extraversion": {
+          "value": 3
+        },
+        "Assertiveness": {
+          "value": 2
+        },
+        "Leadership": {
+          "value": 2
+        },
+        "Competition": {
+          "value": 1
+        },
+        "Antagonism": {
+          "value": 2
+        },
+        "Bluntness": {
+          "value": 2
+        },
+        "Playfulness": {
+          "value": 3
+        },
+        "Honesty": {
+          "value": 5
+        },
+        "Trust": {
+          "value": 5
+        },
+        "Arrogance": {
+          "value": 2
+        },
+        "Emotion": {
+          "value": 1
+        },
+        "Neuroticism": {
+          "value": 2
+        },
+        "Impulsiveness": {
+          "value": 2
+        },
+        "Adventure": {
+          "value": 2
+        },
+        "Resentment": {
+          "value": 1
+        },
+        "Entitlement": {
+          "value": 1
+        },
+        "Determination": {
+          "value": 1
+        },
+        "Discipline": {
+          "value": 2
+        },
+        "Freedom": {
+          "value": 1
+        },
+        "Self-reliance": {
+          "value": 2
+        },
+        "Self-Efficacy": {
+          "value": 2
+        },
+        "Sensitivity": {
+          "value": 4
+        },
+        "Self-transcendence": {
+          "value": 4
+        },
+        "Optimism": {
+          "value": 4
+        },
+        "Intuition": {
+          "value": 1
+        },
+        "Perceiving": {
+          "value": 2
+        },
+        "Creativity": {
+          "value": 1
+        },
+        "Openness": {
+          "value": 1
+        },
+        "Self-awareness": {
+          "value": 4
+        },
+        "Bias": {
+          "value": 2
+        }
+      }
+    }
+  }
+}

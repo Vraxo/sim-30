@@ -2,6 +2,55 @@
   "schema_version": 1,
   "sources": [
     {
+      "id": "batman-begins-screenplay",
+      "title": "Batman Begins — screenplay by Christopher Nolan and David S. Goyer",
+      "url": "https://www.scrite.io/wp-content/uploads/2024/07/Batman-Begins-Script.pdf",
+      "license": "Third-party screenplay copy; research reference only.",
+      "limitations": "Script draft may differ from released film; page locators refer to this copy."
+    },
+    {
+      "id": "ben10-franchise-character-reference",
+      "title": "Wikipedia — List of Ben 10 characters",
+      "url": "https://en.wikipedia.org/wiki/List_of_Ben_10_characters",
+      "license": "Reference only.",
+      "limitations": "Used to establish the main and recurring cast across the five television series and films. The page carries a citations-needed notice; it is a roster cross-check, not an authority for SIM-30 scores."
+    },
+    {
+      "id": "ben10-omniverse-cast-reference",
+      "title": "Big Kids TV — Ben 10: Omniverse principal voice actors",
+      "url": "https://www.bigkids.tv/a-z/ben-10-omniverse",
+      "license": "Cast metadata reference only.",
+      "limitations": "Used as a secondary cross-check for voice performer credits and recurring Omniverse characters. Character imagery remains the property of its respective rights holders."
+    },
+    {
+      "id": "ben10-omniverse-character-reference",
+      "title": "Ben 10 Wiki — Omniverse characters",
+      "url": "https://ben10.fandom.com/wiki/Category:Omniverse_Characters",
+      "license": "Fan-maintained reference only.",
+      "limitations": "Used as a supplementary character-roster cross-check for Omniverse-era recurring characters; not treated as an official source or source of SIM-30 scores."
+    },
+    {
+      "id": "ben10-reboot-character-reference",
+      "title": "Wikipedia — Ben 10 (2016 TV series)",
+      "url": "https://en.wikipedia.org/wiki/Ben_10_(2016_TV_series)",
+      "license": "Reference only.",
+      "limitations": "Used to cross-check reboot-specific characters such as Glitch and Phil Billings and to distinguish reboot continuity. SIM-30 scores are independent editorial interpretations."
+    },
+    {
+      "id": "ben10-ultimate-alien-character-reference",
+      "title": "Ben 10 Wiki — Ultimate Alien characters",
+      "url": "https://ben10.fandom.com/wiki/Category:Ultimate_Alien_Characters",
+      "license": "Fan-maintained reference only.",
+      "limitations": "Used as a supplementary character-roster cross-check for Ultimate Alien-era recurring characters; not treated as an official source or source of SIM-30 scores."
+    },
+    {
+      "id": "breaking-bad-franchise-character-reference",
+      "title": "List of characters in the Breaking Bad franchise",
+      "url": "https://en.wikipedia.org/wiki/List_of_characters_in_the_Breaking_Bad_franchise",
+      "license": "Reference only.",
+      "limitations": "Used as a cross-show continuity and supporting-character cross-check; not a source of SIM-30 scores."
+    },
+    {
       "id": "openpsychometrics-swcpq",
       "title": "OpenPsychometrics — Statistical “Which Character” Personality Quiz",
       "url": "https://openpsychometrics.org/tests/characters/data/",
@@ -11,9 +60,9 @@
       "limitations": "Crowd-sourced descriptive ratings, not a canonical or clinical assessment. Each descriptor has its own respondent count; ratings are evidence for curation, not SIM-30 scores."
     },
     {
-      "id": "batman-begins-screenplay",
-      "title": "Batman Begins — screenplay by Christopher Nolan and David S. Goyer",
-      "url": "https://www.scrite.io/wp-content/uploads/2024/07/Batman-Begins-Script.pdf",
+      "id": "the-dark-knight-rises-screenplay",
+      "title": "The Dark Knight Rises — screenplay by Jonathan Nolan and Christopher Nolan",
+      "url": "https://thescriptsavant.com/movies/The_Dark_Knight_Rises.pdf",
       "license": "Third-party screenplay copy; research reference only.",
       "limitations": "Script draft may differ from released film; page locators refer to this copy."
     },
@@ -25,18 +74,11 @@
       "limitations": "Script draft may differ from released film; page locators refer to this copy."
     },
     {
-      "id": "the-dark-knight-rises-screenplay",
-      "title": "The Dark Knight Rises — screenplay by Jonathan Nolan and Christopher Nolan",
-      "url": "https://thescriptsavant.com/movies/The_Dark_Knight_Rises.pdf",
-      "license": "Third-party screenplay copy; research reference only.",
-      "limitations": "Script draft may differ from released film; page locators refer to this copy."
-    },
-    {
-      "id": "tvmaze-dexter-character-catalog",
-      "title": "TVmaze — Dexter cast and characters",
-      "url": "https://www.tvmaze.com/shows/161/dexter/characters",
-      "license": "Cast and character metadata reference; character imagery remains the property of its respective rights holders.",
-      "limitations": "Used to cross-check series characters and performer credits; SIM-30 scores are independent editorial interpretations."
+      "id": "tvmaze-better-call-saul-character-catalog",
+      "title": "TVmaze — Better Call Saul cast and characters",
+      "url": "https://www.tvmaze.com/shows/618/better-call-saul/characters",
+      "license": "Cast and character metadata reference; portrait images remain the property of their respective rights holders.",
+      "limitations": "Used to cross-check cast names, performer credits, and portrait links. SIM-30 scores are independent editorial interpretations."
     },
     {
       "id": "tvmaze-breaking-bad-character-catalog",
@@ -46,18 +88,11 @@
       "limitations": "Used to cross-check cast names, performer credits, and portrait links. SIM-30 scores are independent editorial interpretations."
     },
     {
-      "id": "tvmaze-better-call-saul-character-catalog",
-      "title": "TVmaze — Better Call Saul cast and characters",
-      "url": "https://www.tvmaze.com/shows/618/better-call-saul/characters",
-      "license": "Cast and character metadata reference; portrait images remain the property of their respective rights holders.",
-      "limitations": "Used to cross-check cast names, performer credits, and portrait links. SIM-30 scores are independent editorial interpretations."
-    },
-    {
-      "id": "breaking-bad-franchise-character-reference",
-      "title": "List of characters in the Breaking Bad franchise",
-      "url": "https://en.wikipedia.org/wiki/List_of_characters_in_the_Breaking_Bad_franchise",
-      "license": "Reference only.",
-      "limitations": "Used as a cross-show continuity and supporting-character cross-check; not a source of SIM-30 scores."
+      "id": "tvmaze-dexter-character-catalog",
+      "title": "TVmaze — Dexter cast and characters",
+      "url": "https://www.tvmaze.com/shows/161/dexter/characters",
+      "license": "Cast and character metadata reference; character imagery remains the property of its respective rights holders.",
+      "limitations": "Used to cross-check series characters and performer credits; SIM-30 scores are independent editorial interpretations."
     }
   ]
 }

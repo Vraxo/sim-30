@@ -6,6 +6,26 @@
       "path": "data/characters/characters/breaking-bad-universe/abuelita-salamanca.json"
     },
     {
+      "id": "acid-breath",
+      "path": "data/characters/characters/ben-10/acid-breath.json"
+    },
+    {
+      "id": "addwaitya",
+      "path": "data/characters/characters/ben-10/addwaitya.json"
+    },
+    {
+      "id": "aggregor",
+      "path": "data/characters/characters/ben-10/aggregor.json"
+    },
+    {
+      "id": "alan-albright",
+      "path": "data/characters/characters/ben-10/alan-albright.json"
+    },
+    {
+      "id": "albedo",
+      "path": "data/characters/characters/ben-10/albedo.json"
+    },
+    {
       "id": "alfred-pennyworth",
       "path": "data/characters/characters/dark-knight-trilogy/alfred-pennyworth.json"
     },
@@ -26,6 +46,10 @@
       "path": "data/characters/characters/dexter/anton-briggs.json"
     },
     {
+      "id": "argit",
+      "path": "data/characters/characters/ben-10/argit.json"
+    },
+    {
       "id": "arthur-mitchell",
       "path": "data/characters/characters/dexter/arthur-mitchell.json"
     },
@@ -34,12 +58,28 @@
       "path": "data/characters/characters/dexter/astor-bennett.json"
     },
     {
+      "id": "azmuth",
+      "path": "data/characters/characters/ben-10/azmuth.json"
+    },
+    {
       "id": "azula",
       "path": "data/characters/characters/avatar-the-last-airbender/azula.json"
     },
     {
       "id": "badger-mayhew",
       "path": "data/characters/characters/breaking-bad-universe/badger-mayhew.json"
+    },
+    {
+      "id": "ben-10000",
+      "path": "data/characters/characters/ben-10/ben-10000.json"
+    },
+    {
+      "id": "ben-23",
+      "path": "data/characters/characters/ben-10/ben-23.json"
+    },
+    {
+      "id": "ben-tennyson",
+      "path": "data/characters/characters/ben-10/ben-tennyson.json"
     },
     {
       "id": "betsy-kettleman",
@@ -70,8 +110,16 @@
       "path": "data/characters/characters/dexter/camilla-figg.json"
     },
     {
+      "id": "captain-nemesis",
+      "path": "data/characters/characters/ben-10/captain-nemesis.json"
+    },
+    {
       "id": "charlie-brown",
       "path": "data/characters/characters/peanuts/charlie-brown.json"
+    },
+    {
+      "id": "charmcaster",
+      "path": "data/characters/characters/ben-10/charmcaster.json"
     },
     {
       "id": "cheryl-hamlin",
@@ -98,8 +146,20 @@
       "path": "data/characters/characters/breaking-bad-universe/combo-ortega.json"
     },
     {
+      "id": "cooper-daniels",
+      "path": "data/characters/characters/ben-10/cooper-daniels.json"
+    },
+    {
       "id": "craig-kettleman",
       "path": "data/characters/characters/breaking-bad-universe/craig-kettleman.json"
+    },
+    {
+      "id": "dagon",
+      "path": "data/characters/characters/ben-10/dagon.json"
+    },
+    {
+      "id": "darkstar",
+      "path": "data/characters/characters/ben-10/darkstar.json"
     },
     {
       "id": "data-tng",
@@ -122,6 +182,18 @@
       "path": "data/characters/characters/dexter/dexter-morgan.json"
     },
     {
+      "id": "doctor-animo",
+      "path": "data/characters/characters/ben-10/doctor-animo.json"
+    },
+    {
+      "id": "doctor-psychobos",
+      "path": "data/characters/characters/ben-10/doctor-psychobos.json"
+    },
+    {
+      "id": "doctor-viktor",
+      "path": "data/characters/characters/ben-10/doctor-viktor.json"
+    },
+    {
       "id": "domingo-molina",
       "path": "data/characters/characters/breaking-bad-universe/domingo-molina.json"
     },
@@ -134,8 +206,16 @@
       "path": "data/characters/characters/breaking-bad-universe/dr-caldera.json"
     },
     {
+      "id": "driscoll",
+      "path": "data/characters/characters/ben-10/driscoll.json"
+    },
+    {
       "id": "ed-galbraith",
       "path": "data/characters/characters/breaking-bad-universe/ed-galbraith.json"
+    },
+    {
+      "id": "elena-validus",
+      "path": "data/characters/characters/ben-10/elena-validus.json"
     },
     {
       "id": "elliot-alderson",
@@ -146,6 +226,14 @@
       "path": "data/characters/characters/breaking-bad-universe/elliott-schwartz.json"
     },
     {
+      "id": "enoch",
+      "path": "data/characters/characters/ben-10/enoch.json"
+    },
+    {
+      "id": "eon",
+      "path": "data/characters/characters/ben-10/eon.json"
+    },
+    {
       "id": "eric-cartman",
       "path": "data/characters/characters/south-park/eric-cartman.json"
     },
@@ -154,8 +242,16 @@
       "path": "data/characters/characters/breaking-bad-universe/ernesto.json"
     },
     {
+      "id": "ester",
+      "path": "data/characters/characters/ben-10/ester.json"
+    },
+    {
       "id": "evelyn-vogel",
       "path": "data/characters/characters/dexter/evelyn-vogel.json"
+    },
+    {
+      "id": "forever-king",
+      "path": "data/characters/characters/ben-10/forever-king.json"
     },
     {
       "id": "francesca-liddy",
@@ -166,12 +262,20 @@
       "path": "data/characters/characters/dexter/frank-lundy.json"
     },
     {
+      "id": "frightwig",
+      "path": "data/characters/characters/ben-10/frightwig.json"
+    },
+    {
       "id": "gale-boetticher",
       "path": "data/characters/characters/breaking-bad-universe/gale-boetticher.json"
     },
     {
       "id": "gaston",
       "path": "data/characters/characters/beauty-and-the-beast/gaston.json"
+    },
+    {
+      "id": "glitch",
+      "path": "data/characters/characters/ben-10/glitch.json"
     },
     {
       "id": "gregory-house",
@@ -184,6 +288,10 @@
     {
       "id": "gus-fring",
       "path": "data/characters/characters/breaking-bad-universe/gus-fring.json"
+    },
+    {
+      "id": "gwen-tennyson",
+      "path": "data/characters/characters/ben-10/gwen-tennyson.json"
     },
     {
       "id": "hank-schrader",
@@ -210,8 +318,20 @@
       "path": "data/characters/characters/breaking-bad-universe/hector-salamanca.json"
     },
     {
+      "id": "helen-wheels",
+      "path": "data/characters/characters/ben-10/helen-wheels.json"
+    },
+    {
       "id": "hermione-granger",
       "path": "data/characters/characters/harry-potter/hermione-granger.json"
+    },
+    {
+      "id": "hex",
+      "path": "data/characters/characters/ben-10/hex.json"
+    },
+    {
+      "id": "highbreed-supreme",
+      "path": "data/characters/characters/ben-10/highbreed-supreme.json"
     },
     {
       "id": "howard-hamlin",
@@ -294,6 +414,14 @@
       "path": "data/characters/characters/breaking-bad-universe/juan-bolsa.json"
     },
     {
+      "id": "julie-yamamoto",
+      "path": "data/characters/characters/ben-10/julie-yamamoto.json"
+    },
+    {
+      "id": "kai-green",
+      "path": "data/characters/characters/ben-10/kai-green.json"
+    },
+    {
       "id": "kaylee-ehrmantraut",
       "path": "data/characters/characters/breaking-bad-universe/kaylee-ehrmantraut.json"
     },
@@ -302,16 +430,32 @@
       "path": "data/characters/characters/firefly/kaylee-frye.json"
     },
     {
+      "id": "ken-tennyson",
+      "path": "data/characters/characters/ben-10/ken-tennyson.json"
+    },
+    {
       "id": "kenneth-parcell",
       "path": "data/characters/characters/30-rock/kenneth-parcell.json"
+    },
+    {
+      "id": "kevin-levin",
+      "path": "data/characters/characters/ben-10/kevin-levin.json"
     },
     {
       "id": "kevin-wachtell",
       "path": "data/characters/characters/breaking-bad-universe/kevin-wachtell.json"
     },
     {
+      "id": "khyber",
+      "path": "data/characters/characters/ben-10/khyber.json"
+    },
+    {
       "id": "kim-wexler",
       "path": "data/characters/characters/breaking-bad-universe/kim-wexler.json"
+    },
+    {
+      "id": "kraab",
+      "path": "data/characters/characters/ben-10/kraab.json"
     },
     {
       "id": "lalo-salamanca",
@@ -330,6 +474,10 @@
       "path": "data/characters/characters/succession/logan-roy.json"
     },
     {
+      "id": "looma-red-wind",
+      "path": "data/characters/characters/ben-10/looma-red-wind.json"
+    },
+    {
       "id": "lorna-morello",
       "path": "data/characters/characters/orange-is-the-new-black/lorna-morello.json"
     },
@@ -344,6 +492,18 @@
     {
       "id": "lydia-rodarte-quayle",
       "path": "data/characters/characters/breaking-bad-universe/lydia-rodarte-quayle.json"
+    },
+    {
+      "id": "ma-vreedle",
+      "path": "data/characters/characters/ben-10/ma-vreedle.json"
+    },
+    {
+      "id": "malware",
+      "path": "data/characters/characters/ben-10/malware.json"
+    },
+    {
+      "id": "manny-armstrong",
+      "path": "data/characters/characters/ben-10/manny-armstrong.json"
     },
     {
       "id": "manuel-varga",
@@ -364,6 +524,10 @@
     {
       "id": "marie-schrader",
       "path": "data/characters/characters/breaking-bad-universe/marie-schrader.json"
+    },
+    {
+      "id": "max-tennyson",
+      "path": "data/characters/characters/ben-10/max-tennyson.json"
     },
     {
       "id": "miguel-prado",
@@ -390,6 +554,10 @@
       "path": "data/characters/characters/breaking-bad-universe/mrs-nguyen.json"
     },
     {
+      "id": "myaxx",
+      "path": "data/characters/characters/ben-10/myaxx.json"
+    },
+    {
       "id": "nacho-varga",
       "path": "data/characters/characters/breaking-bad-universe/nacho-varga.json"
     },
@@ -404,6 +572,10 @@
     {
       "id": "nick-fury-mcu",
       "path": "data/characters/characters/marvel-cinematic-universe/nick-fury-mcu.json"
+    },
+    {
+      "id": "octagon-vreedle",
+      "path": "data/characters/characters/ben-10/octagon-vreedle.json"
     },
     {
       "id": "oliver-saxon",
@@ -430,12 +602,40 @@
       "path": "data/characters/characters/game-of-thrones/petyr-baelish.json"
     },
     {
+      "id": "phil-billings",
+      "path": "data/characters/characters/ben-10/phil-billings.json"
+    },
+    {
+      "id": "pierce-wheels",
+      "path": "data/characters/characters/ben-10/pierce-wheels.json"
+    },
+    {
       "id": "pinkie-pie",
       "path": "data/characters/characters/my-little-pony-friendship-is-magic/pinkie-pie.json"
     },
     {
+      "id": "princess-attea",
+      "path": "data/characters/characters/ben-10/princess-attea.json"
+    },
+    {
+      "id": "proctor-servantis",
+      "path": "data/characters/characters/ben-10/proctor-servantis.json"
+    },
+    {
+      "id": "professor-paradox",
+      "path": "data/characters/characters/ben-10/professor-paradox.json"
+    },
+    {
       "id": "professor-x",
       "path": "data/characters/characters/x-men/professor-x.json"
+    },
+    {
+      "id": "psyphon",
+      "path": "data/characters/characters/ben-10/psyphon.json"
+    },
+    {
+      "id": "rhomboid-vreedle",
+      "path": "data/characters/characters/ben-10/rhomboid-vreedle.json"
     },
     {
       "id": "rich-schweikart",
@@ -450,6 +650,10 @@
       "path": "data/characters/characters/parks-and-recreation/ron-swanson.json"
     },
     {
+      "id": "rook-blonko",
+      "path": "data/characters/characters/ben-10/rook-blonko.json"
+    },
+    {
       "id": "samwell-tarly",
       "path": "data/characters/characters/game-of-thrones/samwell-tarly.json"
     },
@@ -462,6 +666,10 @@
       "path": "data/characters/characters/breaking-bad-universe/saul-goodman.json"
     },
     {
+      "id": "sevenseven",
+      "path": "data/characters/characters/ben-10/sevenseven.json"
+    },
+    {
       "id": "severus-snape",
       "path": "data/characters/characters/harry-potter/severus-snape.json"
     },
@@ -472,6 +680,14 @@
     {
       "id": "sherlock-holmes",
       "path": "data/characters/characters/sherlock/sherlock-holmes.json"
+    },
+    {
+      "id": "sir-george",
+      "path": "data/characters/characters/ben-10/sir-george.json"
+    },
+    {
+      "id": "sixsix",
+      "path": "data/characters/characters/ben-10/sixsix.json"
     },
     {
       "id": "skinny-pete",
@@ -510,12 +726,20 @@
       "path": "data/characters/characters/ted-lasso/ted-lasso.json"
     },
     {
+      "id": "tetrax-shard",
+      "path": "data/characters/characters/ben-10/tetrax-shard.json"
+    },
+    {
       "id": "the-operative-serenity",
       "path": "data/characters/characters/firefly/the-operative-serenity.json"
     },
     {
       "id": "thomas-matthews",
       "path": "data/characters/characters/dexter/thomas-matthews.json"
+    },
+    {
+      "id": "thumbskull",
+      "path": "data/characters/characters/ben-10/thumbskull.json"
     },
     {
       "id": "todd-alquist",
@@ -534,12 +758,24 @@
       "path": "data/characters/characters/breaking-bad-universe/tyrus-kitt.json"
     },
     {
+      "id": "verdona",
+      "path": "data/characters/characters/ben-10/verdona.json"
+    },
+    {
       "id": "victor",
       "path": "data/characters/characters/breaking-bad-universe/victor.json"
     },
     {
+      "id": "vilgax",
+      "path": "data/characters/characters/ben-10/vilgax.json"
+    },
+    {
       "id": "vince-masuka",
       "path": "data/characters/characters/dexter/vince-masuka.json"
+    },
+    {
+      "id": "vulkanus",
+      "path": "data/characters/characters/ben-10/vulkanus.json"
     },
     {
       "id": "walter-white",
@@ -558,8 +794,20 @@
       "path": "data/characters/characters/breaking-bad-universe/werner-ziegler.json"
     },
     {
+      "id": "xylene",
+      "path": "data/characters/characters/ben-10/xylene.json"
+    },
+    {
       "id": "zach-hamilton",
       "path": "data/characters/characters/dexter/zach-hamilton.json"
+    },
+    {
+      "id": "zombozo",
+      "path": "data/characters/characters/ben-10/zombozo.json"
+    },
+    {
+      "id": "zs-skayr",
+      "path": "data/characters/characters/ben-10/zs-skayr.json"
     }
   ],
   "profile_model_file": "data/characters/profile-model.json"

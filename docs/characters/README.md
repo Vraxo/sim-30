@@ -34,6 +34,10 @@ node scripts/validate-character-database.mjs
 
 It checks JSON parsing, index uniqueness and consistency, orphaned character files, profile-model compatibility, exact score coverage, score ranges, rationale shape, and local portrait references. The expected score dimensions and valid range are read from `profile-model.json`. The same command runs in GitHub Actions for every pull request and every push to `main`.
 
+## Ben 10 franchise coverage
+
+The `ben-10/` folder contains the principal cast and major recurring allies and antagonists across the original series, *Alien Force*, *Ultimate Alien*, *Omniverse*, and the 2016 reboot. Ben's Omnitrix transformations are not separate character profiles; the records represent distinct narrative characters. Scores are first-pass editorial interpretations and currently have no per-dimension rationales.
+
 ## Scoring limitations
 
 Profiles are interpretive character assessments, not official, clinical, or independently validated psychometric measurements. A value of 3 is a deliberate midpoint judgment, not a fallback for missing data.
