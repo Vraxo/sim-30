@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "character": {
+    "id": "harry-potter",
+    "name": "Harry Potter",
+    "name_fa": "هری پاتر",
+    "work": "Harry Potter",
+    "format": "fantasy novel and film series character",
+    "portrayed_by": "Daniel Radcliffe (film series)",
+    "source_page": "https://www.openpsychometrics.org/tests/characters/stats/HP/2/",
+    "source_materials": [
+      {
+        "title": "Harry Potter",
+        "type": "novel_series",
+        "creator": "J. K. Rowling",
+        "year": 1997,
+        "role": "origin"
+      },
+      {
+        "title": "Harry Potter film series",
+        "type": "film_series",
+        "creator": "Warner Bros. Pictures",
+        "year": 2001,
+        "role": "adaptation"
+      }
+    ],
+    "image": "https://www.estrelando.com.br/uploads/2017/07/20/daniel-radcliffe-9-1500569019.jpg",
+    "image_credit": {
+      "type": "third-party-web-image",
+      "creator": "Estrelando",
+      "source": "https://www.estrelando.com.br/foto/2017/07/23/ficou-marcado-para-sempre-confira-tudo-o-que-daniel-radcliffe-ja-falou-sobre-harry-potter-depois-do-fim-da-saga-217620",
+      "license": "To be reviewed by the project maintainer.",
+      "notes": "Film still of Daniel Radcliffe as Harry Potter. Externally hosted; the project does not claim ownership or reuse permission."
+    }
+  }
+}

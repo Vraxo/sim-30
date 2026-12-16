@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "character": {
+    "id": "hermione-granger",
+    "name": "Hermione Granger",
+    "name_fa": "هرماینی گرنجر",
+    "work": "Harry Potter",
+    "format": "fantasy novel and film series character",
+    "portrayed_by": "Emma Watson (film series)",
+    "source_page": "https://www.openpsychometrics.org/tests/characters/stats/HP/3/",
+    "source_materials": [
+      {
+        "title": "Harry Potter",
+        "type": "novel_series",
+        "creator": "J. K. Rowling",
+        "year": 1997,
+        "role": "origin"
+      },
+      {
+        "title": "Harry Potter film series",
+        "type": "film_series",
+        "creator": "Warner Bros. Pictures",
+        "year": 2001,
+        "role": "adaptation"
+      }
+    ],
+    "image": "https://fwmedia.fandomwire.com/wp-content/uploads/2023/01/21051817/Emma-Watson-c59dff78899047bb839b894665b85a13.jpg",
+    "image_credit": {
+      "type": "third-party-web-image",
+      "creator": "FandomWire",
+      "source": "https://fandomwire.com/nothing-will-be-as-hard-as-that-emma-watson-reveals-harry-potter-filming-prepared-her-to-film-noah-after-being-forced-to-work-while-sick/",
+      "license": "To be reviewed by the project maintainer.",
+      "notes": "Film still of Emma Watson as Hermione Granger. Externally hosted; the project does not claim ownership or reuse permission."
+    }
+  }
+}

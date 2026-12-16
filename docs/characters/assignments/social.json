@@ -1681,6 +1681,276 @@
           }
         ]
       }
+    },
+    {
+      "character_id": "pinkie-pie",
+      "assignment": {
+        "spectrum": "Playfulness",
+        "level": 1,
+        "label": "Light-hearted",
+        "confidence": "high",
+        "rationale": "Pinkie Pie is an archetypal light-hearted character whose default response is exuberance, celebration, and play. The dataset places her at the very top for playful (not serious), with converging ratings for cheerfulness, joy, and positivity. This is a curator mapping from crowd-sourced descriptors, not an official SIM-30 score.",
+        "evidence": [
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "playful (not serious)",
+            "mean": 97.6,
+            "scale": "1–100",
+            "rank": 1,
+            "ranked_characters": 2125,
+            "standard_deviation": 5.8,
+            "respondents": 90
+          },
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "cheery (not grumpy)",
+            "mean": 97.8,
+            "scale": "1–100",
+            "rank": 4,
+            "ranked_characters": 2125,
+            "standard_deviation": 6.3,
+            "respondents": 35
+          },
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "joyful (not miserable)",
+            "mean": 95.7,
+            "scale": "1–100",
+            "rank": 1,
+            "ranked_characters": 2125,
+            "standard_deviation": 8.1,
+            "respondents": 70
+          },
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "positive (not negative)",
+            "mean": 97.5,
+            "scale": "1–100",
+            "rank": 3,
+            "ranked_characters": 2125,
+            "standard_deviation": 5.3,
+            "respondents": 30
+          }
+        ]
+      }
+    },
+    {
+      "character_id": "jake-peralta",
+      "assignment": {
+        "spectrum": "Playfulness",
+        "level": 2,
+        "label": "Fun-loving",
+        "confidence": "high",
+        "rationale": "Jake actively seeks amusement: jokes, playful challenges, pranks, and games are a recurring part of how he approaches both work and everyday life. His playful score is clearly elevated but below Pinkie Pie's extreme, while the very high prankster, funny, and goof-off ratings make Fun-loving a stronger fit than merely light-hearted.",
+        "evidence": [
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "playful (not serious)",
+            "mean": 93.2,
+            "scale": "1–100",
+            "rank": 19,
+            "ranked_characters": 2125,
+            "standard_deviation": 9.3,
+            "respondents": 284
+          },
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "prankster (not anti-prank)",
+            "mean": 98.6,
+            "scale": "1–100",
+            "rank": 2,
+            "ranked_characters": 2125,
+            "standard_deviation": 4.4,
+            "respondents": 41
+          },
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "funny (not humorless)",
+            "mean": 96,
+            "scale": "1–100",
+            "rank": 5,
+            "ranked_characters": 2125,
+            "standard_deviation": 8,
+            "respondents": 311
+          },
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "goof-off (not studious)",
+            "mean": 93.3,
+            "scale": "1–100",
+            "rank": 12,
+            "ranked_characters": 2125,
+            "standard_deviation": 10.7,
+            "respondents": 356
+          }
+        ]
+      }
+    },
+    {
+      "character_id": "harry-potter",
+      "assignment": {
+        "spectrum": "Playfulness",
+        "level": 3,
+        "label": "Engaged",
+        "confidence": "medium",
+        "rationale": "Harry's profile sits close to the playfulness midpoint rather than at either extreme: serious (not playful) is rated 53.6 and playful (not shy) 53.4. At the same time, he is strongly rated as involved and curious. That combination supports Engaged: actively invested in what is happening without making amusement or solemnity his defining mode. This is a reasoned curator mapping, not a direct descriptor conversion.",
+        "evidence": [
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "serious (not playful)",
+            "mean": 53.6,
+            "scale": "1–100",
+            "rank": 1186,
+            "ranked_characters": 2125,
+            "standard_deviation": 24.5,
+            "respondents": 389
+          },
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "playful (not shy)",
+            "mean": 53.4,
+            "scale": "1–100",
+            "rank": 1451,
+            "ranked_characters": 2125,
+            "standard_deviation": 25.6,
+            "respondents": 356
+          },
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "involved (not remote)",
+            "mean": 84.7,
+            "scale": "1–100",
+            "rank": 76,
+            "ranked_characters": 2125,
+            "standard_deviation": 20.6,
+            "respondents": 330
+          },
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "curious (not apathetic)",
+            "mean": 84.6,
+            "scale": "1–100",
+            "rank": 100,
+            "ranked_characters": 2125,
+            "standard_deviation": 19.6,
+            "respondents": 348
+          }
+        ]
+      }
+    },
+    {
+      "character_id": "hermione-granger",
+      "assignment": {
+        "spectrum": "Playfulness",
+        "level": 4,
+        "label": "Responsible",
+        "confidence": "high",
+        "rationale": "Hermione is defined by diligence, preparation, self-discipline, and taking obligations seriously. Her high serious rating is supported by exceptionally strong diligence and self-discipline scores, plus a clear well-behaved lean. She can enjoy herself, but responsibility and conscientious follow-through are more characteristic than spontaneous play.",
+        "evidence": [
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "serious (not playful)",
+            "mean": 83.1,
+            "scale": "1–100",
+            "rank": 259,
+            "ranked_characters": 2125,
+            "standard_deviation": 14,
+            "respondents": 358
+          },
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "diligent (not lazy)",
+            "mean": 97.1,
+            "scale": "1–100",
+            "rank": 6,
+            "ranked_characters": 2125,
+            "standard_deviation": 5.7,
+            "respondents": 348
+          },
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "self-disciplined (not disorganized)",
+            "mean": 96.8,
+            "scale": "1–100",
+            "rank": 8,
+            "ranked_characters": 2125,
+            "standard_deviation": 8.5,
+            "respondents": 378
+          },
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "well behaved (not mischievous)",
+            "mean": 75.3,
+            "scale": "1–100",
+            "rank": 238,
+            "ranked_characters": 2125,
+            "standard_deviation": 23.1,
+            "respondents": 382
+          },
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "strict (not lenient)",
+            "mean": 82.8,
+            "scale": "1–100",
+            "rank": 191,
+            "ranked_characters": 2125,
+            "standard_deviation": 15.5,
+            "respondents": 359
+          }
+        ]
+      }
+    },
+    {
+      "character_id": "severus-snape",
+      "assignment": {
+        "spectrum": "Playfulness",
+        "level": 5,
+        "label": "Stern",
+        "confidence": "high",
+        "rationale": "Snape is a distinctly stern character: severe, strict, and resistant to levity in his professional and interpersonal conduct. His extreme serious rating is reinforced by strong ratings for strictness, studiousness, and self-discipline. These measures converge on the Stern pole rather than merely showing a responsible or conscientious person.",
+        "evidence": [
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "serious (not playful)",
+            "mean": 95.7,
+            "scale": "1–100",
+            "rank": 4,
+            "ranked_characters": 2125,
+            "standard_deviation": 9.6,
+            "respondents": 331
+          },
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "strict (not lenient)",
+            "mean": 92.4,
+            "scale": "1–100",
+            "rank": 32,
+            "ranked_characters": 2125,
+            "standard_deviation": 12.6,
+            "respondents": 352
+          },
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "self-disciplined (not disorganized)",
+            "mean": 92.7,
+            "scale": "1–100",
+            "rank": 86,
+            "ranked_characters": 2125,
+            "standard_deviation": 13.6,
+            "respondents": 386
+          },
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "studious (not goof-off)",
+            "mean": 90.8,
+            "scale": "1–100",
+            "rank": 78,
+            "ranked_characters": 2125,
+            "standard_deviation": 18.1,
+            "respondents": 143
+          }
+        ]
+      }
     }
   ]
 }

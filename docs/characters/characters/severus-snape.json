@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "character": {
+    "id": "severus-snape",
+    "name": "Severus Snape",
+    "name_fa": "سوروس اسنیپ",
+    "work": "Harry Potter",
+    "format": "fantasy novel and film series character",
+    "portrayed_by": "Alan Rickman (film series)",
+    "source_page": "https://www.openpsychometrics.org/tests/characters/stats/HP/7/",
+    "source_materials": [
+      {
+        "title": "Harry Potter",
+        "type": "novel_series",
+        "creator": "J. K. Rowling",
+        "year": 1997,
+        "role": "origin"
+      },
+      {
+        "title": "Harry Potter film series",
+        "type": "film_series",
+        "creator": "Warner Bros. Pictures",
+        "year": 2001,
+        "role": "adaptation"
+      }
+    ],
+    "image": "https://hips.hearstapps.com/ell.h-cdn.co/assets/16/02/1600x1600/square-1452783612-elle-alan-rickman-harry-potter-04-courtesy-of-warner-bros.jpg?resize=640%3A%2A",
+    "image_credit": {
+      "type": "third-party-web-image",
+      "creator": "Warner Bros. / ELLE",
+      "source": "https://www.elle.com/culture/celebrities/news/a33266/alan-rickman-best-snape-harry-potter/",
+      "license": "To be reviewed by the project maintainer.",
+      "notes": "Film still of Alan Rickman as Severus Snape. Externally hosted; the project does not claim ownership or reuse permission."
+    }
+  }
+}

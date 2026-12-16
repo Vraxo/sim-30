@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "character": {
+    "id": "pinkie-pie",
+    "name": "Pinkie Pie",
+    "name_fa": "پینکی پای",
+    "work": "My Little Pony: Friendship Is Magic",
+    "format": "animated television series character",
+    "source_page": "https://www.openpsychometrics.org/tests/characters/stats/MLP/4/",
+    "source_materials": [
+      {
+        "title": "My Little Pony: Friendship Is Magic",
+        "type": "animated_television_series",
+        "creator": "Lauren Faust",
+        "year": 2010,
+        "role": "origin"
+      }
+    ],
+    "image": "https://www.youloveit.ru/uploads/gallery/main/444/my_little_pony_s_pinkipai56.png",
+    "image_credit": {
+      "type": "third-party-web-image",
+      "creator": "YouLoveIt",
+      "source": "https://www.youloveit.ru/gallery/pinkie_pie_images/58435-pinkie_pie_images_pony-56.html",
+      "license": "To be reviewed by the project maintainer.",
+      "notes": "In-character Pinkie Pie artwork from a My Little Pony image gallery. Externally hosted; the project does not claim ownership or reuse permission."
+    }
+  }
+}

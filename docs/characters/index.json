@@ -42,8 +42,20 @@
       "path": "docs/characters/characters/gregory-house.json"
     },
     {
+      "id": "harry-potter",
+      "path": "docs/characters/characters/harry-potter.json"
+    },
+    {
+      "id": "hermione-granger",
+      "path": "docs/characters/characters/hermione-granger.json"
+    },
+    {
       "id": "iroh",
       "path": "docs/characters/characters/iroh.json"
+    },
+    {
+      "id": "jake-peralta",
+      "path": "docs/characters/characters/jake-peralta.json"
     },
     {
       "id": "janet-good-place",
@@ -86,6 +98,10 @@
       "path": "docs/characters/characters/pete-mitchell.json"
     },
     {
+      "id": "pinkie-pie",
+      "path": "docs/characters/characters/pinkie-pie.json"
+    },
+    {
       "id": "professor-x",
       "path": "docs/characters/characters/professor-x.json"
     },
@@ -100,6 +116,10 @@
     {
       "id": "samwise-gamgee",
       "path": "docs/characters/characters/samwise-gamgee.json"
+    },
+    {
+      "id": "severus-snape",
+      "path": "docs/characters/characters/severus-snape.json"
     },
     {
       "id": "spencer-reid",
