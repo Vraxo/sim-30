@@ -1,0 +1,130 @@
+{
+  "schema_version": 1,
+  "character": {
+    "id": "thumbskull",
+    "name": "Thumbskull",
+    "name_fa": "تامبسکال",
+    "work": "Ben 10 franchise",
+    "format": "animated television franchise character",
+    "portrayed_by": "Jeff Doucette / David Kaye",
+    "source_page": "https://en.wikipedia.org/wiki/List_of_Ben_10_characters",
+    "source_materials": [
+      {
+        "title": "Ben 10",
+        "type": "television_series",
+        "creator": "Man of Action",
+        "year": 2005,
+        "role": "portrayal"
+      },
+      {
+        "title": "Ben 10: Omniverse",
+        "type": "television_series",
+        "creator": "Man of Action",
+        "year": 2012,
+        "role": "portrayal"
+      },
+      {
+        "title": "Ben 10",
+        "type": "television_series",
+        "creator": "Man of Action",
+        "year": 2016,
+        "role": "portrayal"
+      }
+    ],
+    "sim30_profile": {
+      "model_version": 2,
+      "scores": {
+        "Extraversion": {
+          "value": 2
+        },
+        "Assertiveness": {
+          "value": 1
+        },
+        "Leadership": {
+          "value": 2
+        },
+        "Competition": {
+          "value": 2
+        },
+        "Antagonism": {
+          "value": 1
+        },
+        "Bluntness": {
+          "value": 2
+        },
+        "Playfulness": {
+          "value": 3
+        },
+        "Honesty": {
+          "value": 3
+        },
+        "Trust": {
+          "value": 4
+        },
+        "Arrogance": {
+          "value": 2
+        },
+        "Emotion": {
+          "value": 2
+        },
+        "Neuroticism": {
+          "value": 4
+        },
+        "Impulsiveness": {
+          "value": 2
+        },
+        "Adventure": {
+          "value": 2
+        },
+        "Resentment": {
+          "value": 2
+        },
+        "Entitlement": {
+          "value": 3
+        },
+        "Determination": {
+          "value": 2
+        },
+        "Discipline": {
+          "value": 3
+        },
+        "Freedom": {
+          "value": 2
+        },
+        "Self-reliance": {
+          "value": 2
+        },
+        "Self-Efficacy": {
+          "value": 3
+        },
+        "Sensitivity": {
+          "value": 4
+        },
+        "Self-transcendence": {
+          "value": 4
+        },
+        "Optimism": {
+          "value": 3
+        },
+        "Intuition": {
+          "value": 4
+        },
+        "Perceiving": {
+          "value": 3
+        },
+        "Creativity": {
+          "value": 4
+        },
+        "Openness": {
+          "value": 3
+        },
+        "Self-awareness": {
+          "value": 4
+        },
+        "Bias": {
+          "value": 2
+        }
+      }
+    }
+  }
+}

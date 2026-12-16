@@ -1,0 +1,116 @@
+{
+  "schema_version": 1,
+  "character": {
+    "id": "phil-billings",
+    "name": "Phil Billings",
+    "name_fa": "فیل بیلینگز",
+    "work": "Ben 10 franchise",
+    "format": "animated television franchise character",
+    "portrayed_by": "John DiMaggio",
+    "source_page": "https://en.wikipedia.org/wiki/List_of_Ben_10_characters",
+    "source_materials": [
+      {
+        "title": "Ben 10",
+        "type": "television_series",
+        "creator": "Man of Action",
+        "year": 2016,
+        "role": "portrayal"
+      }
+    ],
+    "sim30_profile": {
+      "model_version": 2,
+      "scores": {
+        "Extraversion": {
+          "value": 2
+        },
+        "Assertiveness": {
+          "value": 2
+        },
+        "Leadership": {
+          "value": 3
+        },
+        "Competition": {
+          "value": 5
+        },
+        "Antagonism": {
+          "value": 4
+        },
+        "Bluntness": {
+          "value": 4
+        },
+        "Playfulness": {
+          "value": 3
+        },
+        "Honesty": {
+          "value": 3
+        },
+        "Trust": {
+          "value": 3
+        },
+        "Arrogance": {
+          "value": 4
+        },
+        "Emotion": {
+          "value": 3
+        },
+        "Neuroticism": {
+          "value": 5
+        },
+        "Impulsiveness": {
+          "value": 3
+        },
+        "Adventure": {
+          "value": 3
+        },
+        "Resentment": {
+          "value": 4
+        },
+        "Entitlement": {
+          "value": 5
+        },
+        "Determination": {
+          "value": 2
+        },
+        "Discipline": {
+          "value": 2
+        },
+        "Freedom": {
+          "value": 3
+        },
+        "Self-reliance": {
+          "value": 2
+        },
+        "Self-Efficacy": {
+          "value": 2
+        },
+        "Sensitivity": {
+          "value": 2
+        },
+        "Self-transcendence": {
+          "value": 2
+        },
+        "Optimism": {
+          "value": 3
+        },
+        "Intuition": {
+          "value": 3
+        },
+        "Perceiving": {
+          "value": 3
+        },
+        "Creativity": {
+          "value": 2
+        },
+        "Openness": {
+          "value": 3
+        },
+        "Self-awareness": {
+          "value": 2
+        },
+        "Bias": {
+          "value": 4
+        }
+      }
+    }
+  }
+}

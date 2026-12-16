@@ -1,0 +1,137 @@
+{
+  "schema_version": 1,
+  "character": {
+    "id": "ben-10000",
+    "name": "Ben 10,000",
+    "name_fa": "بن ده‌هزار",
+    "work": "Ben 10 franchise",
+    "format": "animated television franchise character",
+    "portrayed_by": "Fred Tatasciore / Sean Donnellan / Judd Nelson",
+    "source_page": "https://en.wikipedia.org/wiki/List_of_Ben_10_characters",
+    "source_materials": [
+      {
+        "title": "Ben 10",
+        "type": "television_series",
+        "creator": "Man of Action",
+        "year": 2005,
+        "role": "portrayal"
+      },
+      {
+        "title": "Ben 10: Ultimate Alien",
+        "type": "television_series",
+        "creator": "Man of Action",
+        "year": 2010,
+        "role": "portrayal"
+      },
+      {
+        "title": "Ben 10: Omniverse",
+        "type": "television_series",
+        "creator": "Man of Action",
+        "year": 2012,
+        "role": "portrayal"
+      },
+      {
+        "title": "Ben 10",
+        "type": "television_series",
+        "creator": "Man of Action",
+        "year": 2016,
+        "role": "portrayal"
+      }
+    ],
+    "sim30_profile": {
+      "model_version": 2,
+      "scores": {
+        "Extraversion": {
+          "value": 2
+        },
+        "Assertiveness": {
+          "value": 1
+        },
+        "Leadership": {
+          "value": 1
+        },
+        "Competition": {
+          "value": 4
+        },
+        "Antagonism": {
+          "value": 4
+        },
+        "Bluntness": {
+          "value": 3
+        },
+        "Playfulness": {
+          "value": 4
+        },
+        "Honesty": {
+          "value": 4
+        },
+        "Trust": {
+          "value": 5
+        },
+        "Arrogance": {
+          "value": 2
+        },
+        "Emotion": {
+          "value": 4
+        },
+        "Neuroticism": {
+          "value": 5
+        },
+        "Impulsiveness": {
+          "value": 4
+        },
+        "Adventure": {
+          "value": 1
+        },
+        "Resentment": {
+          "value": 3
+        },
+        "Entitlement": {
+          "value": 4
+        },
+        "Determination": {
+          "value": 1
+        },
+        "Discipline": {
+          "value": 1
+        },
+        "Freedom": {
+          "value": 3
+        },
+        "Self-reliance": {
+          "value": 1
+        },
+        "Self-Efficacy": {
+          "value": 1
+        },
+        "Sensitivity": {
+          "value": 3
+        },
+        "Self-transcendence": {
+          "value": 2
+        },
+        "Optimism": {
+          "value": 3
+        },
+        "Intuition": {
+          "value": 3
+        },
+        "Perceiving": {
+          "value": 5
+        },
+        "Creativity": {
+          "value": 3
+        },
+        "Openness": {
+          "value": 3
+        },
+        "Self-awareness": {
+          "value": 3
+        },
+        "Bias": {
+          "value": 3
+        }
+      }
+    }
+  }
+}

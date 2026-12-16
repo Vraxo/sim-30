@@ -1,0 +1,123 @@
+{
+  "schema_version": 1,
+  "character": {
+    "id": "elena-validus",
+    "name": "Elena Validus",
+    "name_fa": "النا والیدوس",
+    "work": "Ben 10 franchise",
+    "format": "animated television franchise character",
+    "portrayed_by": "Tia Texada",
+    "source_page": "https://en.wikipedia.org/wiki/List_of_Ben_10_characters",
+    "source_materials": [
+      {
+        "title": "Ben 10: Alien Force",
+        "type": "television_series",
+        "creator": "Man of Action",
+        "year": 2008,
+        "role": "portrayal"
+      },
+      {
+        "title": "Ben 10: Ultimate Alien",
+        "type": "television_series",
+        "creator": "Man of Action",
+        "year": 2010,
+        "role": "portrayal"
+      }
+    ],
+    "sim30_profile": {
+      "model_version": 2,
+      "scores": {
+        "Extraversion": {
+          "value": 3
+        },
+        "Assertiveness": {
+          "value": 2
+        },
+        "Leadership": {
+          "value": 2
+        },
+        "Competition": {
+          "value": 2
+        },
+        "Antagonism": {
+          "value": 2
+        },
+        "Bluntness": {
+          "value": 2
+        },
+        "Playfulness": {
+          "value": 3
+        },
+        "Honesty": {
+          "value": 5
+        },
+        "Trust": {
+          "value": 4
+        },
+        "Arrogance": {
+          "value": 2
+        },
+        "Emotion": {
+          "value": 1
+        },
+        "Neuroticism": {
+          "value": 2
+        },
+        "Impulsiveness": {
+          "value": 1
+        },
+        "Adventure": {
+          "value": 2
+        },
+        "Resentment": {
+          "value": 1
+        },
+        "Entitlement": {
+          "value": 1
+        },
+        "Determination": {
+          "value": 1
+        },
+        "Discipline": {
+          "value": 2
+        },
+        "Freedom": {
+          "value": 1
+        },
+        "Self-reliance": {
+          "value": 1
+        },
+        "Self-Efficacy": {
+          "value": 2
+        },
+        "Sensitivity": {
+          "value": 4
+        },
+        "Self-transcendence": {
+          "value": 4
+        },
+        "Optimism": {
+          "value": 4
+        },
+        "Intuition": {
+          "value": 2
+        },
+        "Perceiving": {
+          "value": 2
+        },
+        "Creativity": {
+          "value": 2
+        },
+        "Openness": {
+          "value": 2
+        },
+        "Self-awareness": {
+          "value": 5
+        },
+        "Bias": {
+          "value": 2
+        }
+      }
+    }
+  }
+}

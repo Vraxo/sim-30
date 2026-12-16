@@ -1,0 +1,123 @@
+{
+  "schema_version": 1,
+  "character": {
+    "id": "verdona",
+    "name": "Verdona",
+    "name_fa": "وردونا",
+    "work": "Ben 10 franchise",
+    "format": "animated television franchise character",
+    "portrayed_by": "Barbara Bain",
+    "source_page": "https://en.wikipedia.org/wiki/List_of_Ben_10_characters",
+    "source_materials": [
+      {
+        "title": "Ben 10",
+        "type": "television_series",
+        "creator": "Man of Action",
+        "year": 2005,
+        "role": "portrayal"
+      },
+      {
+        "title": "Ben 10: Alien Force",
+        "type": "television_series",
+        "creator": "Man of Action",
+        "year": 2008,
+        "role": "portrayal"
+      }
+    ],
+    "sim30_profile": {
+      "model_version": 2,
+      "scores": {
+        "Extraversion": {
+          "value": 5
+        },
+        "Assertiveness": {
+          "value": 2
+        },
+        "Leadership": {
+          "value": 2
+        },
+        "Competition": {
+          "value": 1
+        },
+        "Antagonism": {
+          "value": 4
+        },
+        "Bluntness": {
+          "value": 1
+        },
+        "Playfulness": {
+          "value": 4
+        },
+        "Honesty": {
+          "value": 5
+        },
+        "Trust": {
+          "value": 5
+        },
+        "Arrogance": {
+          "value": 3
+        },
+        "Emotion": {
+          "value": 5
+        },
+        "Neuroticism": {
+          "value": 5
+        },
+        "Impulsiveness": {
+          "value": 5
+        },
+        "Adventure": {
+          "value": 2
+        },
+        "Resentment": {
+          "value": 5
+        },
+        "Entitlement": {
+          "value": 4
+        },
+        "Determination": {
+          "value": 2
+        },
+        "Discipline": {
+          "value": 3
+        },
+        "Freedom": {
+          "value": 1
+        },
+        "Self-reliance": {
+          "value": 1
+        },
+        "Self-Efficacy": {
+          "value": 2
+        },
+        "Sensitivity": {
+          "value": 3
+        },
+        "Self-transcendence": {
+          "value": 2
+        },
+        "Optimism": {
+          "value": 2
+        },
+        "Intuition": {
+          "value": 1
+        },
+        "Perceiving": {
+          "value": 5
+        },
+        "Creativity": {
+          "value": 1
+        },
+        "Openness": {
+          "value": 1
+        },
+        "Self-awareness": {
+          "value": 3
+        },
+        "Bias": {
+          "value": 5
+        }
+      }
+    }
+  }
+}
