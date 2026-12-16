@@ -17,13 +17,13 @@
         "role": "origin"
       }
     ],
-    "image": "https://www.looper.com/img/gallery/alan-tudyk-teases-more-reunions-with-the-firefly-cast-exclusive/the-one-firefly-cast-member-we-know-tudyk-wont-reunite-with-1613166120.jpg",
+    "image": "assets/characters/derrial-book.jpg",
     "image_credit": {
       "type": "third-party-web-image",
       "creator": "Looper",
       "source": "https://www.looper.com/333472/alan-tudyk-teases-more-reunions-with-the-firefly-cast-exclusive/",
       "license": "Copyright status and reuse permission not verified; image remains the property of its respective rights holder.",
-      "notes": "Editorial portrait of Ron Glass as Shepherd Book. The project does not claim ownership or a reuse license."
+      "notes": "Editorial portrait of Ron Glass as Shepherd Book. The project does not claim ownership or a reuse license. Downloaded into the repository from the original source URL; local storage does not imply a reuse license."
     }
   }
 }

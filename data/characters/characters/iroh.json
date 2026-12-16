@@ -16,13 +16,13 @@
         "role": "origin"
       }
     ],
-    "image": "https://1.bp.blogspot.com/-rAYtoUOjheY/YJiHcGAsRAI/AAAAAAABgDE/xCBeb8Q8OOw0Jgl7cZF1NzMG73DxmHWHQCNcBGAsYHQ/s1400/uncle-iroh-avatar-the-last-airbender-nick.jpg",
+    "image": "assets/characters/iroh.jpg",
     "image_credit": {
       "type": "third-party-web-image",
       "creator": "NickALive! / Nickelodeon",
       "source": "https://www.nickalive.net/2021/05/tea-break-with-uncle-iroh-avatar-last.html",
       "license": "To be reviewed by the project maintainer.",
-      "notes": "Animated in-character Iroh image accompanying a Nickelodeon-related feature. Externally hosted; the project does not claim ownership or reuse permission."
+      "notes": "Animated in-character Iroh image accompanying a Nickelodeon-related feature. Externally hosted; the project does not claim ownership or reuse permission. Downloaded into the repository from the original source URL; local storage does not imply a reuse license."
     }
   }
 }

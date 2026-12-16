@@ -17,13 +17,13 @@
         "role": "origin"
       }
     ],
-    "image": "https://akns-images.eonline.com/eol_images/Entire_Site/2017418/rs_600x600-170518125909-600.Kenneth-30-Rock.kg.051817.jpg?crop=600%3A600%3Bcenter%2Ctop&fit=around%7C600%3A600&output-quality=90",
+    "image": "assets/characters/kenneth-parcell.jpg",
     "image_credit": {
       "type": "third-party-web-image",
       "creator": "NBC / E! Online",
       "source": "https://www.eonline.com/ca/news/1168901/all-of-30-rocks-best-jokes",
       "license": "To be reviewed by the project maintainer.",
-      "notes": "In-character photograph of Jack McBrayer as Kenneth Parcell in his NBC page uniform. Externally hosted; the project does not claim ownership or reuse permission."
+      "notes": "In-character photograph of Jack McBrayer as Kenneth Parcell in his NBC page uniform. Externally hosted; the project does not claim ownership or reuse permission. Downloaded into the repository from the original source URL; local storage does not imply a reuse license."
     }
   }
 }

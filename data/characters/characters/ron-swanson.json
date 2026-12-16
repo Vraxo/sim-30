@@ -17,13 +17,13 @@
         "role": "origin"
       }
     ],
-    "image": "https://parade.com/.image/w_3840%2Cq_auto%3Agood%2Cc_fill%2Car_4%3A3/MTkwNTc4NDc4NDg3Nzc0MzMz/ron-swanson-from-parks-and-recreation.jpg",
+    "image": "assets/characters/ron-swanson.jpg",
     "image_credit": {
       "type": "third-party-web-image",
       "creator": "Parade",
       "source": "https://parade.com/.image/w_3840%2Cq_auto%3Agood%2Cc_fill%2Car_4%3A3/MTkwNTc4NDc4NDg3Nzc0MzMz/ron-swanson-from-parks-and-recreation.jpg",
       "license": "To be reviewed by the project maintainer.",
-      "notes": "Promotional/editorial portrait of Nick Offerman as Ron Swanson. Externally hosted; the project does not claim ownership or reuse permission."
+      "notes": "Promotional/editorial portrait of Nick Offerman as Ron Swanson. Externally hosted; the project does not claim ownership or reuse permission. Downloaded into the repository from the original source URL; local storage does not imply a reuse license."
     }
   }
 }

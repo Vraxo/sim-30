@@ -24,13 +24,13 @@
         "role": "adaptation"
       }
     ],
-    "image": "https://fwmedia.fandomwire.com/wp-content/uploads/2023/01/21051817/Emma-Watson-c59dff78899047bb839b894665b85a13.jpg",
+    "image": "assets/characters/hermione-granger.jpg",
     "image_credit": {
       "type": "third-party-web-image",
       "creator": "FandomWire",
       "source": "https://fandomwire.com/nothing-will-be-as-hard-as-that-emma-watson-reveals-harry-potter-filming-prepared-her-to-film-noah-after-being-forced-to-work-while-sick/",
       "license": "To be reviewed by the project maintainer.",
-      "notes": "Film still of Emma Watson as Hermione Granger. Externally hosted; the project does not claim ownership or reuse permission."
+      "notes": "Film still of Emma Watson as Hermione Granger. Externally hosted; the project does not claim ownership or reuse permission. Downloaded into the repository from the original source URL; local storage does not imply a reuse license."
     }
   }
 }

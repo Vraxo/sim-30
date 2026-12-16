@@ -17,13 +17,13 @@
         "role": "origin"
       }
     ],
-    "image": "https://images.prismic.io/star-trek-untold/a4e06312-9430-4d39-bfe3-9dfb0091802c_TNG_PICARD1.png?auto=compress%2Cformat&width=1200",
+    "image": "assets/characters/jean-luc-picard.png",
     "image_credit": {
       "type": "third-party-web-image",
       "creator": "StarTrek.com / Paramount",
       "source": "https://www.startrek.com/series/star-trek-the-next-generation",
       "license": "Copyright status not verified; image remains the property of its respective rights holder.",
-      "notes": "Externally hosted character image selected for non-commercial editorial display. The project does not claim ownership or a reuse license. Replace if the host removes the image or permission is required."
+      "notes": "Externally hosted character image selected for non-commercial editorial display. The project does not claim ownership or a reuse license. Replace if the host removes the image or permission is required. Downloaded into the repository from the original source URL; local storage does not imply a reuse license."
     }
   }
 }

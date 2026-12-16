@@ -17,13 +17,13 @@
         "role": "origin"
       }
     ],
-    "image": "https://www.tz.de/assets/images/27/774/27774711-andy-samberg-mimt-einen-der-hauptdarsteller-in-der-us-sitcom-brooklyn-nine-nine-detective-jake-peralta-26ec.jpg",
+    "image": "assets/characters/jake-peralta.jpg",
     "image_credit": {
       "type": "third-party-web-image",
       "creator": "TZ",
       "source": "https://www.tz.de/leben/serien/achte-staffel-brooklyn-nine-nine-streamen-vpn-netflix-ausstrahlung-deutschland-zr-91203279.html",
       "license": "To be reviewed by the project maintainer.",
-      "notes": "Promotional still of Andy Samberg as Detective Jake Peralta. Externally hosted; the project does not claim ownership or reuse permission."
+      "notes": "Promotional still of Andy Samberg as Detective Jake Peralta. Externally hosted; the project does not claim ownership or reuse permission. Downloaded into the repository from the original source URL; local storage does not imply a reuse license."
     }
   }
 }

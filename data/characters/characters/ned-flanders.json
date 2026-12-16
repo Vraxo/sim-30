@@ -17,13 +17,13 @@
         "role": "origin"
       }
     ],
-    "image": "https://beardstyle.net/wp-content/uploads/2018/03/Cartoon-Character-Ned-Flanders-with-Thick-Chevron-Mustache.jpg",
+    "image": "assets/characters/ned-flanders.jpg",
     "image_credit": {
       "type": "third-party-web-image",
       "creator": "BeardStyle",
       "source": "https://beardstyle.net/cartoon-characters-mustaches/",
       "license": "To be reviewed by the project maintainer.",
-      "notes": "Illustration of Ned Flanders from The Simpsons. Externally hosted; the project does not claim ownership or reuse permission."
+      "notes": "Illustration of Ned Flanders from The Simpsons. Externally hosted; the project does not claim ownership or reuse permission. Downloaded into the repository from the original source URL; local storage does not imply a reuse license."
     }
   }
 }

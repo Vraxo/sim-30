@@ -17,13 +17,13 @@
         "role": "origin"
       }
     ],
-    "image": "https://assets.shortpedia.com/uploads/2021/04/12/1618231367.webp",
+    "image": "assets/characters/joey-tribbiani.jpg",
     "image_credit": {
       "type": "third-party-web-image",
       "creator": "Shortpedia",
       "source": "https://www.shortpedia.com/en-in/article/matt-le-blanc-popularly-known-as-joey-tribbiani-1618231489",
       "license": "Copyright status not verified; image remains the property of its respective rights holder.",
-      "notes": "Externally hosted character image selected for non-commercial editorial display. The project does not claim ownership or a reuse license. Replace if the host removes the image or permission is required."
+      "notes": "Externally hosted character image selected for non-commercial editorial display. The project does not claim ownership or a reuse license. Replace if the host removes the image or permission is required. Downloaded into the repository from the original source URL; local storage does not imply a reuse license."
     }
   }
 }
