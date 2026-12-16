@@ -36,11 +36,11 @@ The initial Extraversion set spans five separate works: `Friends`, `The Office` 
 
 ## Data layout
 
-- `characters.json` stores character identity only: stable ID, original name, optional Persian name (`name_fa`), optional local portrait path (`image`), work, portrayal, and source-material metadata.
+- `index.json` is a lightweight manifest. Each entry points to one file under `characters/`, with exactly one character identity record per JSON file. The browser loads these records concurrently and joins assignments by stable character ID.
 - `sources.json` stores shared evidence-source metadata once.
 - `assignments/social.json`, `assignments/internal.json`, and `assignments/mind.json` store spectrum assignments, rationales, confidence, and descriptor-level evidence, linked to characters by `character_id`. Each assignment belongs to the category containing its spectrum.
 - `source_materials` records the work a character originates from and any directly relevant adaptation, with type, creator, year, and an optional URL. Use `appearances` for additional adaptations or appearances that are not the character's origin.
-- Images belong under `assets/images/characters/`; keep image files out of the JSON. Add attribution and license metadata before committing third-party artwork. Missing or unavailable images fall back to initials.
+- Each character has an optional `image` path in their own JSON record. Portraits live under `assets/images/characters/` as individual SVG files. SVG keeps portraits crisp at any size. The `image_credit` object records creator and license; original project artwork is marked CC0-1.0. Third-party images must include verified attribution and license metadata. Missing or unavailable images fall back to initials.
 - Each character's `source_page` points to their individual external statistics page. Shared dataset and methodology metadata lives in `sources.json`.
 - `coverage.md` is the human-readable 30 × 5 coverage ledger. Update it whenever character identities or assignment files change.
 - The existing `docs/profiles/*.txt` files are chart-generator examples. They are not counted as curated database entries until their individual ratings have been reviewed and sourced.
@@ -64,3 +64,7 @@ All five Assertiveness levels now also have an initial representative:
 5. Level 5 — Milhouse Van Houten: Yielding
 
 The remaining 28 spectrums are unassessed. These are initial evidence-backed selections, not a complete character catalogue.
+
+## Character records and portraits
+
+Every character has an independent JSON file under `characters/` and a matching portrait asset under `assets/images/characters/`. `index.json` is the lightweight manifest the browser uses to discover records. Additions are incremental: add one record, one manifest entry, and (optionally) one portrait. Portraits are original stylized vector illustrations created for this project, not screenshots, official artwork, or actor photographs.
