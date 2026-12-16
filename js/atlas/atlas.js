@@ -415,7 +415,7 @@ import { CATEGORY_ORDER } from "../assessment/copy.js";
       <div class="atlas-character-meta"><span>${escapeHtml(t("work"))}: ${escapeHtml(character.work)}</span><span>${escapeHtml(t("medium"))}: ${escapeHtml(media)}</span>${character.portrayed_by ? `<span>Portrayed by: ${escapeHtml(character.portrayed_by)}</span>` : ""}</div>
       <section class="atlas-character-chart atlas-character-chart-flat" aria-label="${escapeHtml(t("chartLabel"))}">
         <div class="atlas-character-chart-heading"><h4>${escapeHtml(t("chartLabel"))}</h4><span>${escapeHtml(signature.split("").join("—"))}</span></div>
-        <div class="atlas-profile-chart">${profileChartMarkup}</div>
+        <div class="atlas-profile-chart"><div class="atlas-profile-chart-grid">${profileChartMarkup}</div></div>
       </section>
       ${sourceMaterialsMarkup ? `<section class="atlas-source-materials"><h4>${escapeHtml(t("sourceMaterials"))}</h4><ul>${sourceMaterialsMarkup}</ul></section>` : ""}
       ${appearances.length ? `<section class="atlas-source-materials"><h4>${escapeHtml(t("appearances"))}</h4><ul>${appearances.map((item) => `<li><strong>${escapeHtml(item.title || "")}</strong><span>${escapeHtml(item.type || "")}</span>${item.year ? `<span>${escapeHtml(t("year"))}: ${escapeHtml(item.year)}</span>` : ""}</li>`).join("")}</ul></section>` : ""}
