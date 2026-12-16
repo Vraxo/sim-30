@@ -17,7 +17,7 @@
         "role": "origin"
       }
     ],
-    "image": "https://static.wikia.nocookie.net/southparkla/images/8/8a/Butters.png/revision/latest?cb=20170911043456&path-prefix=es",
+    "image": "assets/characters/south-park/butters-stotch.webp",
     "sim30_profile": {
       "model_version": 2,
       "scores": {
