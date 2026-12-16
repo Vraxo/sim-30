@@ -2,8 +2,9 @@ import { readdir, readFile, writeFile, mkdir } from "node:fs/promises";
 import path from "node:path";
 
 const root = process.cwd();
-const characterDirectory = path.join(root, "data", "characters", "characters");
+const characterDirectory = path.join(root, "data", "characters", "characters", "ben-10");
 const assetDirectory = path.join(root, "assets", "characters");
+
 async function listCharacterFiles(directory) {
   const entries = await readdir(directory, { withFileTypes: true });
   const files = [];
@@ -33,7 +34,7 @@ await mkdir(assetDirectory, { recursive: true });
 for (const filePath of files) {
   const record = JSON.parse(await readFile(filePath, "utf8"));
   const character = record.character;
-  if (!character?.image || !/^https?:\/\//i.test(character.image)) continue;
+  if (!character?.image || !/^https?:\\/\\//i.test(character.image)) continue;
 
   const sourceUrl = character.image;
   try {
@@ -62,10 +63,7 @@ for (const filePath of files) {
     const relativePath = `assets/characters/${assetName}`;
     await writeFile(path.join(assetDirectory, assetName), bytes);
     character.image = relativePath;
-    if (character.image_credit) {
-      character.image_credit.notes = `${character.image_credit.notes || ""} Downloaded into the repository from the original source URL; local storage does not imply a reuse license.`.trim();
-    }
-    await writeFile(filePath, `${JSON.stringify(record, null, 2)}\n`);
+    await writeFile(filePath, `${JSON.stringify(record, null, 2)}\\n`);
     downloaded += 1;
     console.log(`Downloaded ${character.id}: ${relativePath} (${bytes.length} bytes)`);
   } catch (error) {
