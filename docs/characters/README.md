@@ -36,10 +36,12 @@ The initial Extraversion set spans five separate works: `Friends`, `The Office` 
 
 ## Data layout
 
-- `characters.json` is the source of truth. It stores character identity, optional Persian names (`name_fa`), optional local portrait paths (`image`), level assignments, evidence, and source references.
+- `characters.json` stores character identity only: stable ID, original name, optional Persian name (`name_fa`), optional local portrait path (`image`), work, portrayal, and source-material metadata.
+- `sources.json` stores shared evidence-source metadata once.
+- `assignments/social.json`, `assignments/internal.json`, and `assignments/mind.json` store spectrum assignments, rationales, confidence, and descriptor-level evidence, linked to characters by `character_id`. Each assignment belongs to the category containing its spectrum.
 - `source_materials` records the work a character originates from and any directly relevant adaptation, with type, creator, year, and an optional URL. Use `appearances` for additional adaptations or appearances that are not the character's origin.
 - Images belong under `assets/images/characters/`; keep image files out of the JSON. Add attribution and license metadata before committing third-party artwork. Missing or unavailable images fall back to initials.
-- Each character's `source_page` points to their individual external statistics page. The shared source entry documents the dataset and methodology.
+- Each character's `source_page` points to their individual external statistics page. Shared dataset and methodology metadata lives in `sources.json`.
 - `coverage.md` is the human-readable 30 × 5 coverage ledger. Update it whenever `characters.json` changes.
 - The existing `docs/profiles/*.txt` files are chart-generator examples. They are not counted as curated database entries until their individual ratings have been reviewed and sourced.
 
