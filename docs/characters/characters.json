@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "sources": [
+    {
+      "id": "openpsychometrics-swcpq",
+      "title": "Joey Tribbiani — Descriptive Personality Statistics",
+      "url": "https://www.openpsychometrics.org/tests/characters/stats/F/4/",
+      "dataset_url": "https://openpsychometrics.org/tests/characters/data/",
+      "methodology_url": "https://openpsychometrics.org/tests/characters/documentation/",
+      "license": "CC BY-NC-SA 4.0",
+      "limitations": "Crowd-sourced descriptive ratings, not a canonical or clinical assessment. Each descriptor has its own respondent count."
+    }
+  ],
+  "characters": [
+    {
+      "id": "joey-tribbiani",
+      "name": "Joey Tribbiani",
+      "work": "Friends",
+      "format": "television sitcom",
+      "portrayed_by": "Matt LeBlanc",
+      "assignments": [
+        {
+          "spectrum": "Extraversion",
+          "level": 1,
+          "label": "Gregarious",
+          "confidence": "high",
+          "rationale": "The dataset rates Joey highly on the exact descriptor used by SIM-30 for Level 1, with converging ratings for extroversion and sociability. This is a curator mapping from external descriptive ratings, not an official SIM-30 score.",
+          "evidence": [
+            {
+              "source_id": "openpsychometrics-swcpq",
+              "descriptor": "gregarious (not private)",
+              "mean": 87.3,
+              "scale": "1–100",
+              "rank": 28,
+              "ranked_characters": 2125,
+              "standard_deviation": 12.7,
+              "respondents": 1108
+            },
+            {
+              "source_id": "openpsychometrics-swcpq",
+              "descriptor": "extrovert (not introvert)",
+              "mean": 92.9,
+              "scale": "1–100",
+              "rank": 35,
+              "ranked_characters": 2125,
+              "standard_deviation": 10.4,
+              "respondents": 1210
+            },
+            {
+              "source_id": "openpsychometrics-swcpq",
+              "descriptor": "social (not reclusive)",
+              "mean": 92.8,
+              "scale": "1–100",
+              "rank": 22,
+              "ranked_characters": 2125,
+              "standard_deviation": 10.0,
+              "respondents": 912
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
