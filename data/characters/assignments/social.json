@@ -2491,6 +2491,246 @@
           }
         ]
       }
+    },
+    {
+      "character_id": "joffrey-baratheon",
+      "assignment": {
+        "spectrum": "Arrogance",
+        "level": 1,
+        "label": "Ego",
+        "confidence": "high",
+        "rationale": "Joffrey is an unambiguous Level 1 Ego representative: arrogant is rated 99.5 (282 respondents; rank 1 of 2,125), selfish 98.7 (299), and entitled 98.5 (31). The convergence points to grandiose self-importance expressed through entitlement and contempt for others, not ordinary confidence. These crowd-sourced descriptors support a curator interpretation, not an official SIM-30 score.",
+        "evidence": [
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "arrogant (not humble)",
+            "mean": 99.5,
+            "scale": "1–100",
+            "rank": 1,
+            "ranked_characters": 2125,
+            "standard_deviation": 2.3,
+            "respondents": 282
+          },
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "selfish (not altruistic)",
+            "mean": 98.7,
+            "scale": "1–100",
+            "rank": 1,
+            "ranked_characters": 2125,
+            "standard_deviation": 4.1,
+            "respondents": 299
+          },
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "entitled (not grateful)",
+            "mean": 98.5,
+            "scale": "1–100",
+            "rank": 1,
+            "ranked_characters": 2125,
+            "standard_deviation": 4.7,
+            "respondents": 31
+          }
+        ]
+      }
+    },
+    {
+      "character_id": "gaston",
+      "assignment": {
+        "spectrum": "Arrogance",
+        "level": 2,
+        "label": "Pride",
+        "confidence": "high",
+        "rationale": "Gaston is defined by boastful pride and vanity. The dataset rates him highly for arrogant (96.7; 77 respondents), cocky (96.4; 118), and narcissistic (95.3; 103), while self-assured is also elevated (80.5; 63). His prideful rating is more moderate at 68.6 (293), helping distinguish self-admiring bravado from the more extreme, entitlement-driven ego at Level 1. This is a curator mapping, not an official SIM-30 score.",
+        "evidence": [
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "arrogant (not humble)",
+            "mean": 96.7,
+            "scale": "1–100",
+            "rank": 10,
+            "ranked_characters": 2125,
+            "standard_deviation": 14.2,
+            "respondents": 77
+          },
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "cocky (not timid)",
+            "mean": 96.4,
+            "scale": "1–100",
+            "rank": 3,
+            "ranked_characters": 2125,
+            "standard_deviation": 9.8,
+            "respondents": 118
+          },
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "narcissistic (not low self esteem)",
+            "mean": 95.3,
+            "scale": "1–100",
+            "rank": 13,
+            "ranked_characters": 2125,
+            "standard_deviation": 12.4,
+            "respondents": 103
+          },
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "self-assured (not self-conscious)",
+            "mean": 80.5,
+            "scale": "1–100",
+            "rank": 220,
+            "ranked_characters": 2125,
+            "standard_deviation": 30.4,
+            "respondents": 63
+          },
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "prideful (not envious)",
+            "mean": 68.6,
+            "scale": "1–100",
+            "rank": 835,
+            "ranked_characters": 2125,
+            "standard_deviation": 39.2,
+            "respondents": 293
+          }
+        ]
+      }
+    },
+    {
+      "character_id": "jean-luc-picard",
+      "assignment": {
+        "spectrum": "Arrogance",
+        "level": 3,
+        "label": "Confident",
+        "confidence": "medium",
+        "rationale": "Picard represents confidence without the self-aggrandizement of the ego and pride poles. Confident is rated 88.6 (31 respondents) and self-assured 86.9 (27), while humble is 65.8 (24) and narcissistic 65.1 (107), closer to the middle. His measured command, willingness to reconsider, and lack of self-display make this grounded confidence rather than vanity. The direct confidence samples are small, so this remains a medium-confidence curator interpretation.",
+        "evidence": [
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "confident (not insecure)",
+            "mean": 88.6,
+            "scale": "1–100",
+            "rank": 103,
+            "ranked_characters": 2125,
+            "standard_deviation": 18.3,
+            "respondents": 31
+          },
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "self-assured (not self-conscious)",
+            "mean": 86.9,
+            "scale": "1–100",
+            "rank": 48,
+            "ranked_characters": 2125,
+            "standard_deviation": 19,
+            "respondents": 27
+          },
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "humble (not arrogant)",
+            "mean": 65.8,
+            "scale": "1–100",
+            "rank": 503,
+            "ranked_characters": 2125,
+            "standard_deviation": 24.3,
+            "respondents": 24
+          },
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "narcissistic (not low self esteem)",
+            "mean": 65.1,
+            "scale": "1–100",
+            "rank": 706,
+            "ranked_characters": 2125,
+            "standard_deviation": 18.4,
+            "respondents": 107
+          }
+        ]
+      }
+    },
+    {
+      "character_id": "iroh",
+      "assignment": {
+        "spectrum": "Arrogance",
+        "level": 4,
+        "label": "Modesty",
+        "confidence": "high",
+        "rationale": "Iroh is deeply humble without being insecure. Humble is rated 91.8 (529 respondents), while confident is 91.1 (542) and self-assured 82.3 (512). His modesty comes from security, perspective, and an absence of vanity rather than self-doubt. The agreement across large samples supports a high-confidence placement.",
+        "evidence": [
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "humble (not arrogant)",
+            "mean": 91.8,
+            "scale": "1–100",
+            "rank": 11,
+            "ranked_characters": 2125,
+            "standard_deviation": 12.8,
+            "respondents": 529
+          },
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "confident (not insecure)",
+            "mean": 91.1,
+            "scale": "1–100",
+            "rank": 51,
+            "ranked_characters": 2125,
+            "standard_deviation": 13,
+            "respondents": 542
+          },
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "self-assured (not self-conscious)",
+            "mean": 82.3,
+            "scale": "1–100",
+            "rank": 158,
+            "ranked_characters": 2125,
+            "standard_deviation": 27.1,
+            "respondents": 512
+          }
+        ]
+      }
+    },
+    {
+      "character_id": "milhouse-van-houten",
+      "assignment": {
+        "spectrum": "Arrogance",
+        "level": 5,
+        "label": "Self-Doubt",
+        "confidence": "high",
+        "rationale": "Milhouse is a clear self-doubt extreme: insecure is rated 90.8 (430 respondents), self-conscious 87.4 (371), and low self-esteem 90.0 (61). The two larger samples independently support the direct insecurity reading, consistent with his self-deprecating, approval-seeking characterization. The assignment is a curator interpretation of crowd-sourced descriptors, not an official SIM-30 score.",
+        "evidence": [
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "insecure (not confident)",
+            "mean": 90.8,
+            "scale": "1–100",
+            "rank": 8,
+            "ranked_characters": 2125,
+            "standard_deviation": 14.1,
+            "respondents": 430
+          },
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "self-conscious (not self-assured)",
+            "mean": 87.4,
+            "scale": "1–100",
+            "rank": 8,
+            "ranked_characters": 2125,
+            "standard_deviation": 20.2,
+            "respondents": 371
+          },
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "low self esteem (not narcissistic)",
+            "mean": 90,
+            "scale": "1–100",
+            "rank": 8,
+            "ranked_characters": 2125,
+            "standard_deviation": 15.3,
+            "respondents": 61
+          }
+        ]
+      }
     }
   ]
 }

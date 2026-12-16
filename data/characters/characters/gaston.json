@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "character": {
+    "id": "gaston",
+    "name": "Gaston",
+    "name_fa": "گاستون",
+    "work": "Beauty and the Beast",
+    "format": "animated feature film character",
+    "portrayed_by": "Richard White (voice)",
+    "source_page": "https://openpsychometrics.org/tests/characters/stats/BATB/2/",
+    "source_materials": [
+      {
+        "title": "Beauty and the Beast",
+        "type": "animated_feature_film",
+        "creator": "Walt Disney Animation Studios",
+        "year": 1991,
+        "role": "origin"
+      }
+    ],
+    "image": "https://lumiere-a.akamaihd.net/v1/images/open-uri20150422-20810-avlsbv_8aa689ec.jpeg",
+    "image_credit": {
+      "type": "third-party-web-image",
+      "creator": "Disney / Walt Disney Animation Studios",
+      "source": "https://movies.disney.com/beauty-and-the-beast",
+      "license": "To be reviewed by the project maintainer.",
+      "notes": "Character image surfaced on the official Disney Movies page for Beauty and the Beast. Externally hosted; the project does not claim ownership or reuse permission."
+    }
+  }
+}
