@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "character": {
+    "id": "jean-luc-picard",
+    "name": "Jean-Luc Picard",
+    "name_fa": "ژان-لوک پیکارد",
+    "work": "Star Trek: The Next Generation",
+    "format": "science-fiction television series character",
+    "portrayed_by": "Patrick Stewart",
+    "source_page": "https://openpsychometrics.org/tests/characters/stats/TNG/1/",
+    "source_materials": [
+      {
+        "title": "Star Trek: The Next Generation",
+        "type": "television_series",
+        "creator": "Gene Roddenberry",
+        "year": 1987,
+        "role": "origin"
+      }
+    ],
+    "image": "https://images.prismic.io/star-trek-untold/a4e06312-9430-4d39-bfe3-9dfb0091802c_TNG_PICARD1.png?auto=compress%2Cformat&width=1200",
+    "image_credit": {
+      "type": "third-party-web-image",
+      "creator": "StarTrek.com / Paramount",
+      "source": "https://www.startrek.com/series/star-trek-the-next-generation",
+      "license": "Copyright status not verified; image remains the property of its respective rights holder.",
+      "notes": "Externally hosted character image selected for non-commercial editorial display. The project does not claim ownership or a reuse license. Replace if the host removes the image or permission is required."
+    }
+  }
+}

@@ -40,7 +40,7 @@ The initial Extraversion set spans five separate works: `Friends`, `The Office` 
 - `sources.json` stores shared evidence-source metadata once.
 - `assignments/social.json`, `assignments/internal.json`, and `assignments/mind.json` store spectrum assignments, rationales, confidence, and descriptor-level evidence, linked to characters by `character_id`. Each assignment belongs to the category containing its spectrum.
 - `source_materials` records the work a character originates from and any directly relevant adaptation, with type, creator, year, and an optional URL. Use `appearances` for additional adaptations or appearances that are not the character's origin.
-- Each character has an optional `image` path in their own JSON record. Portraits live under `assets/images/characters/` as individual SVG files. SVG keeps portraits crisp at any size. The `image_credit` object records creator and license; original project artwork is marked CC0-1.0. Third-party images must include verified attribution and license metadata. Missing or unavailable images fall back to initials.
+- Each character has an optional `image` URL in their own JSON record. Images may be externally hosted third-party portraits or project-owned artwork under `assets/images/characters/`. The `image_credit` object records the provider and source. Do not imply ownership or a reuse license when copyright status has not been verified; replace an image if permission is required or its host removes it. Missing or unavailable images fall back to initials.
 - Each character's `source_page` points to their individual external statistics page. Shared dataset and methodology metadata lives in `sources.json`.
 - `coverage.md` is the human-readable 30 × 5 coverage ledger. Update it whenever character identities or assignment files change.
 - The existing `docs/profiles/*.txt` files are chart-generator examples. They are not counted as curated database entries until their individual ratings have been reviewed and sourced.
@@ -63,7 +63,15 @@ All five Assertiveness levels now also have an initial representative:
 4. Level 4 — Waymond Wang: Accommodating (medium confidence)
 5. Level 5 — Milhouse Van Houten: Yielding
 
-The remaining 28 spectrums are unassessed. These are initial evidence-backed selections, not a complete character catalogue.
+All five Leadership levels now also have an initial representative:
+
+1. Level 1 — Logan Roy: Commanding (medium confidence)
+2. Level 2 — Professor X: Guiding (medium confidence)
+3. Level 3 — Jean-Luc Picard: Collaborative (medium confidence)
+4. Level 4 — Ted Lasso: Supportive (high confidence)
+5. Level 5 — Butters Stotch: Submissive (high confidence)
+
+The remaining 27 spectrums are unassessed. The database currently covers 15 / 150 level cells. These are initial evidence-backed selections, not a complete character catalogue.
 
 ## Character records and portraits
 

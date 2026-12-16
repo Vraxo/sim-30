@@ -2,7 +2,7 @@
 
 This ledger tracks whether the character database contains an evidence-backed representative for each of the **150 SIM-30 level cells**.
 
-**Current coverage: 10 / 150 cells.**
+**Current coverage: 15 / 150 cells.**
 
 A dash means uncovered. An omitted assignment is not a midpoint or an assumed score. The source of truth is the combined character identity, shared source, and category assignment files in this directory. Only assignments with at least medium confidence count toward coverage.
 
@@ -12,7 +12,7 @@ A dash means uncovered. An omitted assignment is not a midpoint or an assumed sc
 |---|---|---|---|---|---|
 | Extraversion | **Joey Tribbiani** — Gregarious | **Jim Halpert** — Sociable | **Samwise Gamgee** — Amiable *(medium confidence)* | **Neo** — Reserved | **Elliot Alderson** — Reclusive |
 | Assertiveness | **Miranda Priestly** — Forceful | **Steve Rogers** — Confident | **Data** — Poised *(medium confidence)* | **Waymond Wang** — Accommodating *(medium confidence)* | **Milhouse Van Houten** — Yielding |
-| Leadership | — Commanding | — Guiding | — Collaborative | — Supportive | — Submissive |
+| Leadership | **Logan Roy** — Commanding *(medium confidence)* | **Professor X** — Guiding *(medium confidence)* | **Jean-Luc Picard** — Collaborative *(medium confidence)* | **Ted Lasso** — Supportive *(high confidence)* | **Butters Stotch** — Submissive *(high confidence)* |
 | Competition | — Cutthroat | — Ambitious | — Cooperative | — Supportive | — Altruistic |
 | Antagonism | — Combative | — Antagonistic | — Diplomatic | — Compassion | — Cooperation |
 | Bluntness | — Brutal | — Direct | — Honest | — Considerate | — Polite |

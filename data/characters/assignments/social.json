@@ -551,6 +551,316 @@
           }
         ]
       }
+    },
+    {
+      "character_id": "logan-roy",
+      "assignment": {
+        "spectrum": "Leadership",
+        "level": 1,
+        "label": "Commanding",
+        "confidence": "medium",
+        "rationale": "Logan's profile combines a very high leader rating with exceptionally strong bossy, dominant, and authoritarian ratings. As the controlling head of Waystar RoyCo, he exemplifies leadership through unilateral direction, pressure, and command. Some direct descriptor samples are modest in size, so this is a medium-confidence curator mapping rather than an official SIM-30 score.",
+        "evidence": [
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "leader (not follower)",
+            "mean": 96.7,
+            "scale": "1–100",
+            "rank": 25,
+            "ranked_characters": 2125,
+            "standard_deviation": 11.5,
+            "respondents": 36
+          },
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "bossy (not meek)",
+            "mean": 99.3,
+            "scale": "1–100",
+            "rank": 1,
+            "ranked_characters": 2125,
+            "standard_deviation": 1.6,
+            "respondents": 21
+          },
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "dominant (not submissive)",
+            "mean": 97.3,
+            "scale": "1–100",
+            "rank": 4,
+            "ranked_characters": 2125,
+            "standard_deviation": 6.6,
+            "respondents": 13
+          },
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "authoritarian (not democratic)",
+            "mean": 95.8,
+            "scale": "1–100",
+            "rank": 5,
+            "ranked_characters": 2125,
+            "standard_deviation": 10.9,
+            "respondents": 13
+          },
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "captain (not first-mate)",
+            "mean": 94.1,
+            "scale": "1–100",
+            "rank": 23,
+            "ranked_characters": 2125,
+            "standard_deviation": 19.4,
+            "respondents": 23
+          }
+        ]
+      }
+    },
+    {
+      "character_id": "professor-x",
+      "assignment": {
+        "spectrum": "Leadership",
+        "level": 2,
+        "label": "Guiding",
+        "confidence": "medium",
+        "rationale": "Professor X is fundamentally portrayed as a teacher and mentor who develops the abilities and judgment of others. His very strong leader rating is supported by high ratings for wisdom and parental qualities, along with empathy and nurturing. These traits fit guidance through counsel and development more closely than command. The source does not measure 'guiding' directly, so this is a medium-confidence curator interpretation rather than an official SIM-30 score.",
+        "evidence": [
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "leader (not follower)",
+            "mean": 99.5,
+            "scale": "1–100",
+            "rank": 2,
+            "ranked_characters": 2125,
+            "standard_deviation": 1.5,
+            "respondents": 15
+          },
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "wise (not foolish)",
+            "mean": 92.2,
+            "scale": "1–100",
+            "rank": 13,
+            "ranked_characters": 2125,
+            "standard_deviation": 12.8,
+            "respondents": 52
+          },
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "parental (not childlike)",
+            "mean": 90.2,
+            "scale": "1–100",
+            "rank": 108,
+            "ranked_characters": 2125,
+            "standard_deviation": 13.4,
+            "respondents": 18
+          },
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "empath (not psychopath)",
+            "mean": 76,
+            "scale": "1–100",
+            "rank": 500,
+            "ranked_characters": 2125,
+            "standard_deviation": 24.2,
+            "respondents": 51
+          },
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "nurturing (not poisonous)",
+            "mean": 74.7,
+            "scale": "1–100",
+            "rank": 532,
+            "ranked_characters": 2125,
+            "standard_deviation": 27.1,
+            "respondents": 40
+          }
+        ]
+      }
+    },
+    {
+      "character_id": "jean-luc-picard",
+      "assignment": {
+        "spectrum": "Leadership",
+        "level": 3,
+        "label": "Collaborative",
+        "confidence": "medium",
+        "rationale": "Picard is an accomplished captain whose leadership is notably consultative: he regularly draws on the expertise of his senior staff while retaining responsibility for the final decision. His high leader and captain ratings are accompanied by a cooperative and democratic lean. The dataset does not measure collaboration directly, so this is a medium-confidence curator interpretation rather than an official SIM-30 score.",
+        "evidence": [
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "leader (not follower)",
+            "mean": 99.2,
+            "scale": "1–100",
+            "rank": 3,
+            "ranked_characters": 2125,
+            "standard_deviation": 2.7,
+            "respondents": 31
+          },
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "captain (not first-mate)",
+            "mean": 97.1,
+            "scale": "1–100",
+            "rank": 4,
+            "ranked_characters": 2125,
+            "standard_deviation": 8.7,
+            "respondents": 22
+          },
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "cooperative (not competitive)",
+            "mean": 76.8,
+            "scale": "1–100",
+            "rank": 156,
+            "ranked_characters": 2125,
+            "standard_deviation": 19.5,
+            "respondents": 23
+          },
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "democratic (not authoritarian)",
+            "mean": 67.6,
+            "scale": "1–100",
+            "rank": 505,
+            "ranked_characters": 2125,
+            "standard_deviation": 29.5,
+            "respondents": 35
+          },
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "supportive (not catty)",
+            "mean": 77.6,
+            "scale": "1–100",
+            "rank": 392,
+            "ranked_characters": 2125,
+            "standard_deviation": 22.8,
+            "respondents": 18
+          }
+        ]
+      }
+    },
+    {
+      "character_id": "ted-lasso",
+      "assignment": {
+        "spectrum": "Leadership",
+        "level": 4,
+        "label": "Supportive",
+        "confidence": "high",
+        "rationale": "Ted leads primarily by encouraging, understanding, and developing the people around him rather than relying on authority. He is rated exceptionally supportive and nurturing, with strong cooperative and warm ratings as corroboration. The exact supportive descriptor and converging indicators make this a high-confidence curator mapping, not an official SIM-30 score.",
+        "evidence": [
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "supportive (not catty)",
+            "mean": 98.1,
+            "scale": "1–100",
+            "rank": 1,
+            "ranked_characters": 2125,
+            "standard_deviation": 4.5,
+            "respondents": 14
+          },
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "nurturing (not poisonous)",
+            "mean": 96.2,
+            "scale": "1–100",
+            "rank": 1,
+            "ranked_characters": 2125,
+            "standard_deviation": 6.9,
+            "respondents": 17
+          },
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "cooperative (not competitive)",
+            "mean": 90.5,
+            "scale": "1–100",
+            "rank": 7,
+            "ranked_characters": 2125,
+            "standard_deviation": 8.7,
+            "respondents": 14
+          },
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "leader (not follower)",
+            "mean": 80.9,
+            "scale": "1–100",
+            "rank": 525,
+            "ranked_characters": 2125,
+            "standard_deviation": 23.7,
+            "respondents": 10
+          },
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "warm (not cold)",
+            "mean": 98,
+            "scale": "1–100",
+            "rank": 2,
+            "ranked_characters": 2125,
+            "standard_deviation": 3.9,
+            "respondents": 13
+          }
+        ]
+      }
+    },
+    {
+      "character_id": "butters-stotch",
+      "assignment": {
+        "spectrum": "Leadership",
+        "level": 5,
+        "label": "Submissive",
+        "confidence": "high",
+        "rationale": "Butters is a consistent follower rather than an independent authority figure. The dataset gives him very high ratings for follower, submissive, and meek, supported by kindness and softness. The direct follower and submissive measures converge strongly, making this a high-confidence curator mapping rather than an official SIM-30 score.",
+        "evidence": [
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "follower (not leader)",
+            "mean": 95.2,
+            "scale": "1–100",
+            "rank": 3,
+            "ranked_characters": 2125,
+            "standard_deviation": 7.9,
+            "respondents": 38
+          },
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "submissive (not dominant)",
+            "mean": 94.6,
+            "scale": "1–100",
+            "rank": 5,
+            "ranked_characters": 2125,
+            "standard_deviation": 11.9,
+            "respondents": 46
+          },
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "meek (not bossy)",
+            "mean": 92.2,
+            "scale": "1–100",
+            "rank": 4,
+            "ranked_characters": 2125,
+            "standard_deviation": 13.3,
+            "respondents": 46
+          },
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "kind (not cruel)",
+            "mean": 94.1,
+            "scale": "1–100",
+            "rank": 37,
+            "ranked_characters": 2125,
+            "standard_deviation": 7.7,
+            "respondents": 49
+          },
+          {
+            "source_id": "openpsychometrics-swcpq",
+            "descriptor": "soft (not hard)",
+            "mean": 92.5,
+            "scale": "1–100",
+            "rank": 8,
+            "ranked_characters": 2125,
+            "standard_deviation": 10,
+            "respondents": 61
+          }
+        ]
+      }
     }
   ]
 }
