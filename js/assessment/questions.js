@@ -1,5 +1,5 @@
 /* Bilingual SIM-30 assessment content. Stable English IDs keep scores language-independent. */
-const QUESTIONS = [
+export const QUESTIONS = [
   {
     "id": "Extraversion",
     "category": "Social",
