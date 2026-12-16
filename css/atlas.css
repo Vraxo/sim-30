@@ -699,3 +699,71 @@
 .atlas-profile-bar-label { width: 100%; min-height: 25px; overflow-wrap: anywhere; color: var(--muted); font-size: 8px; line-height: 1.25; text-align: center; }
 .atlas-profile-bar-label.is-persian { direction: rtl; font-size: 9px; }
 @media (max-width: 560px) { .atlas-profile-chart-grid { grid-template-columns: repeat(auto-fit, minmax(34px, 1fr)); gap: 2px; } .atlas-profile-bar-item { grid-template-rows: 12px 48px auto; } .atlas-profile-bar-track { height: 48px; } .atlas-profile-bar-label { font-size: 7px; } }
+
+
+/* Dense, side-by-side profile bars with a themed in-page rationale tooltip. */
+.atlas-profile-chart { gap: 9px; }
+.atlas-profile-chart-category > h4 { margin-bottom: 4px; }
+.atlas-profile-chart-grid {
+  grid-template-columns: repeat(10, minmax(0, 1fr));
+  gap: 0;
+}
+.atlas-profile-bar-item {
+  position: relative;
+  grid-template-rows: 11px 52px auto;
+  gap: 3px;
+  padding: 1px 0 2px;
+  border-radius: 2px;
+}
+.atlas-profile-bar-track { width: 7px; height: 52px; }
+.atlas-profile-bar-label {
+  min-height: 20px;
+  padding-inline: 1px;
+  font-size: 7px;
+  line-height: 1.15;
+  overflow-wrap: anywhere;
+}
+.atlas-profile-bar-item::after {
+  position: absolute;
+  z-index: 20;
+  bottom: calc(100% + 7px);
+  left: 50%;
+  width: max-content;
+  max-width: min(260px, 70vw);
+  padding: 8px 10px;
+  border: 1px solid rgba(171,157,242,.35);
+  border-radius: 4px;
+  color: var(--ink);
+  background: #24232d;
+  box-shadow: 0 8px 24px rgba(0,0,0,.38);
+  content: attr(data-rationale);
+  font-size: 11px;
+  font-weight: 500;
+  line-height: 1.45;
+  text-align: start;
+  white-space: normal;
+  overflow-wrap: anywhere;
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transform: translate(-50%, 4px);
+  transition: opacity .12s ease, transform .12s ease, visibility .12s;
+}
+.atlas-profile-bar-item:hover::after,
+.atlas-profile-bar-item:focus-visible::after {
+  opacity: 1;
+  visibility: visible;
+  transform: translate(-50%, 0);
+}
+.atlas-profile-bar-item:first-child::after { left: 0; transform: translate(0, 4px); }
+.atlas-profile-bar-item:first-child:hover::after,
+.atlas-profile-bar-item:first-child:focus-visible::after { transform: translate(0, 0); }
+.atlas-profile-bar-item:last-child::after { left: auto; right: 0; transform: translate(0, 4px); }
+.atlas-profile-bar-item:last-child:hover::after,
+.atlas-profile-bar-item:last-child:focus-visible::after { transform: translate(0, 0); }
+@media (max-width: 560px) {
+  .atlas-profile-chart-grid { grid-template-columns: repeat(10, minmax(0, 1fr)); gap: 0; }
+  .atlas-profile-bar-item { grid-template-rows: 10px 43px auto; gap: 2px; }
+  .atlas-profile-bar-track { height: 43px; width: 6px; }
+  .atlas-profile-bar-label { font-size: 6px; min-height: 18px; }
+}

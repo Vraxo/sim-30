@@ -363,7 +363,7 @@ import { CATEGORY_ORDER } from "../assessment/copy.js";
           const accessibleDescription = spectrumName(question) + ": " + score + " out of 5. " + rationale;
           return `
             <button class="atlas-profile-bar-item" type="button"
-              title="${escapeHtml(tooltip)}"
+              data-rationale="${escapeHtml(tooltip)}"
               aria-label="${escapeHtml(accessibleDescription)}">
               <span class="atlas-profile-bar-score l${score}">${score}</span>
               <span class="atlas-profile-bar-track" aria-hidden="true">
