@@ -108,3 +108,15 @@ body { font-family: 'Space Grotesk', 'Vazirmatn', sans-serif; background: radial
 [dir="rtl"] .intro h1 { line-height: 1.45; }
 @media (max-width: 800px) { .app-shell { width: min(100% - 36px, 1440px); } }
 @media (max-width: 560px) { .app-shell { width: min(100% - 26px, 1440px); } }
+
+
+/* Let the assessment use the same wide canvas as the character atlas. */
+.app-shell {
+  width: calc(100% - clamp(24px, 4vw, 72px));
+  max-width: none;
+}
+.quiz-card {
+  background: linear-gradient(145deg, rgba(255,255,255,.035), transparent 56%), rgba(29,31,37,.66);
+  backdrop-filter: blur(18px) saturate(115%);
+  -webkit-backdrop-filter: blur(18px) saturate(115%);
+}
