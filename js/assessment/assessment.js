@@ -141,4 +141,8 @@ $('pngButton').addEventListener('click', downloadPNG);
 $('svgButton').addEventListener('click', downloadSVG);
 $('txtButton').addEventListener('click', downloadTXT);
 $('restartButton').addEventListener('click', restartQuiz);
+document.addEventListener("sim30:themechange", () => {
+  if (!$("resultScreen").hidden) renderResult();
+});
+
 applyLanguage(language);
