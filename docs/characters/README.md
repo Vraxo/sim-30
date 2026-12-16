@@ -5,7 +5,7 @@ The Character Atlas uses one canonical character database under `data/characters
 ## Canonical profile data
 
 - [Character index](../../data/characters/index.json) lists all character records and the shared profile model.
-- [Character records](../../data/characters/characters/) contain identity, source materials, portrait references, and their complete `sim30_profile`.
+- [Character records](../../data/characters/characters/) are grouped into one folder per fictional universe or franchise. Each JSON file contains identity, source materials, portrait references, and its complete `sim30_profile`. The index stores the exact path, so consumers do not need to infer paths from folder names.
 - [Profile model](../../data/characters/profile-model.json) defines the canonical dimensions and their five levels.
 
 Each dimension's score and rationale belong together in `sim30_profile.scores`:

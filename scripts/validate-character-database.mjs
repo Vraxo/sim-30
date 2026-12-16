@@ -42,6 +42,20 @@ async function isFile(relativePath) {
   }
 }
 
+async function listFiles(directory) {
+  const entries = await readdir(directory, { withFileTypes: true });
+  const files = [];
+  for (const entry of entries) {
+    const entryPath = path.join(directory, entry.name);
+    if (entry.isDirectory()) {
+      files.push(...await listFiles(entryPath));
+    } else if (entry.isFile()) {
+      files.push(entryPath);
+    }
+  }
+  return files;
+}
+
 async function main() {
   const index = await readJson(indexPath, "Character index");
   if (!isRecord(index)) {
@@ -150,7 +164,7 @@ async function main() {
       fail(`Character index: duplicate character path "${entry.path}".`);
     }
     paths.add(entry.path);
-    indexedFiles.add(path.basename(entry.path));
+    indexedFiles.add(path.resolve(root, entry.path));
 
     if (!(await isFile(entry.path))) {
       fail(`Character "${entry.id}": file not found at ${entry.path}.`);
@@ -229,10 +243,11 @@ async function main() {
 
   const characterDirectory = path.resolve(root, "data/characters/characters");
   try {
-    const files = await readdir(characterDirectory, { withFileTypes: true });
-    for (const file of files) {
-      if (file.isFile() && file.name.endsWith(".json") && !indexedFiles.has(file.name)) {
-        fail(`Unindexed character file: data/characters/characters/${file.name}.`);
+    const files = await listFiles(characterDirectory);
+    for (const filePath of files) {
+      if (filePath.endsWith(".json") && !indexedFiles.has(path.resolve(filePath))) {
+        const relativePath = path.relative(root, filePath).split(path.sep).join("/");
+        fail(`Unindexed character file: ${relativePath}.`);
       }
     }
   } catch (error) {
