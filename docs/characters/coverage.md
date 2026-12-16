@@ -15,7 +15,7 @@ A dash means uncovered. An omitted assignment is not a midpoint or an assumed sc
 | Leadership | **Logan Roy** — Commanding *(medium confidence)* | **Professor X** — Guiding *(medium confidence)* | **Jean-Luc Picard** — Collaborative *(medium confidence)* | **Ted Lasso** — Supportive *(high confidence)* | **Butters Stotch** — Submissive *(high confidence)* |
 | Competition | **Azula** — Cutthroat | **Pete Mitchell** — Ambitious | **Angela Moss** — Cooperative *(medium confidence)* | **Derrial Book** — Supportive *(medium confidence)* | **Janet** — Altruistic |
 | Antagonism | **Joffrey Baratheon** — Combative | **Dr. Gregory House** — Antagonistic *(medium confidence)* | **Jean-Luc Picard** — Diplomatic *(medium confidence)* | **Deanna Troi** — Compassion | **Samwell Tarly** — Cooperation |
-| Antagonism | — Combative | — Antagonistic | — Diplomatic | — Compassion | — Cooperation |
+
 | Bluntness | — Brutal | — Direct | — Honest | — Considerate | — Polite |
 | Playfulness | — Light-hearted | — Fun-loving | — Engaged | — Responsible | — Stern |
 | Honesty | — Transparent | — Candid | — Straightforward | — Reserved | — Evasive |
