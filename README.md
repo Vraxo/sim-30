@@ -36,8 +36,11 @@ index.html                     Browser assessment entry point
 css/tokens.css                 Shared design tokens
 css/assessment.css             Assessment and shared interface styles
 css/atlas.css                  Character Atlas styles
-js/assessment/assessment.js    Assessment flow, chart rendering, and exports
-js/assessment/questions.js     English and Persian question content
+js/assessment/assessment.js    Assessment flow and UI orchestration
+js/assessment/copy.js          English and Persian interface copy
+js/assessment/questions.js     English and Persian question data
+js/assessment/chart.js         SVG profile chart generation
+js/assessment/exports.js       PNG, SVG, and text exports
 js/atlas/atlas.js               Character Atlas, filters, coverage, and evidence views
 assets/images/                 Existing profile artwork
 assets/generated/              Local Python chart output (Git-ignored)
